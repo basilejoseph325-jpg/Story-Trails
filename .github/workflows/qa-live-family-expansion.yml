@@ -1,0 +1,72 @@
+name: Approved Family Worship production candidate (no deployment)
+on:
+  pull_request:
+    branches: [main]
+    paths: ['index.html', 'journey-progress-caption.js', 'family-*', 'family-fresh-mix/**', 'scripts/qa_live_family*', 'scripts/qa_family_worship_experiences_v1.cjs', 'scripts/qa_friendship*', 'scripts/qa_fresh_mix*', 'docs/LIVE_FAMILY*', '.github/workflows/qa-live-family-expansion.yml']
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  preservation:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: '24'}
+      - name: Accepted production boundary and approved TEST content
+        run: |
+          node scripts/qa_live_family_scope.cjs
+          node scripts/qa_friendship_content_v1.cjs
+          node scripts/qa_live_shared_wallet_model.cjs
+          BU_SHARED_WALLET_QA=1 node scripts/qa_issue13_safety.cjs
+  mobile:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+        suite: [setup, relay, social, rewards, continuity]
+    env:
+      NODE_PATH: '${{ github.workspace }}/work/node_modules'
+      FAMILY_ENGINES: '${{ matrix.engine }}'
+      FAMILY_URL: http://127.0.0.1:8924/index.html
+      FAMILY_BASELINE_URL: http://127.0.0.1:8925/index.html
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: '24'}
+      - run: npm install --prefix work --no-audit --no-fund playwright@1.65.1
+      - run: ./work/node_modules/.bin/playwright install --with-deps ${{ matrix.engine }}
+      - name: Private candidate and unchanged production baseline
+        run: |
+          echo "CHROME_BIN=$(command -v google-chrome || command -v chromium)" >> "$GITHUB_ENV"
+          git worktree add --detach work/baseline 6f65d62b03293581b3ce9169ac8c48c047fe92ee
+          python3 -m http.server 8924 --bind 127.0.0.1 > work/http.log 2>&1 &
+          python3 -m http.server 8925 --bind 127.0.0.1 --directory work/baseline > work/baseline-http.log 2>&1 &
+          for attempt in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8924/index.html -o /dev/null && curl -fsS http://127.0.0.1:8925/index.html -o /dev/null; then exit 0; fi
+            sleep 1
+          done
+          exit 1
+      - name: Production mobile gameplay and save protections
+        env: {SUITE: '${{ matrix.suite }}'}
+        run: |
+          case "$SUITE" in
+            setup) node scripts/qa_family_worship_experiences_v1.cjs ;;
+            relay) node scripts/qa_fresh_mix_native_relay_v1.cjs ;;
+            social) node scripts/qa_friendship_browser_v1.cjs ;;
+            rewards) node scripts/qa_fresh_mix_release_v1.cjs ;;
+            continuity) node scripts/qa_live_family_continuity.cjs ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: 'live-family-${{ matrix.suite }}-${{ matrix.engine }}'
+          path: |
+            work/family-experiences/
+            work/fresh-relay/
+            work/friendships/
+            work/fresh-release/
+            work/live-family-continuity/

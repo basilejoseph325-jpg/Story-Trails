@@ -1,0 +1,18 @@
+{
+  "baseline": "6f65d62b03293581b3ce9169ac8c48c047fe92ee",
+  "sourceRepository": "basilejoseph325-jpg/Bible-Unfolded-Visual-Lab",
+  "sourceCommit": "62407b9be1be2fdd501e0a6f0aa80d080472ae96",
+  "checkpoint": "checkpoint/live-before-family-worship-20261202",
+  "approvedExactCopies": {
+    "family-fresh-mix-native-relay-v1.js": "f9cb1357d3b87fe6ff5863cc7dc5156a6f8b093c41cb912e20c9eaafe2fb2e51",
+    "family-fresh-mix-native-v1.css": "e931a69868f82728cfca196bce21dc83dd830487abb69b4b8a65a5a61907115d",
+    "family-fresh-mix/friendship-prompts-v1.js": "9bdeba408418b11446efd600f8a8bf2c502894b6c8232276561ebb521e4c9b1e",
+    "family-fresh-mix/friendship-activities-v1.js": "491bc3ad97445aa6e26d21ec6d4baf4a734b4e635fb2e933b710f1a4538148a7",
+    "family-worship-gathering-v1.css": "04153981d9a5618b366dbc977eba6f68c5044bdac20c8546a8aadb21641753af",
+    "family-worship-picker-gallery-v3.js": "6b3dc2b6815b22887c903cc583179664f42910c4155d360cbb62c4ff5c81ff97"
+  },
+  "gatheringApprovedPrefixSha256": "f1550f292fbb8333a1852aac295680de5f67cb5581fe938631029eb2c4944e92",
+  "productionHostRetainedFrom": "6f65d62b03293581b3ce9169ac8c48c047fe92ee",
+  "approval": "Owner renewed Samsung acceptance recorded in Visual Lab issue #3 comment 7338594651; production candidate only, no merge/deploy approval.",
+  "approvedLegacyPromptSha256": "a493fa7b6b94e9fde1fa9c6b535f4d952d5f0a1f2e8d1933da456b3d359d4e51"
+}

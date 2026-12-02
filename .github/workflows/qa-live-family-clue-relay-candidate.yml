@@ -27,7 +27,7 @@ jobs:
           node --check scripts/qa_family_clue_relay_menu_v1.cjs
           node --check scripts/qa_clue_relay_answer_v1.cjs
           grep -F 'BUFamilyClueRelayMenuV1' family-worship-gathering-v1.js
-          grep -F 'family-worship-gathering-v1.js?v=20261117-live-clue-relay-family-card-v1' journey-progress-caption.js
+          grep -F 'family-worship-gathering-v1.js?v=live-family-approved-20261202-v1' journey-progress-caption.js
           test -f experiments/family-clue-relay-v1.html
           test -f experiments/family-clue-relay-questions-v1.js
           node --check experiments/family-clue-relay-v1.js

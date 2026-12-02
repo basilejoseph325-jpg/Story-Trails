@@ -27,11 +27,12 @@ jobs:
           import re
           js=Path('family-worship-picker-gallery-v3.js').read_text()
           assets=re.findall(r'"(family-worship-menu-art/[^"]+\.(?:jpg|webp|png))"',js)
-          assert len(assets)==46, len(assets)
+          assert len(assets)==47, len(assets) # All Bible alias shares the original image
           assert len(set(assets))==46
+          assert '"All Bible": "family-worship-menu-art/v1/topic-01-all-bible-fresh-mix.webp"' in js
           assert all(Path(p).is_file() for p in assets)
           assert all(Path(p).stat().st_size>4000 for p in assets)
-          assert len([p for p in assets if '/topic-' in p])==42
+          assert len(set(p for p in assets if '/topic-' in p))==42
           assert len([p for p in assets if '/level-' in p])==4
           for label,path in {
             'Cain and Abel':'family-worship-menu-art/v7/topic-08-cain-and-abel.jpg',
@@ -126,20 +127,22 @@ jobs:
               if(level!=='expert')throw Error('Expert difficulty not selected');
               await page.evaluate(()=>{for(let i=0;i<4;i++)document.querySelector('#bu35-plus')?.click()});
               await new Promise(r=>setTimeout(r,250));
+              await page.$eval('#bu35-start',el=>el.scrollIntoView({block:'center'}));
               const six=await page.evaluate(()=>{
                 const b=document.querySelector('#bu35-body'),start=document.querySelector('#bu35-start');
                 const names=document.querySelectorAll('.bu35-people input');
                 const count=document.querySelector('.bu35-countbox')?.getBoundingClientRect();
                 return {
-                  names:names.length,scroll:b.scrollHeight-b.clientHeight,
+                  names:names.length,scroll:b.scrollHeight-b.clientHeight,horizontal:b.scrollWidth>b.clientWidth+1,choices:document.querySelectorAll('[data-experience]').length,
+                  startTop:start.getBoundingClientRect().top,
                   startBottom:start.getBoundingClientRect().bottom,viewport:innerHeight,
                   playerGap:names[0]?.getBoundingClientRect().top-count.bottom
                 };
               });
               console.log('LIVE_SIX_PLAYER',JSON.stringify(six));
-              if(six.names!==6||six.scroll>1||six.startBottom>six.viewport||six.playerGap<8)
+              if(six.names!==6||six.horizontal||six.choices!==2||six.startTop<0||six.startBottom>six.viewport||six.playerGap<8)
                 throw Error('Live six-player setup overflow or controls overlap');
-              console.log('PASS LIVE 390x844 Family Worship: custom 42-topic gallery, four levels, images, selection, no scrolling with six players');
+              console.log('PASS LIVE 390x844 Family Worship: custom 42-topic gallery, four levels, images, selection, six players with both experience choices and reachable Begin');
             }catch(e){console.error('FAIL',e.stack);process.exitCode=1}
             finally{if(browser)await browser.close()}
           })();
