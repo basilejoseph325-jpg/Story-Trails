@@ -60,12 +60,6 @@ jobs:
             ['git','show','FETCH_HEAD:journey-progress-caption.js'],text=True)
           expected_loader=old
           allowed=[
-            ('family-worship-gathering-v1.css?v=20261106-live-approved-fw-v7',
-             'family-worship-gathering-v1.css?v=live-family-approved-20261202-v1'),
-            ('family-worship-gathering-v1.js?v=20261117-live-clue-relay-family-card-v1',
-             'family-worship-gathering-v1.js?v=live-family-approved-20261202-v1'),
-            ('family-worship-picker-gallery-v3.js?v=20261106-live-approved-fw-v7',
-             'family-worship-picker-gallery-v3.js?v=live-family-approved-20261202-v1'),
             ('daily-discovery-illustrated-v1.css?v=20261113-live-daily-illustrated-v1',
              'daily-discovery-illustrated-v1.css?v=20261114-live-daily60-no-picker-v1'),
             ('daily-discovery-insights-content-v1.js?v=20261113-live-daily-illustrated-v1',
@@ -77,7 +71,13 @@ jobs:
             ('bu-platform-rewards-v1.js?v=shared-wheel-core-20261109',
              'bu-platform-rewards-v1.js?v=live-word-trails55-v1'),
             ('family-worship-gathering-v1.js?v=20261106-live-approved-fw-v7',
-             'family-worship-gathering-v1.js?v=20261117-live-clue-relay-family-card-v1')
+             'family-worship-gathering-v1.js?v=20261117-live-clue-relay-family-card-v1'),
+            ('family-worship-gathering-v1.css?v=20261106-live-approved-fw-v7',
+             'family-worship-gathering-v1.css?v=live-family-approved-20261202-v1'),
+            ('family-worship-gathering-v1.js?v=20261117-live-clue-relay-family-card-v1',
+             'family-worship-gathering-v1.js?v=live-family-approved-20261202-v1'),
+            ('family-worship-picker-gallery-v3.js?v=20261106-live-approved-fw-v7',
+             'family-worship-picker-gallery-v3.js?v=live-family-approved-20261202-v1'),
           ]
           for before,after in allowed:
             assert expected_loader.count(before)==1, f'Original loader anchor drifted: {before}'
