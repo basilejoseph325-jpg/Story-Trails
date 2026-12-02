@@ -6,6 +6,9 @@ const TEST='bible-unfolded-word-trails-next-v1';
 const FEEL='bu-wt-next-feel-v2';
 const SHARED_AUDIO='bu-platform-audio-preferences-v1',DAILY='bu-visual-lab-daily-word-trail-v1';
 const EXTRA={sharedAudio:SHARED_AUDIO,dailyWordTrail:DAILY};
+const READING_DAILY='bu-daily-insight-live-v1';
+const GUIDE_PARTS=[23,30,27,36];
+const READING_KEYS=Object.freeze([...GUIDE_PARTS.flatMap((_,i)=>['buLiveGuideLast:'+i,'buLiveGuideFinished:'+i]),READING_DAILY]);
 const JOURNAL='bible-unfolded-word-trails-import-rollback-v2';
 const COMMITTED='bible-unfolded-word-trails-import-committed-v2';
 const TRANSACTION='bible-unfolded-restore-transaction-v3', EVIDENCE='bible-unfolded-restore-conflict-v3';
@@ -145,6 +148,25 @@ function validateDaily(raw){
    !Array.isArray(entry.hints)||entry.hints.length>2||entry.hints.some(h=>typeof h!=='string'||!/^[0-6]-[0-6]$/.test(h)))throw Error('Invalid Daily Word Trail entry.');
  }
 }
+function validateReading(section){
+ if(!own(section)||section.format!=='BibleUnfoldedReadingLIVE'||section.version!==1||!own(section.entries)||Object.keys(section.entries).length!==READING_KEYS.length||READING_KEYS.some(k=>!Object.prototype.hasOwnProperty.call(section.entries,k)))throw Error('Invalid LIVE reading-state section.');
+ for(const [key,raw] of Object.entries(section.entries)){
+  if(!READING_KEYS.includes(key)||!dataStr(raw,MAX_NATIVE_VALUE))throw Error('Invalid reading-state key or value.');
+  if(raw===null)continue;
+  if(key===READING_DAILY){
+   const d=getJson(raw);
+   const dates=a=>Array.isArray(a)&&a.length<=120&&a.every(x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&!Number.isNaN(Date.parse(x+'T12:00:00Z'))&&new Date(x+'T12:00:00Z').toISOString().slice(0,10)===x);
+   if(!d||d.v!==1||Object.keys(d).some(k=>!['v','saved','read','shared'].includes(k))||!Array.isArray(d.saved)||d.saved.length>150||d.saved.some(x=>typeof x!=='string'||!/^[a-z][a-z0-9-]{0,79}$/.test(x))||!dates(d.read)||!dates(d.shared))throw Error('Damaged Daily Discovery reading collection.');
+  }else if(key.startsWith('buLiveGuideFinished:')){
+   if(!['0','1'].includes(raw))throw Error('Invalid Bible Books completion flag.');
+  }else{
+   const index=Number(key.split(':')[1]);
+   if(!/^(0|[1-9]\d*)$/.test(raw)||Number(raw)>=GUIDE_PARTS[index])throw Error('Invalid Bible Books bookmark.');
+  }
+ }
+ return section;
+}
+function readingSnapshot(){return {format:'BibleUnfoldedReadingLIVE',version:1,entries:Object.fromEntries(READING_KEYS.map(k=>[k,read(k)]))};}
 function nativeData(data){
  if(!own(data)||data.format!=='BibleUnfoldedSave'||data.version!==BACKUP_VERSION||
     !own(data.keys))throw Error('This is not a compatible complete LIVE backup.');
@@ -156,6 +178,7 @@ function nativeData(data){
  const ext=data.extensions;
  if(!own(ext)||!own(ext.wordTrailsNext)||ext.wordTrailsNext.format!=='WordTrailsNextLIVE'||
      ext.wordTrailsNext.version!==1)throw Error('Missing versioned Word Trails save section.');
+ if(ext.readingState!==undefined)validateReading(ext.readingState);
  if(ext.sharedAudio!==undefined)validateFeel(ext.sharedAudio);
  if(ext.dailyWordTrail!==undefined)validateDaily(ext.dailyWordTrail);
  const t=ext.wordTrailsNext;
@@ -175,7 +198,7 @@ function walletSummary(kv){
 }
 function currentSnapshot(){
  const keys=inventory();
- return {keys,trail:read(TEST),feel:read(FEEL),extras:Object.fromEntries(Object.entries(EXTRA).map(([name,key])=>[name,read(key)]))};
+ return {keys,trail:read(TEST),feel:read(FEEL),reading:readingSnapshot(),extras:Object.fromEntries(Object.entries(EXTRA).map(([name,key])=>[name,read(key)]))};
 }
 function makeBackup(){
  const state=currentSnapshot();
@@ -186,7 +209,7 @@ function makeBackup(){
  validateTrails(state.trail);validateFeel(state.feel);
  const backup={format:'BibleUnfoldedSave',version:BACKUP_VERSION,
   exportedAt:new Date().toISOString(),scope:'Bible Unfolded LIVE',
-  keys:state.keys,extensions:{...state.extras,wordTrailsNext:{format:'WordTrailsNextLIVE',
+  keys:state.keys,extensions:{...state.extras,readingState:state.reading,wordTrailsNext:{format:'WordTrailsNextLIVE',
     version:1,state:state.trail,feel:state.feel,coinsNeverConvertToInsightTokens:true}}};
  backup.integrity={algorithm:'fnv1a32-utf16-v1',value:backupChecksum(backup)};
  nativeData(backup);
@@ -204,11 +227,12 @@ function dryRun(candidate){
  return Object.freeze({
   valid:true,version:BACKUP_VERSION,nativeKeys:v.nativeKeys,
   incomingWallet:incoming,currentWallet:current,
+  readingStateIncluded:c.extensions.readingState!==undefined,
   incomingWordTrails:v.test,currentWordTrails:currentTrails,
   preservedOwnedWheels:[...protectedWheels],
   testCoinsQuarantined:true,canApply:!read(TRANSACTION),restoreDisabled:!!read(TRANSACTION),
   restoreReason:read(TRANSACTION)?'An interrupted restore needs recovery before another import.':null,
-  noChangesRequired:sameKeys&&(c.extensions.wordTrailsNext.state===existing.trail||
+  noChangesRequired:sameKeys&&(c.extensions.readingState===undefined||READING_KEYS.every(k=>c.extensions.readingState.entries[k]===existing.reading.entries[k]))&&(c.extensions.wordTrailsNext.state===existing.trail||
     c.extensions.wordTrailsNext.state===null)&&
     (c.extensions.wordTrailsNext.feel===existing.feel||c.extensions.wordTrailsNext.feel===null)
  });
@@ -263,7 +287,7 @@ function exact(key,value){
  if(value===null)storageRemove(key);else storageSet(key,value);
  if(read(key)!==value)throw Error('Saved data could not be verified. Free device storage and try again.');
 }
-const transactionKey=k=>k===TEST||k===FEEL||Object.values(EXTRA).includes(k)||allowed(k);
+const transactionKey=k=>READING_KEYS.includes(k)||k===TEST||k===FEEL||Object.values(EXTRA).includes(k)||allowed(k);
 function transaction(raw){
  const t=getJson(raw);
  if(!t||t.version!==3||typeof t.id!=='string'||!['applying','committed'].includes(t.phase)||!Array.isArray(t.entries)||t.entries.length>MAX_KEYS*2+6)throw Error('Unrecognized recovery record.');
@@ -352,6 +376,9 @@ async function applyBackup(candidate,options={}){
   if(c.extensions.wordTrailsNext.state!==null)desired[TEST]=c.extensions.wordTrailsNext.state;
   if(c.extensions.wordTrailsNext.feel!==null)desired[FEEL]=c.extensions.wordTrailsNext.feel;
   for(const [name,key] of Object.entries(EXTRA)){const value=c.extensions[name];if(value!==null&&value!==undefined)desired[key]=value;}
+  // Optional in old v1/v2 files: absence preserves current reader collections.
+  // Explicit nulls in a new complete section restore its genuinely empty slots.
+  if(c.extensions.readingState!==undefined)Object.assign(desired,c.extensions.readingState.entries);
   const entries=Object.entries(desired).map(([key,after])=>({key,before:read(key),after})).filter(e=>e.before!==e.after);
   if(!entries.length)return {restored:true,changed:0};
   const t={version:3,id:crypto.randomUUID(),phase:'applying',createdAt:new Date().toISOString(),entries};
@@ -393,7 +420,8 @@ async function importFile(picker){
   const message='Restore this backup? Saved chapters and scores in the file will replace matching progress on this device. Other saves stay in place. Close other game tabs first.'+
    (wallet?'\nBackup: '+wallet.points+' Points, '+wallet.insightTokens+' Insight Tokens.':'')+
    (c.extensions.wordTrailsNext.state===null?'\nThis older backup does not include Word Trails; current Word Trails progress will stay.':'\nWord Trails progress and shared-wallet receipts are included. Historical Trail Coins are never added to Insight Tokens.');
-  if(window.confirm(message))await applyBackup(c);
+  const readingNote=summary.readingStateIncluded?'\nBible Books bookmarks/completion and Daily saved/read collections are included.':'\nThis older backup has no reading collections; current reading progress will stay.';
+  if(window.confirm(message+readingNote))await applyBackup(c);
  }catch(e){notice('Restore failed: '+e.message+' No automatic legacy rollback was performed.');}
  finally{picker.value='';}
 }
@@ -404,7 +432,7 @@ function getStatus(){
  if(!native)return null;
  el=document.createElement('small');el.id='bu-wt-save-status';el.setAttribute('role','status');
  el.setAttribute('aria-live','polite');el.style.display='block';el.style.marginTop='8px';
- el.textContent='Complete LIVE backups also include Word Trails progress. It uses the same Insight Tokens as Rewards. Historical Trail Coins are retained, never converted.';
+ el.textContent='Complete LIVE backups include Word Trails, Bible Books reading progress and Daily Discovery collections. It uses the same Insight Tokens as Rewards. Historical Trail Coins are retained, never converted.';
  native.append(el);return el;
 }
 function notice(s){const el=getStatus();if(el)el.textContent=s}
@@ -500,7 +528,7 @@ if(hasTransaction){
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install,{once:true});
 else install();
 window.BUPlatformSaves=Object.freeze({
- version:'2.1.0-live',safetyRevision:'reliable-restore-v3',restoreDisabled:false,keys:Object.freeze({TEST,FEEL,SHARED_AUDIO,DAILY,JOURNAL,COMMITTED,TRANSACTION,EVIDENCE}),
+ version:'2.2.0-live-reading',safetyRevision:'reliable-restore-v3',restoreDisabled:false,keys:Object.freeze({TEST,FEEL,SHARED_AUDIO,DAILY,JOURNAL,COMMITTED,TRANSACTION,EVIDENCE}),
  get startupRecovery(){return startupRecovery;},commitNativeWallet,makeBackup,dryRun,applyBackup,validateTrails,recoverPending,reviewRestore,recoveryEvidence,bound:()=>installed
 });
 })();

@@ -1,0 +1,20 @@
+'use strict';
+const assert=require('assert/strict'),{boot,seed,W,R,TX}=require('./qa_live_shared_wallet_model.cjs');
+const D='bu-daily-insight-live-v1',keys=[0,1,2,3].flatMap(i=>['buLiveGuideLast:'+i,'buLiveGuideFinished:'+i]).concat(D);
+const daily={v:1,saved:['nile','hannah-prayer'],read:['2026-12-01'],shared:['2026-12-01']};
+const canonicalWallet=JSON.stringify({...JSON.parse(seed[W]),equippedWheel:'classic'});
+const original={...seed,[W]:canonicalWallet,[R]:canonicalWallet,...Object.fromEntries(keys.map((k,i)=>[k,k===D?JSON.stringify(daily):k.includes('Finished')?'1':String(i)])),'buGuideLast:0':'TEST canary','bu-visual-lab-shared-standard-v1:buGuideLast:0':'TEST protected canary'};
+const target={...original,...Object.fromEntries(keys.map(k=>[k,k===D?JSON.stringify({...daily,saved:['peter'],read:['2026-11-30']}):k.includes('Finished')?'0':'1']))};
+(async()=>{let n=0;const source=boot(target).api.makeBackup();assert.equal(source.version,2);assert.equal(Object.keys(source.extensions.readingState.entries).length,9);const a=boot(original);assert(a.api.dryRun(source).readingStateIncluded);await a.api.applyBackup(source,{reload:false});for(const k of keys)assert.equal(a.map.get(k),target[k]);for(const k of [W,R,'buGuideLast:0','bu-visual-lab-shared-standard-v1:buGuideLast:0'])assert.equal(a.map.get(k),original[k]);n++;
+// Legacy v1/v2 lack the extension: preserve every current reading key.
+for(const version of [1,2]){const b=boot(original),old=b.api.makeBackup();delete old.integrity;delete old.extensions.readingState;if(version===1){old.version=1;delete old.extensions;}await b.api.applyBackup(old,{reload:false});for(const k of keys)assert.equal(b.map.get(k),original[k]);n++;}
+// All absent reading slots are explicit null in complete new files, not a guessed empty array.
+const blank=boot(seed).api.makeBackup();for(const k of keys)assert.equal(blank.extensions.readingState.entries[k],null);const cleared=boot(original);await cleared.api.applyBackup(blank,{reload:false});for(const k of keys)assert.equal(cleared.map.has(k),false);n++;
+for(const mutate of [s=>s.entries['buLiveGuideLast:0']='23',s=>s.entries['buLiveGuideLast:3']='36',s=>s.entries['buLiveGuideLast:0']='-1',s=>s.entries['buLiveGuideFinished:0']='yes',s=>s.entries[D]='{bad',s=>s.entries[D]=JSON.stringify({...daily,v:2}),s=>s.entries[D]=JSON.stringify({...daily,read:['2026-02-31']}),s=>s.entries[D]=JSON.stringify({...daily,saved:['<script>']}),s=>s.entries[D]=JSON.stringify({...daily,saved:Array(151).fill('nile')}),s=>s.entries['buGuideLast:0']='2',s=>delete s.entries[keys[0]],s=>s.format='BibleUnfoldedReadingTEST']){const b=boot(original),bad=structuredClone(source);delete bad.integrity;mutate(bad.extensions.readingState);await assert.rejects(b.api.applyBackup(bad,{reload:false}));assert.equal(b.writes.length,0);n++;}
+for(const failure of keys){let failed=false;const b=boot(original,(i,k,v)=>{if(k===failure&&!failed){failed=true;throw Error('Synthetic reading write failed')}});await assert.rejects(b.api.applyBackup(source,{reload:false}));for(const k of keys)assert.equal(b.map.get(k),original[k]);assert.equal(b.map.get(W),original[W]);n++;}
+// Capture real applying journals after each reading write, emulate a dead process,
+// then let the normal startup coordinator roll every entry back atomically.
+const checkpoints=[];const x=boot(original,(i,k,v,map)=>{if(keys.includes(k))checkpoints.push(Object.fromEntries(map));});await x.api.applyBackup(source,{reload:false});for(const state of checkpoints){const restarted=boot(state);await new Promise(r=>setImmediate(r));for(const k of keys)assert.equal(restarted.map.get(k),original[k]);assert(!restarted.map.has(TX));n++;}
+// Malformed current reader data may be repaired by a valid reviewed backup.
+const damaged=boot({...original,[D]:'{bad'});await damaged.api.applyBackup(source,{reload:false});assert.equal(damaged.map.get(D),target[D]);n++;
+console.log('PASS_READING_BACKUP_MODEL',n,'roundtrip, v1/v2 preserve, explicit empty, 12 invalid sections, nine write rollback/crash points, corrupt-current repair, TEST isolation');})().catch(e=>{console.error(e);process.exitCode=1});
