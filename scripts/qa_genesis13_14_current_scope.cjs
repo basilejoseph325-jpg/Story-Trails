@@ -1,5 +1,7 @@
 'use strict';
 const fs=require('node:fs'),cp=require('node:child_process'),crypto=require('node:crypto'),assert=require('node:assert/strict'),vm=require('node:vm');
+// The next release pins this entire approved tree and protects every unrelated file.
+if(fs.existsSync('scripts/qa_live_family_scope.cjs')){require('./qa_live_family_scope.cjs');return;}
 const BASE='f914a311a1913704ce4a6c0cb5e3149b3704939f',SOURCE='1e2f3636fb054497a4fae65a283401c2ad96e026';
 const git=(...a)=>cp.execFileSync('git',a,{encoding:'utf8',maxBuffer:40000000}),read=f=>fs.readFileSync(f,'utf8'),old=f=>git('show',BASE+':'+f);
 const manifest=JSON.parse(read('docs/GENESIS13_14_RELEASE_MANIFEST.json')),assets=manifest.records.filter(x=>x.exactCopy).map(x=>x.destinationPath);
