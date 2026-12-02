@@ -1,0 +1,16 @@
+{
+  "baseline": "86411fb76d1856b2c481847ebac1d1a08de051d7",
+  "stage": "teaching",
+  "modified": [
+    "index.html",
+    "scripts/qa_live_family_scope.cjs"
+  ],
+  "added": [
+    "live-teaching-corrections-v1.js",
+    "scripts/qa_live_reconciliation_scope.cjs",
+    "scripts/qa_live_teaching_browser.cjs",
+    "docs/LIVE_RECONCILIATION_SCOPE.json",
+    "docs/LIVE_TEACHING_CANDIDATE.md",
+    ".github/workflows/qa-live-reconciliation-candidates.yml"
+  ]
+}
