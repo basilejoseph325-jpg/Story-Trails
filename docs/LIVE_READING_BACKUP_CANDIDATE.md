@@ -1,6 +1,6 @@
 # Separate reading-state backup candidate
 
-Base/recovery: LIVE `86411fb`, `checkpoint/live-before-staged-reconciliation-20261202`. Independent of teaching/recovery candidates; do not replace LIVE's wallet/backup system with TEST.
+Current reconciliation baseline: LIVE teaching merge `567ef128456bf073df7ac4be0cfc939e1c3964a7`. The original `86411fb` checkpoint and rejected candidate `1e4b6e3` are preserved; a new verified reading-promotion checkpoint is required at the then-current LIVE head. Independent of teaching/recovery candidates; do not replace LIVE's wallet/backup system with TEST.
 
 Root cause: native backup key filter intentionally covers native-prefix game saves, not `buLiveGuideLast/Finished:*` or `bu-daily-insight-live-v1`. Extend its existing version 2 format with optional, versioned `readingState`. Nine exact current-LIVE keys: two per four released Books guides and one Daily collection. Validate section shape, size, bookmark limits, flags, ID syntax and real calendar dates before writes. The generic integrity checksum already covers the entire extension. No token/Points conversion or new reward.
 
@@ -19,3 +19,12 @@ PASS: existing 14-case shared-wallet model, 14-case 55-level compatibility model
 ## Compatibility follow-up — December 3
 
 The initial hosted chapter-compatibility check failed because it compared the intentionally upgraded backup API version (`2.2.0-live-reading`) with the baseline's `2.1.0-live`. Its mode/audio/settings assertions remain unchanged. The updated check requires the exact new version, format/version/nine-key reading contract and a valid reading-inclusive dry run before normalizing that single metadata field for the original equality comparison. The local full compatibility test now passes, including delayed registration, corrupted-primary recovery and G13/G14 reveal-checkpoint no-reward checks. Scope now protects 517 other existing files because this directly affected regression test is also modified. This is a current candidate fix, not a historical failure reclassified as passing.
+
+
+## Independent review correction — December 3
+
+Separate reviewer `/root/independent_release_review` **rejected** original head `1e4b6e3` after independently reproducing an actual regression missed by the initial suites: the Books guard treated ordinary paired native wallet commits as restores because both use the same transaction journal. A normal reward froze saving in another open reader. That original review remains a rejection, not a pass.
+
+The corrected guard inspects transaction entries and pauses only for Books reading-key changes; normal wallet-only transactions and their cleanup events are ignored. Unknown/corrupt journal formats remain fail-closed. New browser coverage performs actual native `awardOnce` and `canSpend` calls, waits for all six paired-wallet journal events, proves the reader has no restore alert, and saves real picker changes. It then exports again and verifies a genuine restore still freezes the old reader. Chromium/WebKit ×320/430 pass; the 35 fault/format/crash models still pass. The guard cache tag advances to v2.
+
+This branch is reconciled on the independently reviewed/published teaching merge `567ef12`, preserving teaching, wallet authority, all released content and prior QA assertions. Strict scope protects 523 other production files. Fresh independent review of the corrected exact head and cumulative CI are required before promotion. No actual player data is involved.

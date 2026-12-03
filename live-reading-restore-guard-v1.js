@@ -18,6 +18,16 @@ const proto=Storage.prototype,set=proto.setItem,remove=proto.removeItem,clear=pr
 proto.setItem=function(k,v){if(this===localStorage&&stale&&isReading(k))throw Error('Reload the reading page after restoring progress.');return set.call(this,k,v)};
 proto.removeItem=function(k){if(this===localStorage&&stale&&isReading(k))throw Error('Reload the reading page after restoring progress.');return remove.call(this,k)};
 proto.clear=function(){if(this===localStorage&&stale)throw Error('Reload the reading page after restoring progress.');return clear.call(this)};
-window.addEventListener('storage',e=>{if(e.key===TX)pause()});
-try{if(localStorage.getItem(TX)!==null)pause()}catch(_){}
+// The coordinator also uses this journal for ordinary paired wallet commits.
+// Only a transaction affecting Books reading keys can stale this reader.
+function affectsReading(raw){
+ if(raw===null)return false;
+ try{
+  const t=JSON.parse(raw);
+  if(!t||t.version!==3||!['applying','committed'].includes(t.phase)||!Array.isArray(t.entries))return true;
+  return t.entries.some(e=>!e||typeof e.key!=='string'||isReading(e.key));
+ }catch(_){return true;} // Unknown/corrupt recovery state stays fail-closed.
+}
+window.addEventListener('storage',e=>{if(e.key===TX&&(affectsReading(e.newValue)||affectsReading(e.oldValue)))pause()});
+try{if(affectsReading(localStorage.getItem(TX)))pause()}catch(_){}
 })();
