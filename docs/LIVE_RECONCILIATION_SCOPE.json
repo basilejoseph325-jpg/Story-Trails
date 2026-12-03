@@ -1,9 +1,14 @@
 {
   "baseline": "86411fb76d1856b2c481847ebac1d1a08de051d7",
-  "stage": "teaching",
+  "stage": "recovery-resume (stacked after teaching)",
   "modified": [
     "index.html",
-    "scripts/qa_live_family_scope.cjs"
+    "scripts/qa_live_family_scope.cjs",
+    "experiments/word-trails-next-v1.js",
+    "journey-progress-caption.js",
+    "word-trails-live-bootstrap-v1.js",
+    "word-trails-native-shell-v1.js",
+    "experiments/word-trails-next-v1.html"
   ],
   "added": [
     "live-teaching-corrections-v1.js",
@@ -11,6 +16,28 @@
     "scripts/qa_live_teaching_browser.cjs",
     "docs/LIVE_RECONCILIATION_SCOPE.json",
     "docs/LIVE_TEACHING_CANDIDATE.md",
-    ".github/workflows/qa-live-reconciliation-candidates.yml"
+    ".github/workflows/qa-live-reconciliation-candidates.yml",
+    "scripts/qa_live_recovery_browser.cjs",
+    "docs/LIVE_RECOVERY_RESUME_CANDIDATE.md"
+  ],
+  "indexPatches": [
+    {
+      "before": " function startGroup(key){if(!groups[key])return;syncBalances();currentCategory=key;\n if(!state.sessions[key]){const arr=questions.filter(q=>q.category===key).map(q=>q.id);state.sessions[key]={order:shuffle(arr),index:0};save()}\n if(state.sessions[key].index>=state.sessions[key].order.length){state.sessions[key].index=0;state.sessions[key].order=shuffle(state.sessions[key].order);save()}\n hideAll();closeMenu();closeDialog();$b('play').hidden=false;$b('play-title').textContent=groups[key].short;nextQuestion();document.title='Bible Unfolded \u00b7 Behind the Name';syncMusic()}\n function nextQuestion(){syncBalances();const st=state.sessions[currentCategory];if(!st)return pick();if(st.index>=st.order.length){showFinish(st);return}\n active=questions.find(q=>q.id===st.order[st.index]);if(!active){st.index++;save();return nextQuestion()}\n",
+      "after": " function startGroup(key){if(!groups[key])return;syncBalances();currentCategory=key;\n const chapterQuestions=questions.filter(q=>q.category===key);\n if(!state.sessions[key]){const arr=chapterQuestions.map(q=>q.id);state.sessions[key]={order:shuffle(arr),index:0};save()}\n // Completed chapters replay fresh. Unfinished chapters resume saved question.\n // Mastery, one-time awards and purchased hints are preserved unchanged.\n const completed=chapterQuestions.length>0&&chapterQuestions.every(q=>state.done[q.id]===true);\n const session=state.sessions[key];\n if(completed||session.index>=session.order.length){\n  session.index=0;session.order=shuffle(session.order);\n  for(const q of chapterQuestions)delete state.wrongChoices[q.id];\n  save();\n }\n hideAll();closeMenu();closeDialog();$b('play').hidden=false;$b('play-title').textContent=groups[key].short;nextQuestion();document.title='Bible Unfolded \u00b7 Behind the Name';syncMusic()}\n function nextQuestion(){syncBalances();const st=state.sessions[currentCategory];if(!st)return pick();if(st.index>=st.order.length){showFinish(st);return}\n active=questions.find(q=>q.id===st.order[st.index]);if(!active){st.index++;save();return nextQuestion()}\n // Wrong selections are temporary feedback for the current attempt.\n // Resume/replay never re-displays old wrong answers, but a wrong answer\n // chosen now still stays red until this question is correctly answered.\n if(Object.prototype.hasOwnProperty.call(state.wrongChoices,active.id))delete state.wrongChoices[active.id];\n"
+    },
+    {
+      "before": "journey-progress-caption.js?v=live-family-approved-20261202-v1",
+      "after": "journey-progress-caption.js?v=live-recovery-resume-20261202-v1"
+    }
+  ],
+  "enginePatches": [
+    {
+      "before": "$('reset-test').addEventListener('click',()=>{\n if(!confirm('Reset Word Trails progress? Your Insight Tokens, purchases and other games stay unchanged.'))return;\n const legacyCoins=save.coins;save=DEFAULT();if(SHARED_WALLET)save.coins=legacyCoins;store();showLevel(0);cue('touch');\n});\n",
+      "after": "$('reset-test').addEventListener('click',()=>{\n // Let the activating touch finish before closing the map and opening confirm.\n // This preserves WebKit input dispatch/focus without changing reset policy.\n setTimeout(()=>{\n  $('map').close();\n  if(!confirm('Reset Word Trails progress? Your Insight Tokens, purchases and other games stay unchanged.')){$('map').showModal();return;}\n  const previous=save,legacyCoins=save.coins;save=DEFAULT();if(SHARED_WALLET)save.coins=legacyCoins;\n  if(!store()){save=previous;flash('Progress could not be saved. Nothing was reset.');$('map').showModal();return;}\n  showLevel(0);cue('touch');\n },0);\n});\n"
+    },
+    {
+      "before": "showLevel(index,true);",
+      "after": "showLevel(index,true);\n// A checkpoint may contain the last word before the completion timer fires.\n// Resume through the existing production completion/receipt path exactly once.\nif(SHARED_WALLET&&found.size===level.words.length&&!save.completed.includes(index)){\n const pendingIndex=index;\n setTimeout(()=>{\n  if(index===pendingIndex&&found.size===level.words.length&&\n   !save.completed.includes(index)&&!$('finish').open)completeLevel();\n },120);\n}\n"
+    }
   ]
 }
