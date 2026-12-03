@@ -1,0 +1,18 @@
+# Stage 2 recovery/resume candidate
+
+Stacked after teaching candidate; production checkpoint still `86411fb`. No merge/deployment. “Did You Know?” remains future work only.
+
+Root causes and selective corrections:
+- A final solved-word checkpoint can be persisted before the completion timer. TEST already resumes that state. Call the existing LIVE completion path after a bounded delayed recheck so the existing parent wallet/receipts control the award. No TEST wallet copied.
+- WebKit's activating touch can remain in native confirm/focus processing while the map is still modal. Defer until that touch finishes, close the map before confirm, reopen on cancel. Preserve the LIVE reset message, legacy coins, parent token receipts and pointerup tap authority. If the reset save fails, restore in-memory progress rather than displaying an unsaved reset.
+- Behind the Name retains stale wrong feedback and can reopen completed mastery mid-replay. Reuse the exact tested TEST start/resume adjustment, retaining question IDs, purchased hints, mastery and other chapter positions.
+
+Five cache-chain entries advance without changing their production logic. The stricter cumulative scope gate checks all other production bytes plus exact reviewed index patches. A new browser matrix covers both engines at 320/430 with disposable profiles; original real Chromium swipe→tap and wallet/restore checks remain required. Physical iPhone, Trivia overlap and audio review remain accepted deferrals.
+
+## Local verification (December 2, retained after resume December 3)
+
+PASS: Chromium/WebKit × 320/430 interrupted completion awards exactly four tokens once; native receipts and 230 historical Trail Coins stay intact. Real reset cancellation preserves the exact checkpoint; failed reset write retains stored and in-memory progress; confirmed reset retains native tokens/purchases/legacy coins. Native confirmation timings in the final fault run were below 1.4 seconds for cancellation and 1.2 seconds for confirmation. This is not physical-device acceptance.
+
+PASS: native Behind the Name unfinished position, other chapter position, hints/mastery preservation, stale wrong-feedback removal and completed replay in all four cases. Real Chromium CDP swipe→tap check passed all 24 pairs, pointer cancel and keyboard activation at 320/430. The existing native 51–55 suite passed 20 level playthroughs across both browsers/sizes, hints/discoveries/bonus words, refresh/resume, v2 restore, old completed50 unlocks51, all55 compatibility and no replay awards. Teaching matrix passed all four cases against the combined candidate. Existing 14-case wallet, 14-case level-save and 33-case restore models pass.
+
+Initial test-fixture errors (a wrong level-label selector and two native-dialog handlers racing on one confirmation) were corrected; input, reward and preservation assertions remain. Exact scope protects 516 production files, cache-only changes in four loaders, reviewed index patches and only the two explicit wheel-engine patches. No merge or deployment.

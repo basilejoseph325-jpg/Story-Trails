@@ -2,7 +2,7 @@ name: Staged LIVE reconciliation candidates (no deployment)
 on:
   pull_request:
     branches: [main]
-    paths: ['live-teaching-corrections-v1.js', 'scripts/qa_live_reconciliation*', 'scripts/qa_live_teaching*', 'docs/LIVE_RECONCILIATION*', '.github/workflows/qa-live-reconciliation-candidates.yml']
+    paths: ['live-teaching-corrections-v1.js', 'scripts/qa_live_reconciliation*', 'scripts/qa_live_teaching*', 'scripts/qa_live_recovery*', 'experiments/word-trails-next-v1.js', 'index.html', 'docs/LIVE_RECONCILIATION*', '.github/workflows/qa-live-reconciliation-candidates.yml']
 permissions:
   contents: read
 jobs:
@@ -28,3 +28,4 @@ jobs:
           for n in $(seq 1 20); do curl -fsS http://127.0.0.1:8131/ -o /dev/null && exit 0; sleep 1; done
           exit 1
       - run: NODE_PATH=work/node_modules node scripts/qa_live_teaching_browser.cjs
+      - run: RECOVERY_URL=http://127.0.0.1:8131/index.html NODE_PATH=work/node_modules node scripts/qa_live_recovery_browser.cjs
