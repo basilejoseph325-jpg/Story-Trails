@@ -1,4 +1,5 @@
 'use strict';
+if(require('fs').existsSync('scripts/qa_live_reading_backup_scope.cjs')){require('./qa_live_reading_backup_scope.cjs');return;}
 if(require('fs').existsSync('scripts/qa_live_reconciliation_scope.cjs')){require('./qa_live_reconciliation_scope.cjs');return;}
 // A cumulative release boundary: every unrelated file in the accepted LIVE tree
 // remains byte-identical, including wallet, restore, all released content/art/audio.
