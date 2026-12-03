@@ -16,7 +16,8 @@
     "word-trails-live-bootstrap-v1.js",
     "word-trails-native-shell-v1.js",
     "scripts/qa_live_reading_backup_browser.cjs",
-    ".github/workflows/qa-live-reading-backup.yml"
+    ".github/workflows/qa-live-reading-backup.yml",
+    "scripts/qa_release_preservation.cjs"
   ],
   "added": [
     "docs/LIVE_RECOVERY_RESUME_CANDIDATE.md",

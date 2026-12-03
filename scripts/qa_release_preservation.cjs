@@ -51,7 +51,17 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
   // Gameplay above can earn its normal rewards; compare settings/ownership,
   // and ensure negative points and the original wallet remain native.
   assert.equal(snapshot.unrelated,'unchanged');assert.equal(snapshot.announcer,'function');assert(!snapshot.testBanner);assert(snapshot.wallet.purchases.includes('seawheel'));assert.equal(snapshot.wallet.equipped,'seawheel');assert(snapshot.wallet.points<0);
-  const comparable={modes,audio:snapshot.audio,announcer:snapshot.announcer,backup:snapshot.backup,testBanner:snapshot.testBanner,equipped:snapshot.wallet.equipped};snapshots.push(comparable);assert.deepEqual(errors,[]);evidence.profiles.push({candidate,...snapshot,modes});await context.close();
+  // The separately reviewed reading release intentionally upgrades only API
+  // metadata. Prove its exact schema before normalizing that one version field.
+  let comparisonVersion=snapshot.backup.version;
+  if(candidate){
+   assert.equal(snapshot.backup.version,'2.2.0-live-reading');
+   assert.equal(snapshots[0].backup.version,'2.1.0-live');
+   const reading=await page.evaluate(()=>{const b=BUPlatformSaves.makeBackup();return {format:b.extensions.readingState?.format,version:b.extensions.readingState?.version,keys:Object.keys(b.extensions.readingState?.entries||{}).sort(),valid:BUPlatformSaves.dryRun(b).readingStateIncluded,safety:BUPlatformSaves.safetyRevision};});
+   assert.deepEqual(reading,{format:'BibleUnfoldedReadingLIVE',version:1,keys:[0,1,2,3].flatMap(i=>['buLiveGuideLast:'+i,'buLiveGuideFinished:'+i]).concat('bu-daily-insight-live-v1').sort(),valid:true,safety:'reliable-restore-v3'});
+   comparisonVersion='2.1.0-live';
+  }
+  const comparable={modes,audio:snapshot.audio,announcer:snapshot.announcer,backup:{...snapshot.backup,version:comparisonVersion},testBanner:snapshot.testBanner,equipped:snapshot.wallet.equipped};snapshots.push(comparable);assert.deepEqual(errors,[]);evidence.profiles.push({candidate,...snapshot,modes});await context.close();
  }
  assert.deepEqual(snapshots[1],snapshots[0],'Unrelated mode/audio/backup Settings changed');
  // Synthetic checkpoint-read fixtures; no import/restore APIs or journals.
