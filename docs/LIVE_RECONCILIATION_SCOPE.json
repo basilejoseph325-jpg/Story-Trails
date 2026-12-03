@@ -1,27 +1,25 @@
 {
-  "baseline": "86411fb76d1856b2c481847ebac1d1a08de051d7",
-  "stage": "recovery-resume (stacked after teaching)",
+  "baseline": "da038deead189ee9e88642c1ea35b4ed484e8585",
+  "stage": "recovery-resume after independently reviewed teaching and reading-backup",
   "modified": [
-    "index.html",
-    "scripts/qa_live_family_scope.cjs",
+    ".github/workflows/qa-live-reconciliation-candidates.yml",
+    ".github/workflows/qa-live-trivia-3-screens.yml",
+    "docs/LIVE_RECONCILIATION_SCOPE.json",
+    "experiments/word-trails-next-v1.html",
     "experiments/word-trails-next-v1.js",
+    "index.html",
     "journey-progress-caption.js",
+    "scripts/qa_fresh_mix_release_v1.cjs",
+    "scripts/qa_live_family_scope.cjs",
+    "scripts/qa_live_reconciliation_scope.cjs",
+    "scripts/qa_live_word_trails50_source_v1.cjs",
     "word-trails-live-bootstrap-v1.js",
     "word-trails-native-shell-v1.js",
-    "experiments/word-trails-next-v1.html",
-    "scripts/qa_live_word_trails50_source_v1.cjs",
-    ".github/workflows/qa-live-trivia-3-screens.yml",
-    "scripts/qa_fresh_mix_release_v1.cjs"
+    "scripts/qa_live_reading_backup_browser.cjs"
   ],
   "added": [
-    "live-teaching-corrections-v1.js",
-    "scripts/qa_live_reconciliation_scope.cjs",
-    "scripts/qa_live_teaching_browser.cjs",
-    "docs/LIVE_RECONCILIATION_SCOPE.json",
-    "docs/LIVE_TEACHING_CANDIDATE.md",
-    ".github/workflows/qa-live-reconciliation-candidates.yml",
-    "scripts/qa_live_recovery_browser.cjs",
-    "docs/LIVE_RECOVERY_RESUME_CANDIDATE.md"
+    "docs/LIVE_RECOVERY_RESUME_CANDIDATE.md",
+    "scripts/qa_live_recovery_browser.cjs"
   ],
   "indexPatches": [
     {

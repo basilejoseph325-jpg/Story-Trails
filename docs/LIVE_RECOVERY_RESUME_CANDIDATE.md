@@ -1,6 +1,6 @@
 # Stage 2 recovery/resume candidate
 
-Stacked after teaching candidate; production checkpoint still `86411fb`. No merge/deployment. “Did You Know?” remains future work only.
+Cumulative candidate reconciled and pinned to actual LIVE reading merge`da038deead189ee9e88642c1ea35b4ed484e8585`, preserving teaching567ef128 and independently corrected reading4d91a486. Final independent review and cumulative CI are required before deployment. Original pre-reconcile headc3ddda6 is preserved in remote checkpoint/recovery-candidate-before-reconcile-20261203. No recovery candidate merge/deployment. “Did You Know?” remains future work only.
 
 Root causes and selective corrections:
 - A final solved-word checkpoint can be persisted before the completion timer. TEST already resumes that state. Call the existing LIVE completion path after a bounded delayed recheck so the existing parent wallet/receipts control the award. No TEST wallet copied.
@@ -22,3 +22,9 @@ Initial test-fixture errors (a wrong level-label selector and two native-dialog 
 The first head exposed two obsolete cache expectations: the old Word Trails source gate and the strict Trivia bootstrap comparison still required `live-word-trails55-touch-v1`. Both now require the exact new recovery cache tag; all wallet/storage/audio/artwork assertions remain. Local source and exact 14-hash/bootstrap/cascade verification pass.
 
 The first Chromium Family reward job sampled the dedicated Relay card before its existing `requestAnimationFrame` mount. No Family runtime code changed. The test now waits up to five seconds for that specific render and still asserts exactly one Relay card and zero main-home cards. The full mixed reward/save/private-restore test passes in Chromium and WebKit at 320/430. Local WebKit 430 independently reproduced count 0 before waiting and the card appearing 22 ms later. This is a current candidate timing fix in QA, not a historical failure declared passed. With these three directly affected QA files included, exact preservation scope protects 513 other production files; all previous input/reward/duplicate and visual assertions remain.
+
+## Cumulative reconciliation — December 3
+
+The strict boundary now derives from the corrected reading candidate rather than86411fb and preserves all teaching, nine-key backup, reader guard, native-wallet and original production bytes outside the explicit recovery/test changes. The Family scope dispatcher uses the latest cumulative gate first; historical reading/Family assertions remain. Actual baseline is reading merge`da038dee`;521 unrelated production files remain byte-identical. The workflow additionally runs reading35model and four browser cases against the same cumulative server.
+
+An observed test failure read a bookmark from another renderer immediately after selectOption and briefly saw the previous value. A160-transition diagnostic confirmed every writer persisted correctly and one WebKit observer saw a delayed update. The corrected test strengthens coverage: assert writer-local exact persistence immediately, then require the observer to reach the exact expected value within5seconds and assert it again. Normal-wallet six-event/no-freeze and real-file-restore stale-reader protections remain unchanged. Independent reviewer inspected the probe, rejected no assertions, and accepted this test correction. Four corrected browser cases pass; this is not a runtime workaround or a physical-device claim.

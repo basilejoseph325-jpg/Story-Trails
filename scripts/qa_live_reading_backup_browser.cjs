@@ -9,8 +9,10 @@ assert(await p.evaluate(()=>awardOnce('reading-normal-award-fixture',0,1,true)))
 assert(await p.evaluate(()=>canSpend(1,true)));
 await reader.waitForFunction(()=>window.__readingTxnEvents.length>=6,null,{timeout:15000});
 assert.equal(await reader.locator('#bu-reading-save-changed').count(),0,'Normal wallet commits must not freeze Books');
-await reader.locator('#chapter-picker').selectOption('8');assert.equal(await p.evaluate(()=>localStorage.getItem('buLiveGuideLast:0')),'8');
-await reader.locator('#chapter-picker').selectOption('7');assert.equal(await p.evaluate(()=>localStorage.getItem('buLiveGuideLast:0')),'7');
+// Separate renderer processes may deliver storage updates after selectOption returns.
+// Assert the writer immediately, then require the other tab to observe the exact value.
+await reader.locator('#chapter-picker').selectOption('8');assert.equal(await reader.evaluate(()=>localStorage.getItem('buLiveGuideLast:0')),'8','Reader must persist the actual selection');await p.waitForFunction(()=>localStorage.getItem('buLiveGuideLast:0')==='8',null,{timeout:5000});assert.equal(await p.evaluate(()=>localStorage.getItem('buLiveGuideLast:0')),'8');
+await reader.locator('#chapter-picker').selectOption('7');assert.equal(await reader.evaluate(()=>localStorage.getItem('buLiveGuideLast:0')),'7','Reader must persist the actual selection');await p.waitForFunction(()=>localStorage.getItem('buLiveGuideLast:0')==='7',null,{timeout:5000});assert.equal(await p.evaluate(()=>localStorage.getItem('buLiveGuideLast:0')),'7');
 // Download again after the ordinary transactions; restore that exact snapshot.
 exported=await p.evaluate(async()=>{let blob;const create=URL.createObjectURL;URL.createObjectURL=b=>{blob=b;return create(b)};document.getElementById('save-export').click();URL.createObjectURL=create;return JSON.parse(await blob.text())});wallet=exported.keys['bible-unfolded-rewards-v17'];
 
