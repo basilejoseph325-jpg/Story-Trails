@@ -851,8 +851,15 @@ $('spark-x').addEventListener('click',()=>$('discovery').close());
 $('map-x').addEventListener('click',()=>$('map').close());
 $('reset-level').addEventListener('click',()=>{$('map').close();resetLevel()});
 $('reset-test').addEventListener('click',()=>{
- if(!confirm('Reset Word Trails progress? Your Insight Tokens, purchases and other games stay unchanged.'))return;
- const legacyCoins=save.coins;save=DEFAULT();if(SHARED_WALLET)save.coins=legacyCoins;store();showLevel(0);cue('touch');
+ // Let the activating touch finish before closing the map and opening confirm.
+ // This preserves WebKit input dispatch/focus without changing reset policy.
+ setTimeout(()=>{
+  $('map').close();
+  if(!confirm('Reset Word Trails progress? Your Insight Tokens, purchases and other games stay unchanged.')){$('map').showModal();return;}
+  const previous=save,legacyCoins=save.coins;save=DEFAULT();if(SHARED_WALLET)save.coins=legacyCoins;
+  if(!store()){save=previous;flash('Progress could not be saved. Nothing was reset.');$('map').showModal();return;}
+  showLevel(0);cue('touch');
+ },0);
 });
 window.addEventListener('keydown',e=>{
  if(e.key==='Enter'&&!($('finish').open||$('map').open||$('discovery').open)){submit()}
@@ -868,4 +875,14 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)music?.paus
 window.addEventListener('pagehide',()=>music?.pause());
 window.addEventListener('bu-live-insight-change',ui);
 showLevel(index,true);
+// A checkpoint may contain the last word before the completion timer fires.
+// Resume through the existing production completion/receipt path exactly once.
+if(SHARED_WALLET&&found.size===level.words.length&&!save.completed.includes(index)){
+ const pendingIndex=index;
+ setTimeout(()=>{
+  if(index===pendingIndex&&found.size===level.words.length&&
+   !save.completed.includes(index)&&!$('finish').open)completeLevel();
+ },120);
+}
+
 })();
