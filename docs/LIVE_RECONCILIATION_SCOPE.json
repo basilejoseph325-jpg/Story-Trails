@@ -8,7 +8,10 @@
     "journey-progress-caption.js",
     "word-trails-live-bootstrap-v1.js",
     "word-trails-native-shell-v1.js",
-    "experiments/word-trails-next-v1.html"
+    "experiments/word-trails-next-v1.html",
+    "scripts/qa_live_word_trails50_source_v1.cjs",
+    ".github/workflows/qa-live-trivia-3-screens.yml",
+    "scripts/qa_fresh_mix_release_v1.cjs"
   ],
   "added": [
     "live-teaching-corrections-v1.js",

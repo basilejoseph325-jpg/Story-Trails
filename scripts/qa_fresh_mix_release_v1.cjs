@@ -47,7 +47,12 @@ const evidence=[];fs.mkdirSync('work/fresh-release',{recursive:true});
  await p.screenshot({path:`work/fresh-release/${engine}-${width}-finish.png`});await p.locator('#bu35-finish').tap();
  const after=await snapshot();assert.equal(after.wallet.coins,before.wallet.coins+35);assert.equal(after.wallet.points,before.wallet.points+140);assert.equal(after.wallet.earned.filter(id=>id==='family-v35-allbible-20-friendly').length,1);assert.deepEqual(after.wallet.purchases,before.wallet.purchases);assert.equal(after.oldTrail,before.oldTrail);assert.deepEqual(after.prefs,before.prefs);
  }
+ // The dedicated card mounts in requestAnimationFrame after the native hub.
+ // Wait for that specific render; keep exact count/no-duplicate assertions.
+ const mountStart=Date.now(),beforeMount=await p.locator('#bu-fw-clue-relay-card').count();
+ await p.locator('#bu-fw-clue-relay-card').waitFor({state:'attached',timeout:5000});
  assert.equal(await p.locator('#bu-fw-clue-relay-card').count(),1);assert.equal(await p.locator('#home-clue-relay').count(),0);
+ console.log('RELAY_CARD_RENDER_SETTLED',engine,width,{beforeMount,waitMs:Date.now()-mountStart});
  await p.locator('#bu35-back').tap();await p.reload({waitUntil:'domcontentloaded'});await ready();assert(await p.locator('#home-family').isVisible());assert.equal((await snapshot()).wallet.coins,before.wallet.coins+35);assert.deepEqual(errors,[]);
  evidence.push({engine,width,mixedNativePhases:true,privateRestore:true,unscoredSkips:true,localScores:[104,104],nativeCompletionTokensOnce:35,nativePointsOnce:140,purchasesAndOldTrailPreserved:true,settingsPreserved:true,refreshHome:true,pageErrors:errors});
  console.log('PASS mixed native release',engine,width,'phase transitions, reward once/replay, private full restore, existing progress/settings, refresh');
