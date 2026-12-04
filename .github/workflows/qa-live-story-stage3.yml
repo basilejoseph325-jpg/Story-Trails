@@ -18,7 +18,7 @@ jobs:
         with: {fetch-depth: 0}
       - uses: actions/setup-node@v4
         with: {node-version: '24'}
-      - run: npm install --prefix work --no-audit --no-fund playwright@1.65.1 acorn@8.19.0
+      - run: npm install --prefix work --no-audit --no-fund playwright@1.65.1 acorn@8.19.0 puppeteer-core@25.17.0
       - run: ./work/node_modules/.bin/playwright install --with-deps webkit
       - run: |
           NODE_PATH=work/node_modules node scripts/build_story_stage3.cjs --check
@@ -35,6 +35,8 @@ jobs:
           exit 1
       - run: NODE_PATH=work/node_modules STORY_BROWSER=${{ matrix.browser }} STORY_URL=http://127.0.0.1:8140/index.html LIVE_BASELINE_URL=http://127.0.0.1:8141/index.html STORY_EVIDENCE=work/story-${{ matrix.browser }}.json node scripts/qa_story_stage3_browser.cjs
       - run: NODE_PATH=work/node_modules STORY_BROWSER=${{ matrix.browser }} STORY_URL=http://127.0.0.1:8140/index.html STORY_EVIDENCE=work/faults-${{ matrix.browser }}.json node scripts/qa_story_stage3_faults.cjs
+      - if: matrix.browser == 'chromium'
+        run: NODE_PATH=work/node_modules STORY_URL=http://127.0.0.1:8140/index.html LIVE_BASELINE_URL=http://127.0.0.1:8141/index.html node scripts/qa_issue13_regression.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

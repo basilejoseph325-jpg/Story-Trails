@@ -2,7 +2,7 @@
   "baseline": "cd8c83ded288afed121ef9d3e68dda745858bdf2",
   "editorialArtifactSha256": "aa900933d3210a673d0cd6f1be4268114a754dc18c04c4ff30c0bccc6dfdf505",
   "coreBeforeSha256": "d0f5f3038c24f7cfc524b6694d03fa7226401060443f78a8843a2cd61b11708b",
-  "coreAfterSha256": "1598267155b09c568fbdad136526d31a3b0bc8e30075d31d1f00d293d6a213d9",
+  "coreAfterSha256": "a9b0fcf588d99634085b06d04a8d0039850a25ea1e29c0546c2744cb560eed28",
   "patches": [
     {
       "start": 242453,
@@ -2213,8 +2213,8 @@
       "start": 10968288,
       "end": 10969057,
       "label": "engine:bu3857Open",
-      "afterLength": 1753,
-      "afterSha256": "d4f7d5661529a6c841a51ac8c58a7900b6944464798665b1184d29c722afb727"
+      "afterLength": 1839,
+      "afterSha256": "92a7efe07eb9642582c338dc66ed109c06549b58891f6ca3b44b97922dfc5fec"
     },
     {
       "start": 10980102,
@@ -2731,15 +2731,15 @@
       "start": 11006360,
       "end": 11007247,
       "label": "engine:buHQPick",
-      "afterLength": 922,
-      "afterSha256": "27d37a949e1e634df2f99751da5e3da342f9af3bbf3bac66c83d2f85dbf1e050"
+      "afterLength": 980,
+      "afterSha256": "8f47a731f926c5e67a697453b66a4024d4d8397e8c154ddf13ac3554cb3d7d64"
     },
     {
       "start": 11007248,
       "end": 11009086,
       "label": "engine:buHQBind",
-      "afterLength": 2179,
-      "afterSha256": "37f7c63f6999ca1d5eb9190572f54e80653af8095a96d79e3c1317b09d6831ac"
+      "afterLength": 3032,
+      "afterSha256": "9f20e3894e9b6b500cdb887d19fa1d0c5de3f033b2a8a6997dbe3a83773a3447"
     },
     {
       "start": 11012932,
@@ -2857,7 +2857,7 @@
   "files": {
     "bible_unfolded_core_part1.js": "070613ee0326dfb68a7c62ccfb6507158c57f2d76017c0efc25435c8c1e60d0f",
     "bible_unfolded_core_part2.js": "997a761d40a846a0fc6a3a5540e49da618d25bdf79cdd27674a7657eb465db55",
-    "bible_unfolded_core_part3.js": "e002fd22b1ec0b8ad32e88680871d511c539d460805dc9a041a40d288c72adb2",
+    "bible_unfolded_core_part3.js": "8272e9ae50c08bba040a18135819380cae65d45c5b8af4f8257b5ce6d4856f95",
     "bible_unfolded_core_part4.js": "7aab3b624cfeb1fe5d1da1bda615992c1e6ca7b6406d6a517fe46e30f7f1046a",
     "bible_unfolded_core_part5.js": "5ea15b409ad52fd8bee3e4e8e224bb1e1f9528acdaee158e3164f6deb5ad89f4",
     "index.html": "365ca76d20117d0fc35df3d5c3078260272423d55a18663a01f4823b6a99683e",

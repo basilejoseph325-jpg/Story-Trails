@@ -55,12 +55,14 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
   // Reading-backup candidate intentionally upgrades the API version. Verify
   // its exact new contract before comparing unchanged game/audio behavior.
   let comparisonVersion=snapshot.backup.version;
-  if(candidate&&fs.existsSync('scripts/qa_live_reading_backup_model.cjs')){
+  if((candidate||snapshot.backup.version==='2.2.0-live-reading')&&fs.existsSync('scripts/qa_live_reading_backup_model.cjs')){
    assert.equal(snapshot.backup.version,'2.2.0-live-reading');
    const reading=await page.evaluate(()=>{const b=BUPlatformSaves.makeBackup();return {format:b.extensions.readingState?.format,version:b.extensions.readingState?.version,keys:Object.keys(b.extensions.readingState?.entries||{}).sort(),valid:BUPlatformSaves.dryRun(b).readingStateIncluded};});
    assert.deepEqual(reading,{format:'BibleUnfoldedReadingLIVE',version:1,keys:[0,1,2,3].flatMap(i=>['buLiveGuideLast:'+i,'buLiveGuideFinished:'+i]).concat('bu-daily-insight-live-v1').sort(),valid:true});
-   assert.equal(snapshots[0].backup.version,'2.1.0-live');
-   comparisonVersion='2.1.0-live'; // Only this explicitly verified metadata differs.
+   if(candidate){
+    assert(['2.1.0-live','2.2.0-live-reading'].includes(snapshots[0].backup.version),'Unknown baseline backup contract');
+    comparisonVersion=snapshots[0].backup.version; // Normalize only a verified legacy baseline; current baselines match exactly.
+   }
   }
   const comparable={modes,audio:snapshot.audio,announcer:snapshot.announcer,backup:{version:comparisonVersion,bound:snapshot.backup.bound},testBanner:snapshot.testBanner,equipped:snapshot.wallet.equipped};snapshots.push(comparable);assert.deepEqual(errors,[]);evidence.profiles.push({candidate,...snapshot,modes});await context.close();
  }

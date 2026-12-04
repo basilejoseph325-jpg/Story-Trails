@@ -90,8 +90,8 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
    row.finales++;
    const before=await ledger();
    await page.$eval('#bu3857-replay',b=>b.click());
-   await page.evaluate(()=>{const root=document.getElementById('bu3857-content'),d=bu3857Current();if(BU_HQ_WORDS[d.id]){const letters=[...root.querySelectorAll('[data-buhq]')],used=new Set();for(const c of BU_HQ_WORDS[d.id].answer){const b=letters.find(b=>b.textContent===c&&!used.has(b));used.add(b);b.click();}}});
-   if(id.startsWith('genesis'))assert.deepEqual(await ledger(),before,'Replay farmed rewards '+id);
+   await page.evaluate(()=>{const root=document.getElementById('bu3857-content'),d=bu3857Current();if(BU_HQ_WORDS[d.id]){const letters=[...root.querySelectorAll('[data-buhq]')],used=new Set();for(const c of BU_HQ_WORDS[d.id].answer){const b=letters.find(b=>b.textContent===c&&!used.has(b));used.add(b);b.click();}}else{const click=(a,id)=>root.querySelector('[data-action="'+a+'"][data-id="'+id+'"]').click(),{type:t,solution:s}=d.interaction;if(t==='order_cards')for(const x of s.order)click('order',x);else if(t==='route_trace')for(const x of s.path.slice(1))click('route',x);else if(t==='find_hotspots'||t==='doorframe_trace')for(const x of s.targetIds||s.markedIds)click('toggle',x);else for(const[k,v]of Object.entries(s.pairs?Object.fromEntries(s.pairs):s.assignments||s.placements||s.directionsByStage||s.filterByScene)){click('choose',k);click('assign',v)}document.getElementById('bu3857-check').click();}});
+   await page.waitForFunction(()=>!!bu3857State.solved[bu3857Current().id]);assert.deepEqual(await ledger(),before,'Replay farmed rewards '+id);
   }
   // Original nine chapters: use pointer events on visible letter controls.
   for(const id of ['genesis','eden','cain','noah','babel','abraham','moses','moses_midian','moses_bush']){
@@ -105,6 +105,7 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
     await close();await page.$eval('#bu3864-next-legacy',b=>b.click());if(n===total-1)assert.deepEqual(await ledger(),{points:prior.points+295,coins:prior.coins+70},'Early chapter bonus '+id);row.legacy++;
    }
    assert.equal(await page.evaluate(()=>mode),'done');row.finales++;
+   const replayBalance=await ledger();await open(id);await page.evaluate(()=>{const used=new Set(),tiles=[...document.querySelectorAll('#wheel .tile')];for(const ch of BEATS[stage].word){const tile=tiles.find(b=>b.textContent===ch&&!used.has(b));used.add(tile);tile.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,pointerId:1,clientX:0,clientY:0}));tile.dispatchEvent(new PointerEvent('pointerup',{bubbles:true,pointerId:1}));}});await page.waitForFunction(()=>mode==='reveal');assert.deepEqual(await ledger(),replayBalance,'Early replay farmed rewards '+id);
   }
   assert.equal(row.modern,117);assert.equal(row.legacy,84);assert.equal(row.finales,20);
   assert.deepEqual(row.overflow,[],'Active controls clipped');assert.deepEqual(row.pendingArt,[]);
