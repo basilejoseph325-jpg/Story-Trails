@@ -1,0 +1,39 @@
+name: Economy Stage 4 candidate (no deployment)
+on:
+  pull_request:
+    branches: [main]
+    paths: ['live-*', 'index.html', 'bu-platform-saves-v2.js', 'scripts/*stage4*', 'docs/stage4/**', '.github/workflows/qa-live-economy-stage4.yml']
+permissions:
+  contents: read
+jobs:
+  powerups:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: '24'}
+      - run: npm install --prefix work --no-audit --no-fund playwright@1.65.1 acorn@8.19.0 puppeteer-core@25.17.0
+      - run: ./work/node_modules/.bin/playwright install --with-deps webkit
+      - run: |
+          node scripts/build_live_stage4.cjs --check
+          node scripts/qa_live_stage4_scope.cjs
+          node scripts/qa_live_stage4_economy_model.cjs
+          node scripts/qa_live_stage4_backup_model.cjs
+          node scripts/qa_live_shared_wallet_model.cjs
+          node scripts/qa_live_reading_backup_model.cjs
+      - run: |
+          python3 -m http.server 8150 --bind 127.0.0.1 > work/stage4-http.log 2>&1 &
+          for n in $(seq 1 20); do curl -fsS http://127.0.0.1:8150/ -o /dev/null && exit 0; sleep 1; done
+          exit 1
+      - run: NODE_PATH=work/node_modules STAGE4_BROWSER=${{ matrix.browser }} STAGE4_EVIDENCE=work/powerups-${{ matrix.browser }}.json node scripts/qa_live_stage4_powerups_browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: economy-stage4-${{ matrix.browser }}
+          path: work/

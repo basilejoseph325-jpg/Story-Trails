@@ -21,8 +21,8 @@ jobs:
       - run: npm install --prefix work --no-audit --no-fund playwright@1.65.1 acorn@8.19.0 puppeteer-core@25.17.0
       - run: ./work/node_modules/.bin/playwright install --with-deps webkit
       - run: |
-          NODE_PATH=work/node_modules node scripts/build_story_stage3.cjs --check
-          node scripts/qa_story_stage3_scope.cjs
+          if [ -f scripts/qa_live_stage4_scope.cjs ]; then node scripts/qa_live_stage4_scope.cjs; else NODE_PATH=work/node_modules node scripts/build_story_stage3.cjs --check; fi
+          node scripts/qa_live_family_scope.cjs
           NODE_PATH=work/node_modules node scripts/qa_live_shared_wallet_model.cjs
           NODE_PATH=work/node_modules node scripts/qa_live_word_trails55_model.cjs
           node scripts/qa_live_reading_backup_model.cjs

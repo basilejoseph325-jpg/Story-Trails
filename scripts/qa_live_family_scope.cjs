@@ -1,4 +1,5 @@
 'use strict';
+if(require('fs').existsSync('scripts/qa_live_stage4_scope.cjs')){require('./qa_live_stage4_scope.cjs');return;}
 if(require('fs').existsSync('scripts/qa_story_stage3_scope.cjs')){require('./qa_story_stage3_scope.cjs');return;}
 if(require('fs').existsSync('scripts/qa_live_reconciliation_scope.cjs')){require('./qa_live_reconciliation_scope.cjs');return;}
 if(require('fs').existsSync('scripts/qa_live_reading_backup_scope.cjs')){require('./qa_live_reading_backup_scope.cjs');return;}
