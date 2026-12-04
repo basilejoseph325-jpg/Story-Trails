@@ -1,0 +1,677 @@
+{
+  "artifact": "/workspace/stage3-candidate-review/content-candidate-for-rereview.json",
+  "artifactSha256": "aa900933d3210a673d0cd6f1be4268114a754dc18c04c4ff30c0bccc6dfdf505",
+  "reviewer": "independent biblical/editorial reviewer; root authored corrected candidate",
+  "date": "2026-12-04",
+  "correctionChecks": [
+    {
+      "stableId": "EDEN_BEATS/1/fact",
+      "candidate": "A river flowed out of Eden to water the garden, then divided into four rivers. The account describes a well-watered home. (Genesis 2:10–14)",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Out of Eden to water garden, then branches; named branches correctly reproduce11–14. New hint adds distinct names without saying RIVER.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/2/",
+          "reference": "10–14",
+          "evidenceParaphrase": "Out of Eden to water garden, then branches; named branches correctly reproduce11–14. New hint adds distinct names without saying RIVER.",
+          "sha256": "c3d5be309a3c09b2d558c73aa7ccd9d909151b4d3728e13a23029d9b390b76d5",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/e5f22b85b7931bb3e34e25a21e46735810ebd4352ba51508a7397d98c0f6df44.html"
+        }
+      ]
+    },
+    {
+      "stableId": "NOAH_BEATS/7/fact",
+      "candidate": "When the dove couldn't find a place to land, it returned to Noah. He waited another seven days before sending it out again. He had sent the bird to see whether the floodwaters had gone down. (Genesis 8:8–12)",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Bird sent to assess waters, returns for lack of resting place, seven-day interval before next sending. No invented contrast with opening ark.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/8/",
+          "reference": "6–12",
+          "evidenceParaphrase": "Bird sent to assess waters, returns for lack of resting place, seven-day interval before next sending. No invented contrast with opening ark.",
+          "sha256": "2c7ac25888d140c6b4042a2b8f5876b78e5d5ec98f1385add9892e9927741f91",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/b66e4b0271b12e2c133545597cac1e5b44a9ff6ace7401b5505ed56e57581f80.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU3857_DATA/exodus-10/discoveries/7/explanation",
+      "candidate": "The frogs reached people's homes—even their ovens and kneading troughs. Pharaoh asked Moses and Aaron to plead with Jehovah and promised to let the people go. But when the frogs were gone, he refused to listen. (Exodus 8:1–15)",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Homes/ovens/troughs explicit; Pharaoh asks both brothers to plead and promises release; relief precedes refusal. Expanded reference covers these details.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/8/",
+          "reference": "1–15",
+          "evidenceParaphrase": "Homes/ovens/troughs explicit; Pharaoh asks both brothers to plead and promises release; relief precedes refusal. Expanded reference covers these details.",
+          "sha256": "48b06525f0150f80f12512884af3a9467f39c5ba8c4d298297774a31c5889a16",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/b529021be74cc91cdca0c56b18148461ef86ab110d7c426d9e6ac3a0c3c51f43.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU3857_DATA/exodus-10/discoveries/7/scripture/0/reference",
+      "candidate": "Exodus 8:1–15",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Homes/ovens/troughs explicit; Pharaoh asks both brothers to plead and promises release; relief precedes refusal. Expanded reference covers these details.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/8/",
+          "reference": "1–15",
+          "evidenceParaphrase": "Homes/ovens/troughs explicit; Pharaoh asks both brothers to plead and promises release; relief precedes refusal. Expanded reference covers these details.",
+          "sha256": "48b06525f0150f80f12512884af3a9467f39c5ba8c4d298297774a31c5889a16",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/b529021be74cc91cdca0c56b18148461ef86ab110d7c426d9e6ac3a0c3c51f43.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU3857_DATA/exodus-11/discoveries/2/progressiveHints/2/text",
+      "candidate": "Some of Pharaoh's servants brought their own servants and livestock into the houses when they heard Jehovah's warning.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Pharaoh servants are actors bringing their own servants/livestock indoors; correctly distinguishes masters from sheltered servants.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/9/",
+          "reference": "18–26",
+          "evidenceParaphrase": "Pharaoh servants are actors bringing their own servants/livestock indoors; correctly distinguishes masters from sheltered servants.",
+          "sha256": "24572975a0b0d8d86d6ffbc8c6e1ed8114a239a17e9bdd642a2729117a77076b",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/61af668820cccd56de4202a11035f459c94c7a0729fe92bfd4817dd263b11036.html"
+        }
+      ]
+    },
+    {
+      "stableId": "NOAH_BEATS/0/hint",
+      "candidate": "He was the father of Shem, Ham and Japheth.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Shem/Ham/Japheth explicitly sons; concrete independent family clue instead of repeating righteous walking-with-God prompt.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/6/",
+          "reference": "9–10",
+          "evidenceParaphrase": "Shem/Ham/Japheth explicitly sons; concrete independent family clue instead of repeating righteous walking-with-God prompt.",
+          "sha256": "e2ffdcd2988ce4e80b525085af36d96a17ba13a590ce5cf25f21d51610b13389",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/273ff71e54d706a033679886d9f01f193a207b985def4d04a48354a9e6b6c698.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU28_STORY_HINTS/noah/NOAH",
+      "candidate": "He was the father of Shem, Ham and Japheth.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Shem/Ham/Japheth explicitly sons; concrete independent family clue instead of repeating righteous walking-with-God prompt.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/6/",
+          "reference": "9–10",
+          "evidenceParaphrase": "Shem/Ham/Japheth explicitly sons; concrete independent family clue instead of repeating righteous walking-with-God prompt.",
+          "sha256": "e2ffdcd2988ce4e80b525085af36d96a17ba13a590ce5cf25f21d51610b13389",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/273ff71e54d706a033679886d9f01f193a207b985def4d04a48354a9e6b6c698.html"
+        }
+      ]
+    },
+    {
+      "stableId": "ABRAHAM_BEATS/4/hint",
+      "candidate": "Her name was later changed to Sarah.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Sarai renamed Sarah. Later name gives concrete new assistance without printing original-name answer.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/17/",
+          "reference": "15",
+          "evidenceParaphrase": "Sarai renamed Sarah. Later name gives concrete new assistance without printing original-name answer.",
+          "sha256": "f3ceacbcc63803c9845b0aad4e3373b9f8b8441c389c0c3fbe5e545a73d7b888",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/af80ea9775d46e84706bc7ae97b61e94f675643a7b64bcdb235698f62a148212.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU28_STORY_HINTS/abraham/SARAI",
+      "candidate": "Her name was later changed to Sarah.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Sarai renamed Sarah. Later name gives concrete new assistance without printing original-name answer.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/17/",
+          "reference": "15",
+          "evidenceParaphrase": "Sarai renamed Sarah. Later name gives concrete new assistance without printing original-name answer.",
+          "sha256": "f3ceacbcc63803c9845b0aad4e3373b9f8b8441c389c0c3fbe5e545a73d7b888",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/af80ea9775d46e84706bc7ae97b61e94f675643a7b64bcdb235698f62a148212.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU_HQ_WORDS/g08-d04/explanation",
+      "candidate": "Abraham asked whether righteous people would be swept away along with the wicked. He appealed to Jehovah's justice, asking whether the Judge of all the earth would do what is right.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Righteous/wicked contrast and Judge doing right explicitly support justice; removes unrelated modern resurrection aside.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/18/",
+          "reference": "23–25",
+          "evidenceParaphrase": "Righteous/wicked contrast and Judge doing right explicitly support justice; removes unrelated modern resurrection aside.",
+          "sha256": "f127455a2a821197fc2b9eac265b9068f5a16290135049e9be00d3c454b8c2a1",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/ab859fa69c1d98889a5442f4c0d8a44ce1b678a609c176084ccb64083413a481.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU3857_DATA/genesis_ep09/discoveries/0/scripture/0/reference",
+      "candidate": "Genesis 23:1–20; 24:1–10",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Verse10 includes preparation supplies/camels and travel; chapter23 supports burial/purchase. Expanded reference now covers full context.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/24/",
+          "reference": "1–10",
+          "evidenceParaphrase": "Verse10 includes preparation supplies/camels and travel; chapter23 supports burial/purchase. Expanded reference now covers full context.",
+          "sha256": "a77f4f301e666040a4dcbcfb78f3191934104fc4d42005e985f116107ac3cae9",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/e13748ff855924675640e957ca587d6c3988c3109a7d0e23893225762ad17a46.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU3857_DATA/genesis_ep09/discoveries/1/scripture/0/reference",
+      "candidate": "Genesis 24:5–21",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Verses11–21 support well prayer and observing response in explanation; oath unwilling condition retained in5–8.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/24/",
+          "reference": "5–21",
+          "evidenceParaphrase": "Verses11–21 support well prayer and observing response in explanation; oath unwilling condition retained in5–8.",
+          "sha256": "a77f4f301e666040a4dcbcfb78f3191934104fc4d42005e985f116107ac3cae9",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/e13748ff855924675640e957ca587d6c3988c3109a7d0e23893225762ad17a46.html"
+        }
+      ]
+    },
+    {
+      "stableId": "EDEN_BEATS/1/hint",
+      "candidate": "Its branches were named Pishon, Gihon, Hiddekel and Euphrates.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Out of Eden to water garden, then branches; named branches correctly reproduce11–14. New hint adds distinct names without saying RIVER.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/2/",
+          "reference": "10–14",
+          "evidenceParaphrase": "Out of Eden to water garden, then branches; named branches correctly reproduce11–14. New hint adds distinct names without saying RIVER.",
+          "sha256": "c3d5be309a3c09b2d558c73aa7ccd9d909151b4d3728e13a23029d9b390b76d5",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/e5f22b85b7931bb3e34e25a21e46735810ebd4352ba51508a7397d98c0f6df44.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU28_STORY_HINTS/eden/RIVER",
+      "candidate": "Its branches were named Pishon, Gihon, Hiddekel and Euphrates.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Out of Eden to water garden, then branches; named branches correctly reproduce11–14. New hint adds distinct names without saying RIVER.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/2/",
+          "reference": "10–14",
+          "evidenceParaphrase": "Out of Eden to water garden, then branches; named branches correctly reproduce11–14. New hint adds distinct names without saying RIVER.",
+          "sha256": "c3d5be309a3c09b2d558c73aa7ccd9d909151b4d3728e13a23029d9b390b76d5",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/e5f22b85b7931bb3e34e25a21e46735810ebd4352ba51508a7397d98c0f6df44.html"
+        }
+      ]
+    },
+    {
+      "stableId": "EDEN_BEATS/2/hint",
+      "candidate": "Its name included ‘the knowledge of good and bad’.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Knowledge of good and bad is exact distinctive name element. Does not print TREE target; adds content beyond growing thing.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/2/",
+          "reference": "16–17",
+          "evidenceParaphrase": "Knowledge of good and bad is exact distinctive name element. Does not print TREE target; adds content beyond growing thing.",
+          "sha256": "c3d5be309a3c09b2d558c73aa7ccd9d909151b4d3728e13a23029d9b390b76d5",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/e5f22b85b7931bb3e34e25a21e46735810ebd4352ba51508a7397d98c0f6df44.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU28_STORY_HINTS/eden/TREE",
+      "candidate": "Its name included ‘the knowledge of good and bad’.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Knowledge of good and bad is exact distinctive name element. Does not print TREE target; adds content beyond growing thing.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/2/",
+          "reference": "16–17",
+          "evidenceParaphrase": "Knowledge of good and bad is exact distinctive name element. Does not print TREE target; adds content beyond growing thing.",
+          "sha256": "c3d5be309a3c09b2d558c73aa7ccd9d909151b4d3728e13a23029d9b390b76d5",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/e5f22b85b7931bb3e34e25a21e46735810ebd4352ba51508a7397d98c0f6df44.html"
+        }
+      ]
+    },
+    {
+      "stableId": "NOAH_BEATS/8/hint",
+      "candidate": "Oil from its fruit was widely used in Bible times.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Publication identifies tree exceptional value, chief fruit value in oil, extensive cultivation. Widely used oil is supported summary and distinct helpful clue.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Olive/",
+          "reference": "fruit/oil and groves paragraphs",
+          "evidenceParaphrase": "Publication identifies tree exceptional value, chief fruit value in oil, extensive cultivation. Widely used oil is supported summary and distinct helpful clue.",
+          "sha256": "afe4e23e19c9d9be801b18b6ad917ffc08ea0380381a8a096bd8397d9ec3c485",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/8b50e9a4a46d495dd857b0bc5874311cd8e065d438ce405918c399638ddd91fa.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU28_STORY_HINTS/noah/OLIVE",
+      "candidate": "Oil from its fruit was widely used in Bible times.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Publication identifies tree exceptional value, chief fruit value in oil, extensive cultivation. Widely used oil is supported summary and distinct helpful clue.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Olive/",
+          "reference": "fruit/oil and groves paragraphs",
+          "evidenceParaphrase": "Publication identifies tree exceptional value, chief fruit value in oil, extensive cultivation. Widely used oil is supported summary and distinct helpful clue.",
+          "sha256": "afe4e23e19c9d9be801b18b6ad917ffc08ea0380381a8a096bd8397d9ec3c485",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/8b50e9a4a46d495dd857b0bc5874311cd8e065d438ce405918c399638ddd91fa.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BABEL_BEATS/5/hint",
+      "candidate": "The builders described its top as being in the heavens.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Builders explicitly say top in heavens. Replaces unstated skyline intention with their actual description.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/11/",
+          "reference": "4",
+          "evidenceParaphrase": "Builders explicitly say top in heavens. Replaces unstated skyline intention with their actual description.",
+          "sha256": "cedf65ce00fd03473fa5edd356078cd7d564e760436ef08800a0f02a09bd79a9",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/d6cec616a4c60f702e99ddd8a2dcbfcf27851f1963a85bcd005823939e927df0.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU28_STORY_HINTS/babel/TOWER",
+      "candidate": "The builders described its top as being in the heavens.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Builders explicitly say top in heavens. Replaces unstated skyline intention with their actual description.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/11/",
+          "reference": "4",
+          "evidenceParaphrase": "Builders explicitly say top in heavens. Replaces unstated skyline intention with their actual description.",
+          "sha256": "cedf65ce00fd03473fa5edd356078cd7d564e760436ef08800a0f02a09bd79a9",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/d6cec616a4c60f702e99ddd8a2dcbfcf27851f1963a85bcd005823939e927df0.html"
+        }
+      ]
+    },
+    {
+      "stableId": "MOSES_MIDIAN_BEATS/8/hint",
+      "candidate": "Zipporah gave birth to him while Moses was living in Midian.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Moses lives Midian, marries Zipporah, son born/named Gershom. New family connection adds distinct help.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/2/",
+          "reference": "15–22",
+          "evidenceParaphrase": "Moses lives Midian, marries Zipporah, son born/named Gershom. New family connection adds distinct help.",
+          "sha256": "56272b194a3f0e941c73ef33376dae4f585c40e12a07c3ae7998f47519fe1604",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/75b41e475e6ef731d2bc043d0aa76c38a1eefd177ea77d3aa23a986af3cb0e1a.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU28_STORY_HINTS/moses_midian/GERSHOM",
+      "candidate": "Zipporah gave birth to him while Moses was living in Midian.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Moses lives Midian, marries Zipporah, son born/named Gershom. New family connection adds distinct help.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/2/",
+          "reference": "15–22",
+          "evidenceParaphrase": "Moses lives Midian, marries Zipporah, son born/named Gershom. New family connection adds distinct help.",
+          "sha256": "56272b194a3f0e941c73ef33376dae4f585c40e12a07c3ae7998f47519fe1604",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/75b41e475e6ef731d2bc043d0aa76c38a1eefd177ea77d3aa23a986af3cb0e1a.html"
+        }
+      ]
+    },
+    {
+      "stableId": "CAIN_BEATS/9/hint",
+      "candidate": "Jehovah paired this word with ‘fugitive’ when describing Cain's life after his brother's murder.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Verse12 pairs wanderer with fugitive; revised hint avoids overclaim that Cain never thereafter settled anywhere.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/4/",
+          "reference": "11–17",
+          "evidenceParaphrase": "Verse12 pairs wanderer with fugitive; revised hint avoids overclaim that Cain never thereafter settled anywhere.",
+          "sha256": "a1a91759516e8d5fa600e8b9943c568de6f8aa7056a8c35ecbfbfc61bb7de80c",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/1fd619155e59add59be317d82b593eee9b8d3a6e561e0f1d29d20ac5c9ad7432.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU28_STORY_HINTS/cain/WANDERER",
+      "candidate": "Jehovah paired this word with ‘fugitive’ when describing Cain's life after his brother's murder.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Verse12 pairs wanderer with fugitive; revised hint avoids overclaim that Cain never thereafter settled anywhere.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/4/",
+          "reference": "11–17",
+          "evidenceParaphrase": "Verse12 pairs wanderer with fugitive; revised hint avoids overclaim that Cain never thereafter settled anywhere.",
+          "sha256": "a1a91759516e8d5fa600e8b9943c568de6f8aa7056a8c35ecbfbfc61bb7de80c",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/1fd619155e59add59be317d82b593eee9b8d3a6e561e0f1d29d20ac5c9ad7432.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU_HQ_WORDS/g11-d07/hint1",
+      "candidate": "He was Rachel's first son; Leah and the two servants already had children.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Rachel first son follows children of Leah and servants. Main verse24 explicitly says Jehovah adding another son. Hint2 draws on attested naming words; no invention of a newly-born second child.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/30/",
+          "reference": "1–24",
+          "evidenceParaphrase": "Rachel first son follows children of Leah and servants. Main verse24 explicitly says Jehovah adding another son. Hint2 draws on attested naming words; no invention of a newly-born second child.",
+          "sha256": "0168366a0a61a5efa6072ca5e7858ea359c3e8151f689104eeeddc33f3fb77b0",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/d90150d7d68f3013bb77790a58f9d69bf6f5636832a56eab728e2b7770b6aca2.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU_HQ_WORDS/g11-d07/hint2",
+      "candidate": "Rachel spoke of Jehovah adding another son when she named him.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Rachel first son follows children of Leah and servants. Main verse24 explicitly says Jehovah adding another son. Hint2 draws on attested naming words; no invention of a newly-born second child.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/30/",
+          "reference": "1–24",
+          "evidenceParaphrase": "Rachel first son follows children of Leah and servants. Main verse24 explicitly says Jehovah adding another son. Hint2 draws on attested naming words; no invention of a newly-born second child.",
+          "sha256": "0168366a0a61a5efa6072ca5e7858ea359c3e8151f689104eeeddc33f3fb77b0",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/d90150d7d68f3013bb77790a58f9d69bf6f5636832a56eab728e2b7770b6aca2.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU_HQ_WORDS/g11-d07/hint3",
+      "candidate": "Pharaoh later put him in charge of Egypt's food supply.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Pharaoh appoints Joseph over Egypt, Joseph oversees grain storage/distribution. Food-supply responsibility is direct contextual summary. Separate official reference supports stronger concrete future-life clue.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/41/",
+          "reference": "37–57",
+          "evidenceParaphrase": "Pharaoh appoints Joseph over Egypt, Joseph oversees grain storage/distribution. Food-supply responsibility is direct contextual summary. Separate official reference supports stronger concrete future-life clue.",
+          "sha256": "0c04c6c503c5219390c5aa6e00d04f505f6b180d80c2a4f9901ab670ac73f263",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/4e01e34809e49092332578e1aa67de2d1251746b2e7b95dacd4402e7152b4187.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU3857_DATA/genesis_ep11/discoveries/6/scripture/1",
+      "candidate": {
+        "reference": "Genesis 41:37–57",
+        "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/41/"
+      },
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Pharaoh appoints Joseph over Egypt, Joseph oversees grain storage/distribution. Food-supply responsibility is direct contextual summary. Separate official reference supports stronger concrete future-life clue.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/41/",
+          "reference": "37–57",
+          "evidenceParaphrase": "Pharaoh appoints Joseph over Egypt, Joseph oversees grain storage/distribution. Food-supply responsibility is direct contextual summary. Separate official reference supports stronger concrete future-life clue.",
+          "sha256": "0c04c6c503c5219390c5aa6e00d04f505f6b180d80c2a4f9901ab670ac73f263",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/4e01e34809e49092332578e1aa67de2d1251746b2e7b95dacd4402e7152b4187.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU3857_DATA/exodus-11/discoveries/4/progressiveHints/0/text",
+      "candidate": "Bible accounts usually name a wind for where it comes from, rather than where it's heading.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Publication explicitly says winds usually named for source direction, east wind blowing westward. Root retains usually qualifier; useful interpretive aid before more specific stages.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Wind/",
+          "reference": "paragraph beginning Usually winds were named",
+          "evidenceParaphrase": "Publication explicitly says winds usually named for source direction, east wind blowing westward. Root retains usually qualifier; useful interpretive aid before more specific stages.",
+          "sha256": "462abb31dc9b38492ce2d89ebd9525decd3f3ab428239df03f39e2e850192c97",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/0991aa13c33c387542356af1e0e2d73685eb2cdd412a03f7f054f80589cd8fd3.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU3857_DATA/exodus-11/discoveries/4/progressiveHints/1/text",
+      "candidate": "The wind that brought the locusts came from the direction of sunrise.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Actual arrival verse13 east; removal verse19 west. Sunrise/sunset provide progressive direction reasoning without printing stage-to-label solutions. Wind-source definition from Insight Wind includes appropriate usually qualifier.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/10/",
+          "reference": "12–19",
+          "evidenceParaphrase": "Actual arrival verse13 east; removal verse19 west. Sunrise/sunset provide progressive direction reasoning without printing stage-to-label solutions. Wind-source definition from Insight Wind includes appropriate usually qualifier.",
+          "sha256": "603482b120229df4da035ddf00be094639a59cd33ed2e7a56b2ce7a75ae58cf1",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/3cac996dda6e5823847848006b82488dfa41b62d66cd3dd75d11b6db76de8df0.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU3857_DATA/exodus-11/discoveries/4/progressiveHints/2/text",
+      "candidate": "For the wind that removed the locusts, think of the direction of sunset—the opposite of the first wind.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Actual arrival verse13 east; removal verse19 west. Sunrise/sunset provide progressive direction reasoning without printing stage-to-label solutions. Wind-source definition from Insight Wind includes appropriate usually qualifier.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/10/",
+          "reference": "12–19",
+          "evidenceParaphrase": "Actual arrival verse13 east; removal verse19 west. Sunrise/sunset provide progressive direction reasoning without printing stage-to-label solutions. Wind-source definition from Insight Wind includes appropriate usually qualifier.",
+          "sha256": "603482b120229df4da035ddf00be094639a59cd33ed2e7a56b2ce7a75ae58cf1",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/3cac996dda6e5823847848006b82488dfa41b62d66cd3dd75d11b6db76de8df0.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU3857_DATA/exodus-12/discoveries/3/progressiveHints/1/text",
+      "candidate": "One form of the pillar lit the route after sunset, so the people could keep traveling.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Verse21 connects night fire with light for continuing travel. Stage2 describes function; stage3 directs matching without naming fire/night labels. Stage1 now provides continuous-guidance context; complete active chain passes.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/13/",
+          "reference": "20–22",
+          "evidenceParaphrase": "Verse21 connects night fire with light for continuing travel. Stage2 describes function; stage3 directs matching without naming fire/night labels. Stage1 separately remains under final check.",
+          "sha256": "3424eb5d3205d1ed81e6bbdbc3db8e0c05b2683c5a4bb5f2fcf652d372bf6829",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/369e4662eddba00e5edc278020e596534a9d60dd03336566e00c40092d7a8e4b.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU3857_DATA/exodus-12/discoveries/3/progressiveHints/2/text",
+      "candidate": "Match the light-giving form with nighttime travel, and the other form with daytime travel.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Verse21 connects night fire with light for continuing travel. Stage2 describes function; stage3 directs matching without naming fire/night labels. Stage1 now provides continuous-guidance context; complete active chain passes.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/13/",
+          "reference": "20–22",
+          "evidenceParaphrase": "Verse21 connects night fire with light for continuing travel. Stage2 describes function; stage3 directs matching without naming fire/night labels. Stage1 separately remains under final check.",
+          "sha256": "3424eb5d3205d1ed81e6bbdbc3db8e0c05b2683c5a4bb5f2fcf652d372bf6829",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/369e4662eddba00e5edc278020e596534a9d60dd03336566e00c40092d7a8e4b.html"
+        }
+      ]
+    },
+    {
+      "stableId": "BU3857_DATA/exodus-12/discoveries/3/progressiveHints/0/text",
+      "candidate": "Jehovah used the pillar to lead Israel on their route, and it didn't leave them when night came.",
+      "decision": "retain",
+      "factual": "pass",
+      "readability": "pass: natural first-read wording",
+      "activeHintFairness": "pass where applicable: target labels not printed as full solution",
+      "reason": "Exodus13:21–22 expressly gives guiding purpose and continuous day/night presence. New first hint adds source context, second supplies nighttime-light function, third guides matching. Natural wording, no form-label solution printed.",
+      "sources": [
+        {
+          "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/13/",
+          "reference": "20–22",
+          "evidenceParaphrase": "Exodus13:21–22 expressly gives guiding purpose and continuous day/night presence. New first hint adds source context, second supplies nighttime-light function, third guides matching. Natural wording, no form-label solution printed.",
+          "sha256": "3424eb5d3205d1ed81e6bbdbc3db8e0c05b2683c5a4bb5f2fcf652d372bf6829",
+          "retrievalStatus": 200,
+          "cache": "/workspace/stage3-editorial-review/cache/369e4662eddba00e5edc278020e596534a9d60dd03336566e00c40092d7a8e4b.html"
+        }
+      ]
+    }
+  ],
+  "correctionCount": 34,
+  "scope": "Full400 original rows plus contextual corrections; final full-context re-review of revised items; initial untouched rows carried with explicit original source evidence",
+  "decision": "APPROVE corrected editorial content at exact reviewed artifact hash",
+  "remaining": [],
+  "originalReviewArtifactSha256": "29ca0ab5070c57297571b19ce731f138270fadb05f7dadcadfed20969ae98327",
+  "originalCoverage": {
+    "discoveriesReviewed": 161,
+    "pendingDiscoveryFieldsReviewed": 383,
+    "endingsReviewed": 8,
+    "hintMapsReviewed": 9,
+    "totalPendingFieldsAccountedFor": 400,
+    "mapMembersReviewed": 84,
+    "freshOfficialSourcesRetrieved": 57,
+    "coverageExceptions": []
+  },
+  "limits": [
+    "Editorial/source/answer-fairness/readability/active-hint approval only; no runtime, device, wallet, persistence, artwork, navigation, release or deployment certification.",
+    "Inactive legacy g07–g09 discovery interaction hints are not active hint UI; wordWheel help reviewed as actual surface.",
+    "Root authored corrected text; reviewer did not edit runtime content."
+  ]
+}

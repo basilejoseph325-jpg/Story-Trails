@@ -1,0 +1,20 @@
+[
+  {
+    "engine": "chromium",
+    "width": 320,
+    "hintDiscoveries": 201,
+    "receiptRecovery": true,
+    "failedWrites": true,
+    "revealOnce": true,
+    "backupRoundTrip": true
+  },
+  {
+    "engine": "chromium",
+    "width": 430,
+    "hintDiscoveries": 201,
+    "receiptRecovery": true,
+    "failedWrites": true,
+    "revealOnce": true,
+    "backupRoundTrip": true
+  }
+]

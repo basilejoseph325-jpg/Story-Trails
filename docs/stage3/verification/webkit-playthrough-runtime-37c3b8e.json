@@ -1,0 +1,25 @@
+{
+  "viewports": [
+    {
+      "width": 320,
+      "height": 568,
+      "modern": 117,
+      "legacy": 84,
+      "finales": 20,
+      "hints": [],
+      "overflow": [],
+      "pendingArt": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "modern": 117,
+      "legacy": 84,
+      "finales": 20,
+      "hints": [],
+      "overflow": [],
+      "pendingArt": []
+    }
+  ],
+  "errors": []
+}

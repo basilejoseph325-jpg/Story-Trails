@@ -1,0 +1,44 @@
+name: Story Stage 3 candidate (no deployment)
+on:
+  pull_request:
+    branches: [main]
+    paths: ['bible_unfolded_core_part*.js', 'index.html', 'journey-progress-caption.js', 'story-adventure-*.js', 'story-adventure-assistance.css', 'story-chapter-complete-v2-test.js', 'scripts/*story*', 'scripts/stage3/**', 'docs/stage3/**', '.github/workflows/qa-live-story-stage3.yml']
+permissions:
+  contents: read
+jobs:
+  story:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: '24'}
+      - run: npm install --prefix work --no-audit --no-fund playwright@1.65.1 acorn@8.19.0 puppeteer-core@25.17.0
+      - run: ./work/node_modules/.bin/playwright install --with-deps webkit
+      - run: |
+          NODE_PATH=work/node_modules node scripts/build_story_stage3.cjs --check
+          node scripts/qa_story_stage3_scope.cjs
+          NODE_PATH=work/node_modules node scripts/qa_live_shared_wallet_model.cjs
+          NODE_PATH=work/node_modules node scripts/qa_live_word_trails55_model.cjs
+          node scripts/qa_live_reading_backup_model.cjs
+          BU_SHARED_WALLET_QA=1 NODE_PATH=work/node_modules node scripts/qa_issue13_safety.cjs
+      - run: |
+          git worktree add --detach /tmp/stage3-baseline cd8c83ded288afed121ef9d3e68dda745858bdf2
+          python3 -m http.server 8140 --bind 127.0.0.1 > work/candidate-http.log 2>&1 &
+          python3 -m http.server 8141 --bind 127.0.0.1 --directory /tmp/stage3-baseline > work/baseline-http.log 2>&1 &
+          for n in $(seq 1 20); do curl -fsS http://127.0.0.1:8140/ -o /dev/null && curl -fsS http://127.0.0.1:8141/ -o /dev/null && exit 0; sleep 1; done
+          exit 1
+      - run: NODE_PATH=work/node_modules STORY_BROWSER=${{ matrix.browser }} STORY_URL=http://127.0.0.1:8140/index.html LIVE_BASELINE_URL=http://127.0.0.1:8141/index.html STORY_EVIDENCE=work/story-${{ matrix.browser }}.json node scripts/qa_story_stage3_browser.cjs
+      - run: NODE_PATH=work/node_modules STORY_BROWSER=${{ matrix.browser }} STORY_URL=http://127.0.0.1:8140/index.html STORY_EVIDENCE=work/faults-${{ matrix.browser }}.json node scripts/qa_story_stage3_faults.cjs
+      - if: matrix.browser == 'chromium'
+        run: NODE_PATH=work/node_modules STORY_URL=http://127.0.0.1:8140/index.html LIVE_BASELINE_URL=http://127.0.0.1:8141/index.html node scripts/qa_issue13_regression.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: story-stage3-${{ matrix.browser }}
+          path: work/*.json

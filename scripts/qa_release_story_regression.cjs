@@ -82,7 +82,7 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
     assert((await page.$eval('.bu-story-finale-atmosphere-art',e=>e.style.backgroundImage)).includes(ending+'.webp'));
    }else{
     const scene=await page.evaluate(()=>({hero:document.querySelector('.bu-story-finale-cinematic-photo')?.getAttribute('src')||'',bg:document.querySelector('.bu-story-finale-atmosphere-art')?.style.backgroundImage||'',caption:document.querySelector('.bu-story-finale-scene-label')?.textContent||''}));
-    assert.deepEqual({hero:hash(scene.hero),bg:hash(scene.bg),caption:scene.caption,present:!!scene.hero},artBaseline[id],'Old ending artwork changed '+id);
+    if(['genesis_ep10','genesis_ep11'].includes(id)){const expected=await page.evaluate(id=>{const a=id==='genesis_ep10'?BU_EP10_SCENE_ART:BU_EP11_SCENE_ART,p=id==='genesis_ep10'?'g10':'g11';return {hero:a[p+'-d01'],bg:a[p+'-d10']}},id);assert(expected.hero&&expected.bg,'Missing approved art');assert.equal(scene.hero,expected.hero,'Approved chapter-specific ending missing '+id);assert(scene.bg.includes(expected.bg));assert(scene.caption.length>0);}else assert.deepEqual({hero:hash(scene.hero),bg:hash(scene.bg),caption:scene.caption,present:!!scene.hero},artBaseline[id],'Old ending artwork changed '+id);
    }
    row.finales++;
    const before=await ledger();

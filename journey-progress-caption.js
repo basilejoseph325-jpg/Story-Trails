@@ -56,7 +56,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
    No Visual Lab TEST banner, no change to Daily Discovery or other modes. */
 (()=>{if(document.getElementById('bu-story-chapter-complete-v2-css'))return;const l=document.createElement('link');l.id='bu-story-chapter-complete-v2-css';l.rel='stylesheet';l.href='story-chapter-complete-v2-test.css?v=20261105-live-v11-approved';document.head.appendChild(l)})();
 (()=>{if(document.getElementById('bu-story-finale-stage-v11-css'))return;const l=document.createElement('link');l.id='bu-story-finale-stage-v11-css';l.rel='stylesheet';l.href='story-finale-structural-parity-v11.css?v=20261105-live-paired-v11b';document.head.appendChild(l)})();
-(()=>{if(document.getElementById('bu-story-chapter-complete-v2-js'))return;const s=document.createElement('script');s.id='bu-story-chapter-complete-v2-js';s.src='story-chapter-complete-v2-test.js?v=genesis13-14-current-v1';s.defer=true;document.head.appendChild(s)})();
+(()=>{if(document.getElementById('bu-story-chapter-complete-v2-js'))return;const s=document.createElement('script');s.id='bu-story-chapter-complete-v2-js';s.src='story-chapter-complete-v2-test.js?v=live-story-stage3-20261204-v1';s.defer=true;document.head.appendChild(s)})();
 
 
 /* LIVE owner-approved Behind the Name: bronze/enamel answer screen and
@@ -245,7 +245,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
    if(window.BULiveWalletSession&&!await window.BULiveWalletSession.ready){cancel();return;}
    if(frozen()){cancel();return;}
    await wait(()=>!!window.BUStoryGenesis12Test);
-   await script('bu-story-release-compat','story-adventure-release-compat.js?v=genesis13-14-current-v1');
+   await script('bu-story-release-compat','story-adventure-release-compat.js?v=live-story-stage3-20261204-v1');
    await script('bu-story-genesis13-release-loader','story-adventure-episode13-release.js?v=genesis13-14-current-v1');
    await wait(()=>['ready','failed'].includes(window.BUStoryGenesis13Test?.status));
    if(window.BUStoryGenesis13Test.status!=='ready')throw Error(window.BUStoryGenesis13Test.error);

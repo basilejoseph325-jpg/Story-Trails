@@ -1,0 +1,458 @@
+[
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/acts/7/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/adc1f2555aa4f8acf0b572ff544d496922583b04bcdf06e0b858be91c37670db.html",
+    "sha256": "71edaba1215cad6f4f72228280d78a81b53780d46079c23b161cd2b3b7faa338",
+    "retrievedUtc": "2026-12-04T00:48:56.245282+00:00",
+    "textSha256": "a36428924d761df7ac4ed4500b12f1c2f98f06c688686999ad979d32c4427f70"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/daniel/1/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/ff6f2694a62dac1ceb2b2a76b4de702727bb3f8542c1b65a18b3ad772df31607.html",
+    "sha256": "9887f96a28d559dcc47301f69de593857f3965484b855ecd53f65903c5355806",
+    "retrievedUtc": "2026-12-04T00:48:49.762498+00:00",
+    "textSha256": "f620018d5c3c4f5e7ba62f07a09cfee74895d11eaac6d5f0299c3278ff8bf81f"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/10/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/3cac996dda6e5823847848006b82488dfa41b62d66cd3dd75d11b6db76de8df0.html",
+    "sha256": "603482b120229df4da035ddf00be094639a59cd33ed2e7a56b2ce7a75ae58cf1",
+    "retrievedUtc": "2026-12-04T00:48:53.356717+00:00",
+    "textSha256": "62807f8512dbccf5b3d70cfa02d0237ccdd5267631b9f08eb973dfdda9596c73"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/11/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/1a19910ccbd28eac6094628e33457b1899170afce4eb283a9cd3edbc84ed9d77.html",
+    "sha256": "86ab773e12c7aebf9d3a31dfb46dc7212a77f79fff70a3ec9e2e11396282baa6",
+    "retrievedUtc": "2026-12-04T00:48:54.506195+00:00",
+    "textSha256": "1ff8ee3778c258f3570757ec5a86b88477cada31ca225333e0144b9100a8e927"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/12/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/ca1cdb7f626f5bf9f213c98ce4eb7fe69471f071590b22e7aea894bd3fc5ab4b.html",
+    "sha256": "66fc830018e28ae4d35bcd52e28cb584966ea3b835219184ed1a4c058cb1d3be",
+    "retrievedUtc": "2026-12-04T00:48:54.249837+00:00",
+    "textSha256": "95188987d1caeab50913b593fb89b3c33cad5e866c85bd4f9b0568eab1bcf274"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/13/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/369e4662eddba00e5edc278020e596534a9d60dd03336566e00c40092d7a8e4b.html",
+    "sha256": "3424eb5d3205d1ed81e6bbdbc3db8e0c05b2683c5a4bb5f2fcf652d372bf6829",
+    "retrievedUtc": "2026-12-04T00:48:53.797508+00:00",
+    "textSha256": "c65f877ba5777aeadb377ac9d5bf52c9a33a3b8131f188c675a0e9e931f17434"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/14/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/9618c3dac488c95f59301737180a232401e308817c46c7bb15a88eba177afaf7.html",
+    "sha256": "0f987a8ad232bcfaf3c0e1c856f81a775472579fad3120576c5e7d132a48a2f4",
+    "retrievedUtc": "2026-12-04T00:48:54.187459+00:00",
+    "textSha256": "1a7b42d5ac0c505b88c129ebbcd2400b3b2a353879f680569bd2ef4b0e899927"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/15/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/e34d005ab46321a6742d541fd516c60fff2951a6aa7567f60c46029f6df0d09e.html",
+    "sha256": "8baa89142047990e5ca867825dcc831e1c1d56bc56638815d53fb5236b6775b6",
+    "retrievedUtc": "2026-12-04T00:48:54.901195+00:00",
+    "textSha256": "17e1ec47b1cca7f8e4ee8f647dba24b871cca30e770e94a544c225a8ba212943"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/2/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/75b41e475e6ef731d2bc043d0aa76c38a1eefd177ea77d3aa23a986af3cb0e1a.html",
+    "sha256": "56272b194a3f0e941c73ef33376dae4f585c40e12a07c3ae7998f47519fe1604",
+    "retrievedUtc": "2026-12-04T00:48:54.624453+00:00",
+    "textSha256": "520022efb2f2dfb58146e696cebd87d0dd060b683277445c1c955f84ba885b69"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/3/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/c8e4fca01261f52e7e3b52e12d1a34ebf306b18865ff5c59c71e81a6910cea3b.html",
+    "sha256": "9498d19f9defd82233ffc7a50e9fb07b639395dfadbbe08793d299c600796f5c",
+    "retrievedUtc": "2026-12-04T00:48:53.575436+00:00",
+    "textSha256": "7ffcc6a3844fd5694b4b91337d477935600d02fb7c88bfe38989d245f85cccac"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/4/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/315e4a60be0d68322f33967cfff348731894837e4000f901a274634933e28e9d.html",
+    "sha256": "4808405b4fd198ebe1bdd4270ef04b6796808bf4430b41913dc648358406d0d6",
+    "retrievedUtc": "2026-12-04T00:48:59.428427+00:00",
+    "textSha256": "6a913ce7262f60df5aa3baa1adb22f2ded782acbb6b46c463dae4fd6ef878a02"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/5/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/df2d5af9667bfcc19d98a131a0045caec0509989179d7e6a1559001ccc2670c1.html",
+    "sha256": "fb2bed639a22c960de58176e8dbd7b6e357c3cff251238afd91f97b90eb8701e",
+    "retrievedUtc": "2026-12-04T00:48:57.797176+00:00",
+    "textSha256": "4f8516d914857d6a1c41bcd4d2acf3581743af6764ab78cf7e69610cf2f7a31b"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/6/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/c602f383daddc6b839f8e842bdcecc830caae885945811031da8f1c818c0fed7.html",
+    "sha256": "9097f5e985b46a9d6175bac6fc09e70857cdd179af808051b08be0e3c37b9e59",
+    "retrievedUtc": "2026-12-04T00:49:00.327256+00:00",
+    "textSha256": "b63bacedc0e1c695c63653553dc09ad226e1cef59b26b8f91925d98f9629ceb3"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/7/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/72f6a143a048b9a669bebac4a96f1c533c45080c57e7eb8e9e766d5eb9fc4ea2.html",
+    "sha256": "b6fe16b28423aaca04e67fae3b063d3a39f1a4e471fd409179423cfb7c828908",
+    "retrievedUtc": "2026-12-04T00:48:54.383459+00:00",
+    "textSha256": "c8a2ac3078beeab553911fde548aaf2e6b436e7c48820053a4eb07b3edd76a95"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/8/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/b529021be74cc91cdca0c56b18148461ef86ab110d7c426d9e6ac3a0c3c51f43.html",
+    "sha256": "48b06525f0150f80f12512884af3a9467f39c5ba8c4d298297774a31c5889a16",
+    "retrievedUtc": "2026-12-04T00:48:59.330995+00:00",
+    "textSha256": "dc66574cf7d4bd95d5fbd3b99bd61495ca7308556357d56cc1c65974290aabeb"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/exodus/9/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/61af668820cccd56de4202a11035f459c94c7a0729fe92bfd4817dd263b11036.html",
+    "sha256": "24572975a0b0d8d86d6ffbc8c6e1ed8114a239a17e9bdd642a2729117a77076b",
+    "retrievedUtc": "2026-12-04T00:48:58.076235+00:00",
+    "textSha256": "04022ff1d4707d0de20fdbc14cd07954fee4381b9e675ffdf080516853c4ea4b"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/1/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/a7a10d33c2c35df1815447530c19d04c3a572913e4ea38101763762ea42859c7.html",
+    "sha256": "b29eddb274223e3a556a01b63bc5e876300b51efcb820de7d661c4a16a6cb077",
+    "retrievedUtc": "2026-12-04T00:48:54.800050+00:00",
+    "textSha256": "c3b64128f1a0fd93023b91b74f248015441bc75b188267649f75885938d7c1cc"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/11/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/d6cec616a4c60f702e99ddd8a2dcbfcf27851f1963a85bcd005823939e927df0.html",
+    "sha256": "cedf65ce00fd03473fa5edd356078cd7d564e760436ef08800a0f02a09bd79a9",
+    "retrievedUtc": "2026-12-04T00:48:59.320042+00:00",
+    "textSha256": "0be9f28e276b9d6149f28abe8910b32264987646c2b149ac4a61138bd0a30a40"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/12/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/6e589f6e10246c50aafe03a7a13d357c63378bea8bd962646d4e3a9bcd1daaa7.html",
+    "sha256": "f53f53c9a9ee7b4ced24f01112fee1a75231f2aed6ad4e7d1b58d1a23ef00de2",
+    "retrievedUtc": "2026-12-04T00:48:55.230854+00:00",
+    "textSha256": "e21da7948db3fecd3aeb8b941616db981ece33902505146ce3ac111a06ec6cce"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/13/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/bb11063b26a5453ee798084ba73462f559f416222fb6894c9414fd7a5753f3b6.html",
+    "sha256": "a2a2411432703a97d5a2c4fd37e7bf03b400a7e5d85b1d8044437339524990d4",
+    "retrievedUtc": "2026-12-04T00:48:55.356992+00:00",
+    "textSha256": "354b3d0a324bad4c99556812108caf1a86365893ccaa87022f384ae66bd45f5b"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/14/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/f62d6213ebf92f62324fc12c5d710acf27ba4f0348a7d1763d0905dbfe5272b7.html",
+    "sha256": "762c593e6236eb54d00d16fc84af9bbf97d0736c7a534a74fa86270e5165bae2",
+    "retrievedUtc": "2026-12-04T00:48:59.838700+00:00",
+    "textSha256": "d789cefcd009a0c842e2af7c81e80fca77d5f5999a4292640117ddc0a652e32f"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/15/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/136e5f8e6342eb3c91adb7b3f61080a8a1d20874cdff0114e5e10153816569ca.html",
+    "sha256": "14224ce1526b79df8a5f509130f1bde70f2461e02d2786d750b7838b12744208",
+    "retrievedUtc": "2026-12-04T00:48:56.378550+00:00",
+    "textSha256": "14d412b4dae1a576594eba2812601ebbdb81e17ae801bb389c35011fb9923fb6"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/16/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/50cedff7740fdcf5d4dd00af1211bf9cf17c5533d8fbff5e4971e4d444bdeedf.html",
+    "sha256": "60ead93b1c9e178330742c92e334426399d4265eec4f08c6ac0a85b3b4803bb8",
+    "retrievedUtc": "2026-12-04T00:48:56.492464+00:00",
+    "textSha256": "bcdb4e601a37c12cafaee820865fceef5c8ff083737383f41b6581281b82a2b4"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/17/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/af80ea9775d46e84706bc7ae97b61e94f675643a7b64bcdb235698f62a148212.html",
+    "sha256": "f3ceacbcc63803c9845b0aad4e3373b9f8b8441c389c0c3fbe5e545a73d7b888",
+    "retrievedUtc": "2026-12-04T00:48:59.431529+00:00",
+    "textSha256": "70c5c3a7fc3ef4d1ee009543a1512530a0576c58eabfdce5c48a25a533fcc8fb"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/18/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/ab859fa69c1d98889a5442f4c0d8a44ce1b678a609c176084ccb64083413a481.html",
+    "sha256": "f127455a2a821197fc2b9eac265b9068f5a16290135049e9be00d3c454b8c2a1",
+    "retrievedUtc": "2026-12-04T00:48:57.904558+00:00",
+    "textSha256": "bb3cc1487bb15271799344dffbf279c3018c253e40a9b77cfe4b97e7d0b0c6e0"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/19/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/2b2ba8277d19dcf6c05d418419a11ce3968281eae2cd9ade02f6ba9f1ccf8d99.html",
+    "sha256": "c06d0ea4bbce250451a747d703da9267e1414dd93f2694fb3fad598686b258ab",
+    "retrievedUtc": "2026-12-04T00:48:58.072700+00:00",
+    "textSha256": "295f2ef9e021bbb188d8e131865fca296e2cdc48aee2907c39aedf78ccc4b9b8"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/2/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/e5f22b85b7931bb3e34e25a21e46735810ebd4352ba51508a7397d98c0f6df44.html",
+    "sha256": "c3d5be309a3c09b2d558c73aa7ccd9d909151b4d3728e13a23029d9b390b76d5",
+    "retrievedUtc": "2026-12-04T00:48:58.176061+00:00",
+    "textSha256": "29a6731b51227e9f8ed580661bab04e5c2f44348e360e858d90435f63bfc13f7"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/21/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/c51e1e0b2b483c9aae7b6c47dfbc1f91f974710bb98d70f684fa3578207e3abd.html",
+    "sha256": "458e041e128df1e3bb1186049e089d08da123fa086174f477b215e67410b274d",
+    "retrievedUtc": "2026-12-04T00:49:02.533137+00:00",
+    "textSha256": "b8564d9a0aac58d9ed193833f7d218a9970025cdac7c7be48d74effd36b0285b"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/22/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/4ad0690433730a22cc32bf6e76bfd1e79ee66a337f7136f1c8fef67b3ce5fb83.html",
+    "sha256": "07d65f188e3beeb027f0e0d42aceaad30745f94a21a66d7bd971f9d595dce938",
+    "retrievedUtc": "2026-12-04T00:49:02.140356+00:00",
+    "textSha256": "1639bcbf279587677a80b4fad963c50478afc3200660528856a3ad0a4c4d08b6"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/23/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/eba65a63fd152891cb34eaabca0c37f53347f391c2830f0c633ec8207cc4161c.html",
+    "sha256": "6ca5aacee99ac7d7fb636764c1eb4f1d1cd0f0d4182465dedf0c3a1676074092",
+    "retrievedUtc": "2026-12-04T00:49:05.463712+00:00",
+    "textSha256": "fb55cde7a7e2fe1ea2f3e400cbf490520032b442b56d789a45c1be2f8f5b1580"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/24/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/e13748ff855924675640e957ca587d6c3988c3109a7d0e23893225762ad17a46.html",
+    "sha256": "a77f4f301e666040a4dcbcfb78f3191934104fc4d42005e985f116107ac3cae9",
+    "retrievedUtc": "2026-12-04T00:49:04.318118+00:00",
+    "textSha256": "d011db8a2774b4c4d827ca8cbb25721e573a3f71964fa9633fc49cf73bc3bf81"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/25/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/bd3ff2b99426b868f5293ea2ae6601c6f84151173c4eabce3387c876c2aace26.html",
+    "sha256": "fcc40e5f6ed18f96501bbcc0ac734d902f98fb8c0173e8bd897d1c6d2a44939d",
+    "retrievedUtc": "2026-12-04T00:49:04.303404+00:00",
+    "textSha256": "e87109b8902a3cee61751b8f717da93da4ef048467549e2ca7a24ce6adab4b3a"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/26/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/2aac7cbb26cae349446015b984562a097f7a5019e23c9470078a63c0669be57c.html",
+    "sha256": "5aabdcf6b32f0a2b147b8c4bb7901bbb0bf8812d0e21833e0a7793d5ad4fef30",
+    "retrievedUtc": "2026-12-04T00:49:03.391124+00:00",
+    "textSha256": "9ca9d6371d404415d6a45d27f5325cbb8a967b1ccdc15c5608c329089183dd40"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/27/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/cdfeb872a811d3044ab5b832780793d2ec33c150eb20337f143b1169464c891e.html",
+    "sha256": "d4eb82ebd00df65f43b22e038c178fbcdbc449ca2b505b6ffb98a1b22c8311e8",
+    "retrievedUtc": "2026-12-04T00:49:03.894073+00:00",
+    "textSha256": "f23f3cf271a99e1d1fdcb621a347a4c00a3a4edd51848f9e1499ce7e7ae8a806"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/28/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/58db7f089e4dfecaaa7c2b6ba5479e881aa89fecfe95f273a498d2403e209b3f.html",
+    "sha256": "8ece708efad9172e04d360a05df36053a3cb45395d2f76baf18a650c43fc3a00",
+    "retrievedUtc": "2026-12-04T00:49:00.438392+00:00",
+    "textSha256": "18dcd67a9247c8859126ca6860ec4c7f8b8e9d6f760fbf4aea8a4e9661e3b275"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/29/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/2a3628454b38b8fc215bdde2a322bc8edc35cb6110ccd96e9eebf11f6623da41.html",
+    "sha256": "0ae93454c7e7432483e5b4102f362613ae29a92c2c105d16202667a8a9d763d0",
+    "retrievedUtc": "2026-12-04T00:49:00.635207+00:00",
+    "textSha256": "9e3c9014c292f597efdc75dd553a2bfdf179d2aa89f71b0570224505907da5e4"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/3/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/9a841dceab582a0a78a23e44020e98f02c0e9bdff0f67bf148d09aac294441b6.html",
+    "sha256": "ad740f48159415d89b3370981519ac30fbf506616473524c6577f55411f15640",
+    "retrievedUtc": "2026-12-04T00:49:09.593495+00:00",
+    "textSha256": "01f07798870161cfdcd92fbba192ae7840c6a5f4da2b0434bf58cbc6a158c622"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/30/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/d90150d7d68f3013bb77790a58f9d69bf6f5636832a56eab728e2b7770b6aca2.html",
+    "sha256": "0168366a0a61a5efa6072ca5e7858ea359c3e8151f689104eeeddc33f3fb77b0",
+    "retrievedUtc": "2026-12-04T00:49:06.725662+00:00",
+    "textSha256": "17b7de621ef652a0b5b2a93e03745a4f54835f183c9c3abfd3dfd5c410a9c393"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/31/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/e9f7f017f816aa8a15109233ba8efc76c7a024bd8def29a3bfcf4c9a69592652.html",
+    "sha256": "9047f7b72167b29cd638af797c066793ce1865e92413348cddb188b242912606",
+    "retrievedUtc": "2026-12-04T00:49:07.108299+00:00",
+    "textSha256": "65a58b11ee7587e887fac8a630b8df86be858703691eac25ad26534f1fe3596e"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/4/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/1fd619155e59add59be317d82b593eee9b8d3a6e561e0f1d29d20ac5c9ad7432.html",
+    "sha256": "a1a91759516e8d5fa600e8b9943c568de6f8aa7056a8c35ecbfbfc61bb7de80c",
+    "retrievedUtc": "2026-12-04T00:49:03.542046+00:00",
+    "textSha256": "1d1315a33844fc35ada7e9f9bd67dfeff525de31dd4b83b8a119e673f1e5bd6e"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/6/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/273ff71e54d706a033679886d9f01f193a207b985def4d04a48354a9e6b6c698.html",
+    "sha256": "e2ffdcd2988ce4e80b525085af36d96a17ba13a590ce5cf25f21d51610b13389",
+    "retrievedUtc": "2026-12-04T00:49:03.643698+00:00",
+    "textSha256": "deb69a6100917c2b621857c84a4b6a1dab607ed411dc135fd7057a7d679bd96c"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/7/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/771698210d7abae5063055b8dff8cd765e31abe38db139dd5f98f1a89da2b164.html",
+    "sha256": "5479592124ea29ce427d20b4356a3cc780baa6a4097ede30a3ef5b1ebd1eeab1",
+    "retrievedUtc": "2026-12-04T00:49:03.771798+00:00",
+    "textSha256": "a85ef8a5fd449c1ec73540f0ae82329001fa2dbd524d4ee1533f2a21f17362df"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/8/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/b66e4b0271b12e2c133545597cac1e5b44a9ff6ace7401b5505ed56e57581f80.html",
+    "sha256": "2c7ac25888d140c6b4042a2b8f5876b78e5d5ec98f1385add9892e9927741f91",
+    "retrievedUtc": "2026-12-04T00:49:08.580528+00:00",
+    "textSha256": "ee3f4eb1049aeb3e87a8829e07ea22d5ba2e00f2cbdb376972c1ed00c9dc5df6"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/9/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/945179cbb27a842396cf06184a3b348e6a7304227a4198854b54c33694dd855d.html",
+    "sha256": "c80820aeba5dded0f5d936773fada406638e83c9008adc04b392c8de74ece225",
+    "retrievedUtc": "2026-12-04T00:49:04.016111+00:00",
+    "textSha256": "e72618a3321a1d2fedaa9560e680fe0f1bf65b02004f6e27498d3d89ea88e364"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/hebrews/11/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/cdfeedb7810d4c55afd9750808551f2aa92a770f9221ff8b7e4d8f243bab03b2.html",
+    "sha256": "940b5bbfc183892d5dfee43c6509019aae1966065214246a924316a51aa5e135",
+    "retrievedUtc": "2026-12-04T00:49:04.187105+00:00",
+    "textSha256": "96af0017f7e561b9e9c3aa83afae69ab13eec8824b1ac92ef1b1724934d352bf"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/numbers/26/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/d60f47bc5944642b3ac31dc5bfa929467b8840f607a39f956193cbbfc72f884d.html",
+    "sha256": "36d71b4f7de7583cbed6a9e6dda6dd57ba58ceb3a239660792a75b14b8ad8435",
+    "retrievedUtc": "2026-12-04T00:49:09.089801+00:00",
+    "textSha256": "e8f986b2cc1caebbf69c73171d1db83bc21da6eccde3e2c687c6bb113ccd34c8"
+  },
+  {
+    "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ararat/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/4713c95a627d1fbc94eb0524595f784b03677ff558fd25e74a49909fa11a57ca.html",
+    "sha256": "67cd4ca099c97d7debdace86449766db2f04b23118ed4acd6adc05551103309d",
+    "retrievedUtc": "2026-12-04T00:49:05.270305+00:00",
+    "textSha256": "499e303b2b26c0a5d46f31c084e084abc795a2a4878638b3fba81f37e082d09b"
+  },
+  {
+    "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Bethel/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/4d409b0126a6e5484503b10c2c09d68ef78f77b67f43d64d0692bc049378a231.html",
+    "sha256": "f76b94d7fbc2554e29669ad9866d9b3218210bcf4d289e29a7eddfce0547aca4",
+    "retrievedUtc": "2026-12-04T00:49:05.501252+00:00",
+    "textSha256": "8000595ea100ea6d546095590790818ca12bee403edf6cfcaef620756b4e1739"
+  },
+  {
+    "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Bitumen/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/adedd72a66298bbb5aba6954744062d623445b013903c9855b1d2db30f163651.html",
+    "sha256": "8e39e2d85c2618bb671c1afd8eb9439812a71053fc3fa82a8b44823d51fed4bf",
+    "retrievedUtc": "2026-12-04T00:49:06.464172+00:00",
+    "textSha256": "24fe5f72ed552e9e32994d5305dbbeb846581af7bd7b41a883d1358ce8fe7d42"
+  },
+  {
+    "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Creation/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/7ac72828aee11033161c4ae02de6ec8e6d2a31cfc60146efbbbf90fce6ae9264.html",
+    "sha256": "2a16306164522338751c5592f71e8044654834ec07bbbe7557efaa942c1eab85",
+    "retrievedUtc": "2026-12-04T00:49:05.632071+00:00",
+    "textSha256": "c483aa0a0a528c107c33735158aa63ff8d24745c075cfa8f80ce90b49ed1ca87"
+  },
+  {
+    "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Light/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/745fccb8b09efd97311f6dd78a8992849ab691ab7245b19c293f029d1d1a2286.html",
+    "sha256": "1e59aa40ab589d1e02805c32eadde5623488e75963fe1d55bc6208e2d42465e2",
+    "retrievedUtc": "2026-12-04T00:49:06.534945+00:00",
+    "textSha256": "39a7543eeb9a9a9c6dfb498044181a2ded54822320772849b6f5a66564d24e4f"
+  },
+  {
+    "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Miriam/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/83842057acceabe9b4863d51ee1021cb1a1c4bfe5c3b60b2ab771c8ca8f053c8.html",
+    "sha256": "7cbd63b6206efb2a3127cdd817a7586c5f61e8cbb2ade367879487f6dd7cf785",
+    "retrievedUtc": "2026-12-04T00:49:06.933377+00:00",
+    "textSha256": "d30ff43f5aa09e7eca383321cccb9ead6be5aedbf01bc27a9b4c3cb70773e7ad"
+  },
+  {
+    "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Shechem/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/d50a8cb63ec6ae54faba3f48d86f9bb77c222fd860b2f786568035661218aae2.html",
+    "sha256": "fd593474a6e2d2a1e0731ddf6f135f6c85334e04e4334887d327c07abc6cf8d9",
+    "retrievedUtc": "2026-12-04T00:49:07.879063+00:00",
+    "textSha256": "fc6c5a8a5fbe2a0f9fca567c54161a65e0b66cd0bcb004e425a11a859df62688"
+  },
+  {
+    "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Shinar/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/8ab97a0e553462766594472ce97268066c647722af14ab8d6765db7238a9adfb.html",
+    "sha256": "97fa2a4bf63c060528791e3a8063b897bfbacd265252ec7514ee263efdb9bb57",
+    "retrievedUtc": "2026-12-04T00:49:07.468209+00:00",
+    "textSha256": "cbeea50cc00128e79b71c06bf9a81125f1983b74f487a9395c11b9bde9447d1d"
+  },
+  {
+    "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Olive/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/8b50e9a4a46d495dd857b0bc5874311cd8e065d438ce405918c399638ddd91fa.html",
+    "sha256": "afe4e23e19c9d9be801b18b6ad917ffc08ea0380381a8a096bd8397d9ec3c485",
+    "retrievedUtc": "2026-12-04T00:52:42.769544+00:00",
+    "textSha256": "c7e67361525e822a1ab0946166f815c68fefdf1d115453b33f5f80a3b0baadeb"
+  },
+  {
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/41/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/4e01e34809e49092332578e1aa67de2d1251746b2e7b95dacd4402e7152b4187.html",
+    "sha256": "0c04c6c503c5219390c5aa6e00d04f505f6b180d80c2a4f9901ab670ac73f263",
+    "retrievedUtc": "2026-12-04T00:56:53.929289+00:00",
+    "textSha256": "2324b7be08c9708e7e607063336d7b4cecaf1a8dc1e4f0871248bf797ba03898"
+  },
+  {
+    "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Wind/",
+    "status": 200,
+    "path": "/workspace/stage3-editorial-review/cache/0991aa13c33c387542356af1e0e2d73685eb2cdd412a03f7f054f80589cd8fd3.html",
+    "sha256": "462abb31dc9b38492ce2d89ebd9525decd3f3ab428239df03f39e2e850192c97",
+    "retrievedUtc": "2026-12-04T01:01:28.456400+00:00",
+    "textSha256": "d6a5bbd60f9666d037744ceca78b9af617aff99104c4e625a50e332e4adcc6ee"
+  }
+]
