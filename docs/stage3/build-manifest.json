@@ -2,7 +2,7 @@
   "baseline": "cd8c83ded288afed121ef9d3e68dda745858bdf2",
   "editorialArtifactSha256": "aa900933d3210a673d0cd6f1be4268114a754dc18c04c4ff30c0bccc6dfdf505",
   "coreBeforeSha256": "d0f5f3038c24f7cfc524b6694d03fa7226401060443f78a8843a2cd61b11708b",
-  "coreAfterSha256": "a9b0fcf588d99634085b06d04a8d0039850a25ea1e29c0546c2744cb560eed28",
+  "coreAfterSha256": "d8cf4d2c2c9d8aebe8a62fad04af7a5fd89bfda267e24065e7fdeb098666aed5",
   "patches": [
     {
       "start": 242453,
@@ -2766,15 +2766,15 @@
       "start": 20158887,
       "end": 20160478,
       "label": "engine:bu3863Modal",
-      "afterLength": 1715,
-      "afterSha256": "da9e54e711b5e1cf7f95d2c2f0044ae45a7984cf8d0b5d3113bf07a93fec2797"
+      "afterLength": 1797,
+      "afterSha256": "929d8e690fa2f526a849fae487ff1fbccb6a370c58df2d86facaa8dec9324ab9"
     },
     {
       "start": 20166292,
       "end": 20173264,
       "label": "engine:bu3857Render",
-      "afterLength": 7120,
-      "afterSha256": "aa480a7353e095d8ed826a133fb1b52e26e5f305838001ebb8924871bf13f5a5"
+      "afterLength": 8043,
+      "afterSha256": "873c676cbea69af082a47a73451bcd293ca02bc2ce5c5e92d0d1baea89276c19"
     },
     {
       "start": 20173378,
@@ -2859,7 +2859,7 @@
     "bible_unfolded_core_part2.js": "997a761d40a846a0fc6a3a5540e49da618d25bdf79cdd27674a7657eb465db55",
     "bible_unfolded_core_part3.js": "8272e9ae50c08bba040a18135819380cae65d45c5b8af4f8257b5ce6d4856f95",
     "bible_unfolded_core_part4.js": "7aab3b624cfeb1fe5d1da1bda615992c1e6ca7b6406d6a517fe46e30f7f1046a",
-    "bible_unfolded_core_part5.js": "5ea15b409ad52fd8bee3e4e8e224bb1e1f9528acdaee158e3164f6deb5ad89f4",
+    "bible_unfolded_core_part5.js": "ae768a8347f4e56c800575bce37a57b289db970d92def857b76730b11a05d6d4",
     "index.html": "365ca76d20117d0fc35df3d5c3078260272423d55a18663a01f4823b6a99683e",
     "journey-progress-caption.js": "4c641a8ad2d5b9cf4ad5a12e9b15e611286ef9fdf109d7cc3f4c1ee7c59c2b71",
     "story-chapter-complete-v2-test.js": "6b422220be902bed305fe2b7da8369776c5db9153413ffb640c62ac294dd407f",
