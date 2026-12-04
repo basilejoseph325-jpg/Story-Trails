@@ -103,6 +103,8 @@
   let button=document.getElementById('bu-story-restart');
   if(modern&&!button){button=document.createElement('button');button.id='bu-story-restart';button.type='button';button.textContent='Restart this Story chapter';document.querySelector('#game-menu .drawer-links').append(button);}
   if(button){
+   // The reconciled core owns older Story restart handlers; retain those.
+   if(!modern&&['play','bu3857-screen'].includes(drawerReturn))return result;
    button.hidden=!modern;
    button.onclick=()=>{const book=bu3857State.book;closeMenu();bu3864Modal('Restart this chapter?','Start again from the first discovery? Your earned rewards, completed chapters, and purchased hints stay saved.',{confirm:'Restart chapter',onConfirm:()=>bu3857Open(book,true)});};
   }

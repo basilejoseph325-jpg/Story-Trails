@@ -1,0 +1,2869 @@
+{
+  "baseline": "cd8c83ded288afed121ef9d3e68dda745858bdf2",
+  "editorialArtifactSha256": "aa900933d3210a673d0cd6f1be4268114a754dc18c04c4ff30c0bccc6dfdf505",
+  "coreBeforeSha256": "d0f5f3038c24f7cfc524b6694d03fa7226401060443f78a8843a2cd61b11708b",
+  "coreAfterSha256": "1598267155b09c568fbdad136526d31a3b0bc8e30075d31d1f00d293d6a213d9",
+  "patches": [
+    {
+      "start": 242453,
+      "end": 242453,
+      "label": "content:GENESIS_BEATS/0/narration",
+      "afterLength": 150,
+      "afterSha256": "1d71a9be12a3aeb7d21da751a2141e0ee8cc03f0bfd3243726b384d2c8de9087"
+    },
+    {
+      "start": 242904,
+      "end": 242904,
+      "label": "content:GENESIS_BEATS/1/narration",
+      "afterLength": 187,
+      "afterSha256": "a505f93245bffacc5a6b41f9196947c0ea15cc12df32153f238ba611f9e5bc7b"
+    },
+    {
+      "start": 243265,
+      "end": 243265,
+      "label": "content:GENESIS_BEATS/2/narration",
+      "afterLength": 139,
+      "afterSha256": "90123a6c48766dc6ac824066f625a6e6a7bdf6610c90ec15016880e5db7a02fc"
+    },
+    {
+      "start": 243712,
+      "end": 243712,
+      "label": "content:GENESIS_BEATS/3/narration",
+      "afterLength": 126,
+      "afterSha256": "4372fcdefa3c12bda414497bd73af5664be7e707edf85da45464e42270039c6e"
+    },
+    {
+      "start": 244113,
+      "end": 244113,
+      "label": "content:GENESIS_BEATS/4/narration",
+      "afterLength": 134,
+      "afterSha256": "535bad32de8b908aba40149dc9ff58ba6464a2f80fceebd5c29e628a8d050b9b"
+    },
+    {
+      "start": 244577,
+      "end": 244577,
+      "label": "content:GENESIS_BEATS/5/narration",
+      "afterLength": 131,
+      "afterSha256": "32cb30dbac898b45b1a0332ebab5f2a04fabf257f0f35f5db5fb400baab63395"
+    },
+    {
+      "start": 245015,
+      "end": 245015,
+      "label": "content:GENESIS_BEATS/6/narration",
+      "afterLength": 143,
+      "afterSha256": "6d2ef4a139bc12938d1532d5385858569d137a7f14a61410c7e0ad850f04b8e0"
+    },
+    {
+      "start": 245451,
+      "end": 245451,
+      "label": "content:GENESIS_BEATS/7/narration",
+      "afterLength": 141,
+      "afterSha256": "c8f115e32e9c4110ecd2b6835ed1ca3f403658e022903097e1b57ae291a636db"
+    },
+    {
+      "start": 245907,
+      "end": 245907,
+      "label": "content:GENESIS_BEATS/8/narration",
+      "afterLength": 127,
+      "afterSha256": "b2feb918f8719d64c38a825542b28e93c30a56722cd3f70e6c13e88028216453"
+    },
+    {
+      "start": 246383,
+      "end": 246383,
+      "label": "content:GENESIS_BEATS/9/narration",
+      "afterLength": 166,
+      "afterSha256": "0cc04d1b1fc4d7500c8782b7a3acba633dc44479fa40a00691f11ea383c13b2a"
+    },
+    {
+      "start": 5060353,
+      "end": 5060353,
+      "label": "content:CAIN_BEATS/0/narration",
+      "afterLength": 159,
+      "afterSha256": "a9624a4ac041336ea45eca32195dd9ab2378fa2b3f0262e692b6bf7fc02a4674"
+    },
+    {
+      "start": 5060399,
+      "end": 5060502,
+      "label": "content:CAIN_BEATS/1/clue",
+      "afterLength": 64,
+      "afterSha256": "c3167927d2c4e84ef7faf5397477e55a1706a90aa486e3a6522f0615dd723cd2"
+    },
+    {
+      "start": 5060774,
+      "end": 5060787,
+      "label": "content:CAIN_BEATS/1/reference",
+      "afterLength": 29,
+      "afterSha256": "66a9493d037e2cd43c2b5cc7d9fbebd07185631e47a2ab3d014303f3f67c03bd"
+    },
+    {
+      "start": 5060839,
+      "end": 5060839,
+      "label": "content:CAIN_BEATS/1/narration",
+      "afterLength": 118,
+      "afterSha256": "e5a65202f6265c95d56a9c653c87eff3e72c715cd369f15a047490b8fb31f891"
+    },
+    {
+      "start": 5061241,
+      "end": 5061256,
+      "label": "content:CAIN_BEATS/2/reference",
+      "afterLength": 29,
+      "afterSha256": "66a9493d037e2cd43c2b5cc7d9fbebd07185631e47a2ab3d014303f3f67c03bd"
+    },
+    {
+      "start": 5061305,
+      "end": 5061305,
+      "label": "content:CAIN_BEATS/2/narration",
+      "afterLength": 142,
+      "afterSha256": "72d6f3211f2763a2d6e22b79d4fc1164c1fe4256b8606242334b8a958b19f5db"
+    },
+    {
+      "start": 5061351,
+      "end": 5061465,
+      "label": "content:CAIN_BEATS/3/clue",
+      "afterLength": 86,
+      "afterSha256": "b1ae0879f5040ae2e1286088ee036e76dc0c1b373c3cf849d0c7cb7e70cf4211"
+    },
+    {
+      "start": 5061744,
+      "end": 5061759,
+      "label": "content:CAIN_BEATS/3/reference",
+      "afterLength": 29,
+      "afterSha256": "8aac05cb5b5672ae47c6d8c25febb87c51f21d25497a6f20a4d501cad01e2724"
+    },
+    {
+      "start": 5061816,
+      "end": 5061816,
+      "label": "content:CAIN_BEATS/3/narration",
+      "afterLength": 154,
+      "afterSha256": "baa149c0f689e6d1ca82d5996303cbd065ff52364e14f8454eb546af5e055f24"
+    },
+    {
+      "start": 5062198,
+      "end": 5062212,
+      "label": "content:CAIN_BEATS/4/reference",
+      "afterLength": 16,
+      "afterSha256": "1e3b452c51c563e7798cfd799e25dbd559e7e46edf919c9832fac00d3d75e88b"
+    },
+    {
+      "start": 5062278,
+      "end": 5062278,
+      "label": "content:CAIN_BEATS/4/narration",
+      "afterLength": 167,
+      "afterSha256": "dca59a7aabfb7d3f00537d5eb061f2a26dd712c92508a1ca64dfbbb58c31c18e"
+    },
+    {
+      "start": 5062318,
+      "end": 5062425,
+      "label": "content:CAIN_BEATS/5/clue",
+      "afterLength": 100,
+      "afterSha256": "ee6db949310622ae6daf703146c0836e3235fb15b0aff3c08001ba070e7f29f4"
+    },
+    {
+      "start": 5062669,
+      "end": 5062684,
+      "label": "content:CAIN_BEATS/5/reference",
+      "afterLength": 15,
+      "afterSha256": "31e0e11cd1a0efe78a2ea006f849f9e68c1ee61f0cc3836bfb812e93447cfccc"
+    },
+    {
+      "start": 5062760,
+      "end": 5062760,
+      "label": "content:CAIN_BEATS/5/narration",
+      "afterLength": 128,
+      "afterSha256": "7e9622256166b8fd13b2fd13f5957dc8cb3a01eb14ed8ea80583512b718b02e6"
+    },
+    {
+      "start": 5063208,
+      "end": 5063208,
+      "label": "content:CAIN_BEATS/6/narration",
+      "afterLength": 143,
+      "afterSha256": "6d199b022d5e39be21a6c9f7a6c4fcc9fac56012c5479781c49bb67298bc56aa"
+    },
+    {
+      "start": 5063248,
+      "end": 5063344,
+      "label": "content:CAIN_BEATS/7/clue",
+      "afterLength": 53,
+      "afterSha256": "6c37ea4bd2b225d04b1010beae1a68207c5a34bcfb49a008eaaf153251c92d5c"
+    },
+    {
+      "start": 5063398,
+      "end": 5063541,
+      "label": "content:CAIN_BEATS/7/fact",
+      "afterLength": 235,
+      "afterSha256": "23e7075ff60c62751fa8afc507b88ca841cd8e0e3e886ba8fd58e83b0d5e8743"
+    },
+    {
+      "start": 5063571,
+      "end": 5063584,
+      "label": "content:CAIN_BEATS/7/reference",
+      "afterLength": 15,
+      "afterSha256": "4a81a09a2d4bb73bda9a188b163dbd168971d61ea4db02b6a483a1aab2cb0a28"
+    },
+    {
+      "start": 5063647,
+      "end": 5063647,
+      "label": "content:CAIN_BEATS/7/narration",
+      "afterLength": 142,
+      "afterSha256": "e12a68ddbf1c05322f2cc0c7bb66bb3c2306d2aaca2d425a81e5c57ee8070ba9"
+    },
+    {
+      "start": 5063693,
+      "end": 5063810,
+      "label": "content:CAIN_BEATS/8/clue",
+      "afterLength": 70,
+      "afterSha256": "7bb781b5d2710aa8f1e089460a48e8c11afb2eeb38080d248c5b4c88d26dcba8"
+    },
+    {
+      "start": 5063867,
+      "end": 5064023,
+      "label": "content:CAIN_BEATS/8/fact",
+      "afterLength": 202,
+      "afterSha256": "2d17735abbcee39e378cae767f9d2f1ae90df6f1330f16defebcdde5abe21a49"
+    },
+    {
+      "start": 5064141,
+      "end": 5064141,
+      "label": "content:CAIN_BEATS/8/narration",
+      "afterLength": 144,
+      "afterSha256": "d526e0f2effd39256e1bfd9f5ef49aa09cfcb92ee00f966d1147fce73d9031d5"
+    },
+    {
+      "start": 5064602,
+      "end": 5064602,
+      "label": "content:CAIN_BEATS/9/narration",
+      "afterLength": 171,
+      "afterSha256": "d817683afc9e1805f6f9947350681ce21b88e73310d4e5a811bf2a4a5a73411c"
+    },
+    {
+      "start": 9418191,
+      "end": 9418351,
+      "label": "content:BABEL_BEATS/0/fact",
+      "afterLength": 183,
+      "afterSha256": "40c1eeb399ac815ff1e4c309afb4a6cca66037bc8f2a54667e6f6e26a8d57681"
+    },
+    {
+      "start": 9418515,
+      "end": 9418515,
+      "label": "content:BABEL_BEATS/0/narration",
+      "afterLength": 150,
+      "afterSha256": "46e363f878952bfeedd4247e1a3f1eb72feb57bbe58820d125f910cead752567"
+    },
+    {
+      "start": 9418981,
+      "end": 9418981,
+      "label": "content:BABEL_BEATS/1/narration",
+      "afterLength": 116,
+      "afterSha256": "f703cf5852c71261d42e6851c90d3069555b590eb0ee973fa70ff0eaa756c350"
+    },
+    {
+      "start": 9419027,
+      "end": 9419145,
+      "label": "content:BABEL_BEATS/2/clue",
+      "afterLength": 68,
+      "afterSha256": "500c656ebe8520f8c4fc4a1a466536753145f1140832e46fb848207923f8e8f8"
+    },
+    {
+      "start": 9419480,
+      "end": 9419480,
+      "label": "content:BABEL_BEATS/2/narration",
+      "afterLength": 141,
+      "afterSha256": "94ce55419ce8c54e01eea013cb67ec1c007750a1114fa6df5482dac8a82040b5"
+    },
+    {
+      "start": 9419528,
+      "end": 9419648,
+      "label": "content:BABEL_BEATS/3/clue",
+      "afterLength": 74,
+      "afterSha256": "59b7a4edb7aebe886bf9af4715a91d034e923f3cea7e2ba3758193f72b3126b1"
+    },
+    {
+      "start": 9419718,
+      "end": 9419859,
+      "label": "content:BABEL_BEATS/3/fact",
+      "afterLength": 243,
+      "afterSha256": "753562b00874239655130ce638759b438be8ed67e6d3d54d170bd7b3390a31fe"
+    },
+    {
+      "start": 9419915,
+      "end": 9419929,
+      "label": "content:BABEL_BEATS/3/reference",
+      "afterLength": 26,
+      "afterSha256": "562781e764054d80de8c146e55e3d2ebf565908ec6b2585a1d8d55bc5e480d6a"
+    },
+    {
+      "start": 9420016,
+      "end": 9420016,
+      "label": "content:BABEL_BEATS/3/narration",
+      "afterLength": 119,
+      "afterSha256": "527830af387f74e95a9866bff425450e187e0bb832b33e0220976e5185cd97e6"
+    },
+    {
+      "start": 9420551,
+      "end": 9420551,
+      "label": "content:BABEL_BEATS/4/narration",
+      "afterLength": 147,
+      "afterSha256": "18a1b0bb87875fa9b8732469dfb8e4f43360b64f6df05f6be311dba24d07b0f1"
+    },
+    {
+      "start": 9420595,
+      "end": 9420715,
+      "label": "content:BABEL_BEATS/5/clue",
+      "afterLength": 80,
+      "afterSha256": "0866e13e2feaf177f4cbc20bb2d10e082ed49dba6204a554dd487d6cf3a37d3a"
+    },
+    {
+      "start": 9421066,
+      "end": 9421066,
+      "label": "content:BABEL_BEATS/5/narration",
+      "afterLength": 131,
+      "afterSha256": "7165ae0726e0c3cd7d997c97a76ffd4e8e1a299c555dbe462a88cca7a0862633"
+    },
+    {
+      "start": 9421108,
+      "end": 9421222,
+      "label": "content:BABEL_BEATS/6/clue",
+      "afterLength": 78,
+      "afterSha256": "4643d80e23504a21da2eabb3098a4069adfa6af77f10e1b2761240240f339857"
+    },
+    {
+      "start": 9421559,
+      "end": 9421559,
+      "label": "content:BABEL_BEATS/6/narration",
+      "afterLength": 148,
+      "afterSha256": "28bb5a5a390c0b0d8e692fa8f4ee9f212374b7e9ec93a3d741558e02392a59f4"
+    },
+    {
+      "start": 9421609,
+      "end": 9421731,
+      "label": "content:BABEL_BEATS/7/clue",
+      "afterLength": 99,
+      "afterSha256": "e16630ed4ada982072c91a6ca4cac39c20db31d542c718677984547000c1530c"
+    },
+    {
+      "start": 9421801,
+      "end": 9421973,
+      "label": "content:BABEL_BEATS/7/fact",
+      "afterLength": 201,
+      "afterSha256": "d30c7db9d51fe4fce50abd06d40cb9b8161984ebc410698d7086512ef33d644d"
+    },
+    {
+      "start": 9422030,
+      "end": 9422046,
+      "label": "content:BABEL_BEATS/7/reference",
+      "afterLength": 16,
+      "afterSha256": "3dad49a9cb1014a821072a47ad3416f35d85affd6f64c73065d7ef8c09713cae"
+    },
+    {
+      "start": 9422120,
+      "end": 9422120,
+      "label": "content:BABEL_BEATS/7/narration",
+      "afterLength": 143,
+      "afterSha256": "f6f947e2f31cbef39f35ee7f9ec7bbcc851f44c1acaa5d29b172072ad4402aa1"
+    },
+    {
+      "start": 9422172,
+      "end": 9422299,
+      "label": "content:BABEL_BEATS/8/clue",
+      "afterLength": 113,
+      "afterSha256": "5527f488263726dd92c86643b2d7a57dbe49bc063d4803674eeb9dc8693803ae"
+    },
+    {
+      "start": 9422651,
+      "end": 9422651,
+      "label": "content:BABEL_BEATS/8/narration",
+      "afterLength": 129,
+      "afterSha256": "634b576c4a518127d27f9d8a512ab14e4e43da35f84cd3ac3aa1e5f8b3efc228"
+    },
+    {
+      "start": 9422695,
+      "end": 9422795,
+      "label": "content:BABEL_BEATS/9/clue",
+      "afterLength": 75,
+      "afterSha256": "95c30dc994707805658827b32052b6bcc6001b94e04466f00b117529b2033747"
+    },
+    {
+      "start": 9422857,
+      "end": 9423008,
+      "label": "content:BABEL_BEATS/9/fact",
+      "afterLength": 212,
+      "afterSha256": "b56454c02c9a4e448fca55767093a6da2c953e4063aad9f26d7aa49d9f43cc14"
+    },
+    {
+      "start": 9423062,
+      "end": 9423076,
+      "label": "content:BABEL_BEATS/9/reference",
+      "afterLength": 16,
+      "afterSha256": "62a38434e17af5b67ce3aee7a07a82de2a618398b6ca59a862a49df0ad4550d3"
+    },
+    {
+      "start": 9423158,
+      "end": 9423158,
+      "label": "content:BABEL_BEATS/9/narration",
+      "afterLength": 137,
+      "afterSha256": "bae3565acce2172784c009724a3d2b8a065906d5b2a185ac45069bfcb5d0197f"
+    },
+    {
+      "start": 9423210,
+      "end": 9423341,
+      "label": "content:ABRAHAM_BEATS/0/clue",
+      "afterLength": 78,
+      "afterSha256": "0d672dd2572e1f875169db5ad610a51157230cd09dc82406f8e1a82af8930b70"
+    },
+    {
+      "start": 9423596,
+      "end": 9423614,
+      "label": "content:ABRAHAM_BEATS/0/reference",
+      "afterLength": 32,
+      "afterSha256": "e2e415e6a9ed364b38a394e27e0a479f42d8adabd9c1456fad807fe23e20ae70"
+    },
+    {
+      "start": 9423721,
+      "end": 9423721,
+      "label": "content:ABRAHAM_BEATS/0/narration",
+      "afterLength": 119,
+      "afterSha256": "84ee133bbbbdf5959dfccd4383dffade7272787efc4e9e0e821e82976b2e4af9"
+    },
+    {
+      "start": 9424107,
+      "end": 9424125,
+      "label": "content:ABRAHAM_BEATS/1/reference",
+      "afterLength": 38,
+      "afterSha256": "41b454253135b10dc4f77574edf5b69b2094b1d0fd724e011ce3e926995f3ad8"
+    },
+    {
+      "start": 9424230,
+      "end": 9424230,
+      "label": "content:ABRAHAM_BEATS/1/narration",
+      "afterLength": 141,
+      "afterSha256": "425358ad055ac7ece6bd2f4825111d5422f3df3ffb9532af3c4af1704e828007"
+    },
+    {
+      "start": 9424651,
+      "end": 9424667,
+      "label": "content:ABRAHAM_BEATS/2/reference",
+      "afterLength": 23,
+      "afterSha256": "0db72c3b28161d81aebbc503a234c3d2eabf83956302d768d74bc461bc52ac59"
+    },
+    {
+      "start": 9424768,
+      "end": 9424768,
+      "label": "content:ABRAHAM_BEATS/2/narration",
+      "afterLength": 160,
+      "afterSha256": "f9bcaca494a6f8bda70082e351d0f9f7b93c8030492fbb8d8b7fd253d18d9422"
+    },
+    {
+      "start": 9425319,
+      "end": 9425319,
+      "label": "content:ABRAHAM_BEATS/3/narration",
+      "afterLength": 139,
+      "afterSha256": "f88cf4b1d76be76a7729b6a2fac57d87f820001d126405fef866c5a76ebba7b6"
+    },
+    {
+      "start": 9425344,
+      "end": 9425455,
+      "label": "content:ABRAHAM_BEATS/4/clue",
+      "afterLength": 86,
+      "afterSha256": "eb726185cd138bae6de6c2e7edac0b3ec65c5fc47421879f4aa8713739d49ca9"
+    },
+    {
+      "start": 9425716,
+      "end": 9425730,
+      "label": "content:ABRAHAM_BEATS/4/reference",
+      "afterLength": 23,
+      "afterSha256": "bd472b0a43c08f8f9709ff6bf79112c98406031d6e30d6ec2b90e29395726029"
+    },
+    {
+      "start": 9425829,
+      "end": 9425829,
+      "label": "content:ABRAHAM_BEATS/4/narration",
+      "afterLength": 147,
+      "afterSha256": "95c32d156ae5ce4dd8ed5ef60125fe60df76ef34c3378518094ec3e104568efc"
+    },
+    {
+      "start": 9425852,
+      "end": 9425951,
+      "label": "content:ABRAHAM_BEATS/5/clue",
+      "afterLength": 47,
+      "afterSha256": "2f6f276b1ecf140df64ce9b0f98780cd9a603a76173f36524144c55d6df76e83"
+    },
+    {
+      "start": 9426324,
+      "end": 9426324,
+      "label": "content:ABRAHAM_BEATS/5/narration",
+      "afterLength": 142,
+      "afterSha256": "efd34e4d10a0a1757a806fc0e46d181aa333aa4d6689678e7aec736925700a50"
+    },
+    {
+      "start": 9426712,
+      "end": 9426728,
+      "label": "content:ABRAHAM_BEATS/6/reference",
+      "afterLength": 16,
+      "afterSha256": "2cca0ca28dd4993d05b861ec4b752821a7277f4a1064fc4056670139aec13862"
+    },
+    {
+      "start": 9426836,
+      "end": 9426836,
+      "label": "content:ABRAHAM_BEATS/6/narration",
+      "afterLength": 160,
+      "afterSha256": "c28609d8049d5faf2fa0ddb5a345ad3a6495a8db8e99db5a873b52b397552e11"
+    },
+    {
+      "start": 9427044,
+      "end": 9427222,
+      "label": "content:ABRAHAM_BEATS/7/fact",
+      "afterLength": 255,
+      "afterSha256": "04573ae4e685148d9f8a329f566e39284b679405b12f36372a4f98c2dea44bde"
+    },
+    {
+      "start": 9427261,
+      "end": 9427275,
+      "label": "content:ABRAHAM_BEATS/7/reference",
+      "afterLength": 16,
+      "afterSha256": "fb1fa8a0799f8eb0bdc6db092d9444de7d9f56418ab0b7930cc08745084fbbe3"
+    },
+    {
+      "start": 9427370,
+      "end": 9427370,
+      "label": "content:ABRAHAM_BEATS/7/narration",
+      "afterLength": 134,
+      "afterSha256": "9282c591856744a6adf0115e08b3331690a02becf0d940c516441f6c867bf677"
+    },
+    {
+      "start": 9427395,
+      "end": 9427496,
+      "label": "content:ABRAHAM_BEATS/8/clue",
+      "afterLength": 68,
+      "afterSha256": "c0e92c63a8b042128aa230ba85816da6fdc91baa9fb0b6431a9d9e51f11181a2"
+    },
+    {
+      "start": 9427869,
+      "end": 9427869,
+      "label": "content:ABRAHAM_BEATS/8/narration",
+      "afterLength": 141,
+      "afterSha256": "fae4cb1eb83d156eaab95def5f0e00cc289ba0b4f0953902d15c31deef802b4e"
+    },
+    {
+      "start": 9428347,
+      "end": 9428347,
+      "label": "content:ABRAHAM_BEATS/9/narration",
+      "afterLength": 131,
+      "afterSha256": "43b817bf03567625a040583c979c8f55448c0b917f55807c39773ba9c102281f"
+    },
+    {
+      "start": 9428410,
+      "end": 9428520,
+      "label": "content:NOAH_BEATS/0/clue",
+      "afterLength": 89,
+      "afterSha256": "e1b20abcb14e4a518aba2f8fb500e859f48b2be1e8e709b7fb09375ea74da87c"
+    },
+    {
+      "start": 9428928,
+      "end": 9428928,
+      "label": "content:NOAH_BEATS/0/narration",
+      "afterLength": 163,
+      "afterSha256": "98df8735bae26644d4a6d73d39588bf13e9c9c5b9fab9bbbcb5e35583ab5cc82"
+    },
+    {
+      "start": 9429338,
+      "end": 9429355,
+      "label": "content:NOAH_BEATS/1/reference",
+      "afterLength": 31,
+      "afterSha256": "3528a4e5b13e55c0da110ea81e395417de38e095aba92ad161ec78700e90f194"
+    },
+    {
+      "start": 9429445,
+      "end": 9429445,
+      "label": "content:NOAH_BEATS/1/narration",
+      "afterLength": 146,
+      "afterSha256": "646542d6776aadf51b1ed70958005571b2c85ec643c1b9ca368d6c9d48a9b607"
+    },
+    {
+      "start": 9429658,
+      "end": 9429807,
+      "label": "content:NOAH_BEATS/2/fact",
+      "afterLength": 213,
+      "afterSha256": "cf6911429015b93ead8ecd4a54f958931a5a6f4c578d59ab7fa61cd2b8708c47"
+    },
+    {
+      "start": 9429861,
+      "end": 9429878,
+      "label": "content:NOAH_BEATS/2/reference",
+      "afterLength": 23,
+      "afterSha256": "28660948a7197450a8e255167367e6ff5e7e9016a11896a66f5b4eea01cbeb56"
+    },
+    {
+      "start": 9429942,
+      "end": 9429942,
+      "label": "content:NOAH_BEATS/2/narration",
+      "afterLength": 152,
+      "afterSha256": "b1b2ed15289e0885b57ae2aef9489567d2b773d882b50e75ade99d4d754368da"
+    },
+    {
+      "start": 9430524,
+      "end": 9430524,
+      "label": "content:NOAH_BEATS/3/narration",
+      "afterLength": 161,
+      "afterSha256": "a886977866bdf6c4e6a8f5431a6113767f90adc1506aafb5ad72a9fa37bcd766"
+    },
+    {
+      "start": 9430567,
+      "end": 9430646,
+      "label": "content:NOAH_BEATS/4/clue",
+      "afterLength": 96,
+      "afterSha256": "894e8f56a5debb33165fd4caf4bc464b28b21c99b4011a7ee1ed959a8d19be13"
+    },
+    {
+      "start": 9431016,
+      "end": 9431016,
+      "label": "content:NOAH_BEATS/4/narration",
+      "afterLength": 128,
+      "afterSha256": "15be26f1bb637607667b7a8fea8ab8fe28b321ce8acc0b82832e679dc2cdad77"
+    },
+    {
+      "start": 9431508,
+      "end": 9431508,
+      "label": "content:NOAH_BEATS/5/narration",
+      "afterLength": 130,
+      "afterSha256": "5f550299c9ac3fefec303ee974a3b54fbfc219f12d5a019f57081519fb912767"
+    },
+    {
+      "start": 9432042,
+      "end": 9432042,
+      "label": "content:NOAH_BEATS/6/narration",
+      "afterLength": 150,
+      "afterSha256": "06555bc375befd7d4f6116ac5ef8c58ba2687ba797b4302e15373961f3405dd7"
+    },
+    {
+      "start": 9432274,
+      "end": 9432441,
+      "label": "content:NOAH_BEATS/7/fact",
+      "afterLength": 209,
+      "afterSha256": "568a53ea7eb55789e9baeac5d90a25641ae210c63ca02115778eb4e694e21f7e"
+    },
+    {
+      "start": 9432493,
+      "end": 9432508,
+      "label": "content:NOAH_BEATS/7/reference",
+      "afterLength": 16,
+      "afterSha256": "5830a153c67237c9128ff682cb94eabca1a234b122fb1dd952cea06b6ef75428"
+    },
+    {
+      "start": 9432588,
+      "end": 9432588,
+      "label": "content:NOAH_BEATS/7/narration",
+      "afterLength": 137,
+      "afterSha256": "b2f136a5b349b57195d8452be582f6b94f24baf83acf52107b031399cc18b31f"
+    },
+    {
+      "start": 9433089,
+      "end": 9433089,
+      "label": "content:NOAH_BEATS/8/narration",
+      "afterLength": 135,
+      "afterSha256": "fb412f77f9efdf7591886f308cafaf7d0689a8cb578834c7ac8d927e4e9ac549"
+    },
+    {
+      "start": 9433633,
+      "end": 9433633,
+      "label": "content:NOAH_BEATS/9/narration",
+      "afterLength": 147,
+      "afterSha256": "5e27a48bd79cb1da0094654f7d69d4a76b9b809d8622da2b94268bd955e941eb"
+    },
+    {
+      "start": 9434075,
+      "end": 9434090,
+      "label": "content:EDEN_BEATS/0/reference",
+      "afterLength": 16,
+      "afterSha256": "05f1f7aaad70cbcf12df3dce54f548201ecb5602739afadc5a9b977164495a0a"
+    },
+    {
+      "start": 9434159,
+      "end": 9434159,
+      "label": "content:EDEN_BEATS/0/narration",
+      "afterLength": 146,
+      "afterSha256": "a4a5a79160e757a9506c207a0dbb0f6d69bd0baa35c806e59756547e1e06d5c0"
+    },
+    {
+      "start": 9434199,
+      "end": 9434324,
+      "label": "content:EDEN_BEATS/1/clue",
+      "afterLength": 90,
+      "afterSha256": "eec88aac377d5e1c96127bf30f0bf72e0eaafc0af479eb1d3d601eb68dc89ca4"
+    },
+    {
+      "start": 9434383,
+      "end": 9434533,
+      "label": "content:EDEN_BEATS/1/fact",
+      "afterLength": 141,
+      "afterSha256": "2638b856a1707a96ae1eb89a7ecdc0846748f48e2b380824c3b20c35dc3e4f94"
+    },
+    {
+      "start": 9434663,
+      "end": 9434663,
+      "label": "content:EDEN_BEATS/1/narration",
+      "afterLength": 142,
+      "afterSha256": "5b563c8cf41a3a1b20f6749f1dd94808f50871caf0f68da247a415b21137979b"
+    },
+    {
+      "start": 9434701,
+      "end": 9434813,
+      "label": "content:EDEN_BEATS/2/clue",
+      "afterLength": 119,
+      "afterSha256": "abb46ace17ae69ac8e89f0bd40ab641fa146c36ef8e6ccbd15cd103f5abeceb1"
+    },
+    {
+      "start": 9435155,
+      "end": 9435155,
+      "label": "content:EDEN_BEATS/2/narration",
+      "afterLength": 144,
+      "afterSha256": "c81550cff15936bd658b6917546c947aa67017aace263f587b66775061ea7f89"
+    },
+    {
+      "start": 9435197,
+      "end": 9435312,
+      "label": "content:EDEN_BEATS/3/clue",
+      "afterLength": 101,
+      "afterSha256": "b6c3d07048aa043460e8fb32470aa813475069b3f6418b448a8cab2fe64822eb"
+    },
+    {
+      "start": 9435658,
+      "end": 9435658,
+      "label": "content:EDEN_BEATS/3/narration",
+      "afterLength": 146,
+      "afterSha256": "f969023499eb714794042d424c355afe74b77bee874f6204355580e7a77e0773"
+    },
+    {
+      "start": 9435702,
+      "end": 9435825,
+      "label": "content:EDEN_BEATS/4/clue",
+      "afterLength": 83,
+      "afterSha256": "b2b50b439c6696b84ba677cc2c825db64968cb33e1095e49d88be9d58cf9d91f"
+    },
+    {
+      "start": 9436174,
+      "end": 9436174,
+      "label": "content:EDEN_BEATS/4/narration",
+      "afterLength": 155,
+      "afterSha256": "472b3beebacf219305f69c1cd7f2ca9cc0c5248dab14808034e733906d058b7c"
+    },
+    {
+      "start": 9436214,
+      "end": 9436321,
+      "label": "content:EDEN_BEATS/5/clue",
+      "afterLength": 83,
+      "afterSha256": "142c48d126c9c4203e701c37611ba5f4528a382498bf19888ad9caa1983ad5ae"
+    },
+    {
+      "start": 9436575,
+      "end": 9436591,
+      "label": "content:EDEN_BEATS/5/reference",
+      "afterLength": 16,
+      "afterSha256": "05d185e9e2c10052be3164910c7ff0541620b871a16f87a4ef7b900c3d4f0005"
+    },
+    {
+      "start": 9436675,
+      "end": 9436675,
+      "label": "content:EDEN_BEATS/5/narration",
+      "afterLength": 165,
+      "afterSha256": "94cfb21c91b8fb35cfd0271bbf18069ce63804fc198dd9d928eb925a870a02e6"
+    },
+    {
+      "start": 9436715,
+      "end": 9436814,
+      "label": "content:EDEN_BEATS/6/clue",
+      "afterLength": 94,
+      "afterSha256": "6dccc87e687644a9c3e6120bdaf821bc6a456fc4d7ad536f777ec7fa1efd0d1f"
+    },
+    {
+      "start": 9437181,
+      "end": 9437181,
+      "label": "content:EDEN_BEATS/6/narration",
+      "afterLength": 153,
+      "afterSha256": "445b07fb12322b174f3bb2df73556cb471ab7ad21fe6c291b8322c8123ebf235"
+    },
+    {
+      "start": 9437412,
+      "end": 9437492,
+      "label": "content:MOSES_BEATS/0/fact",
+      "afterLength": 245,
+      "afterSha256": "db7520eaf4a52f2bb093339cc2acaf96868ace12db4e60ccd195187c908a8327"
+    },
+    {
+      "start": 9437492,
+      "end": 9437492,
+      "label": "content:MOSES_BEATS/0/narration",
+      "afterLength": 182,
+      "afterSha256": "c4c0d55403ec1f3a72d6e89afa1d600a7db5653d5118c99b644744bafc9209f4"
+    },
+    {
+      "start": 9437659,
+      "end": 9437671,
+      "label": "content:MOSES_BEATS/1/reference",
+      "afterLength": 14,
+      "afterSha256": "bdec40594ca5ccf554f191b51a6e014a12ab1b698d62f8fd987b1e785f101e8d"
+    },
+    {
+      "start": 9437677,
+      "end": 9437740,
+      "label": "content:MOSES_BEATS/1/fact",
+      "afterLength": 226,
+      "afterSha256": "52ca329f09ab1d95f08d0029ffa0adad90ea1a80ff97ca3995fa4de9a23ff219"
+    },
+    {
+      "start": 9437740,
+      "end": 9437740,
+      "label": "content:MOSES_BEATS/1/narration",
+      "afterLength": 148,
+      "afterSha256": "1a65a5678acd0af7b4fd8767dae82e9034c7871c7197fa06226fc7a2728d9b2e"
+    },
+    {
+      "start": 9437919,
+      "end": 9437931,
+      "label": "content:MOSES_BEATS/2/reference",
+      "afterLength": 14,
+      "afterSha256": "bdec40594ca5ccf554f191b51a6e014a12ab1b698d62f8fd987b1e785f101e8d"
+    },
+    {
+      "start": 9437937,
+      "end": 9437990,
+      "label": "content:MOSES_BEATS/2/fact",
+      "afterLength": 204,
+      "afterSha256": "3edd04f86011b9e04b53c6d575768496e24676bf6ba568097ea1dea182ea2e2b"
+    },
+    {
+      "start": 9437990,
+      "end": 9437990,
+      "label": "content:MOSES_BEATS/2/narration",
+      "afterLength": 128,
+      "afterSha256": "d6a93a31685ea40096b465906e1ca36619e3f8a6c2b2b3e9297e2ffd96d35da7"
+    },
+    {
+      "start": 9438191,
+      "end": 9438203,
+      "label": "content:MOSES_BEATS/3/reference",
+      "afterLength": 14,
+      "afterSha256": "3c12dbf3cc0505bdd3559f99ba15627f141d2a836ec82e4267c9447b6c066fd7"
+    },
+    {
+      "start": 9438209,
+      "end": 9438277,
+      "label": "content:MOSES_BEATS/3/fact",
+      "afterLength": 199,
+      "afterSha256": "8a7c5dc25268a8a94301a441c06f2a4a37a63f93be71fdbb4045f02c8ce79f65"
+    },
+    {
+      "start": 9438277,
+      "end": 9438277,
+      "label": "content:MOSES_BEATS/3/narration",
+      "afterLength": 136,
+      "afterSha256": "a90974361970a21a6c5f54935f28c96e84856ff08bcc6c16983f233ce1c370d1"
+    },
+    {
+      "start": 9438455,
+      "end": 9438482,
+      "label": "content:MOSES_BEATS/4/reference",
+      "afterLength": 46,
+      "afterSha256": "6b0c47b9e2cd87418015a9f8ffd9fb315ca65a655286f0c6e3dd36210b094190"
+    },
+    {
+      "start": 9438488,
+      "end": 9438545,
+      "label": "content:MOSES_BEATS/4/fact",
+      "afterLength": 268,
+      "afterSha256": "640d3488b44dbe1b53aa1758fd4541d83687a8b28d078a465abff81e77e4d9a1"
+    },
+    {
+      "start": 9438545,
+      "end": 9438545,
+      "label": "content:MOSES_BEATS/4/narration",
+      "afterLength": 142,
+      "afterSha256": "bd3e8efdac57f3cdf5d85eb011b63f625a05b02ae5fffc93e48064023df024cc"
+    },
+    {
+      "start": 9438737,
+      "end": 9438751,
+      "label": "content:MOSES_BEATS/5/reference",
+      "afterLength": 14,
+      "afterSha256": "b3a47062eb7103b8eef58ba059f638b0208a81278a85dbcd6f96a36499541075"
+    },
+    {
+      "start": 9438757,
+      "end": 9438842,
+      "label": "content:MOSES_BEATS/5/fact",
+      "afterLength": 218,
+      "afterSha256": "6dab8fa137575d11e85275f99b4f8af5317739759ebe199adf1271a27cc34a8e"
+    },
+    {
+      "start": 9438842,
+      "end": 9438842,
+      "label": "content:MOSES_BEATS/5/narration",
+      "afterLength": 167,
+      "afterSha256": "bf04040fbabff327368f45213dffa2316ae714b4ab93306b607c7244207fd958"
+    },
+    {
+      "start": 9438880,
+      "end": 9438924,
+      "label": "content:MOSES_BEATS/6/clue",
+      "afterLength": 83,
+      "afterSha256": "b95eb2f7054ff075dc521682ff798c5e9a31f647760867845df63fe331829e35"
+    },
+    {
+      "start": 9439031,
+      "end": 9439046,
+      "label": "content:MOSES_BEATS/6/reference",
+      "afterLength": 14,
+      "afterSha256": "ce6dfd10892c554ec6d4fd7612dd9ea0733c0d4ef722ff097591a345f58e2165"
+    },
+    {
+      "start": 9439052,
+      "end": 9439147,
+      "label": "content:MOSES_BEATS/6/fact",
+      "afterLength": 206,
+      "afterSha256": "a7a89ec61b68e9a4ebd25a0e2f389e6d95cc756cf533a01d4ad3ca4892052e94"
+    },
+    {
+      "start": 9439147,
+      "end": 9439147,
+      "label": "content:MOSES_BEATS/6/narration",
+      "afterLength": 138,
+      "afterSha256": "b3ffd8e4181cf54cd15425ef222891cf70c27633351a0a5fd005c5430dd7817d"
+    },
+    {
+      "start": 9439443,
+      "end": 9439508,
+      "label": "content:MOSES_MIDIAN_BEATS/0/fact",
+      "afterLength": 207,
+      "afterSha256": "2e3bf132b5f50d71b5623722edd3a37b5a1fe7684232ed168993922a5d1cccf1"
+    },
+    {
+      "start": 9439637,
+      "end": 9439637,
+      "label": "content:MOSES_MIDIAN_BEATS/0/narration",
+      "afterLength": 117,
+      "afterSha256": "b1158c861dc1bd4b069854c8fa378cd5c05b9ee49f26b962ece061b32367f3d6"
+    },
+    {
+      "start": 9439831,
+      "end": 9439953,
+      "label": "content:MOSES_MIDIAN_BEATS/1/fact",
+      "afterLength": 209,
+      "afterSha256": "cf8fb2b9891ab6a1fa3941061f298a073b99795d81aa7f0db72f022e56736a2b"
+    },
+    {
+      "start": 9440009,
+      "end": 9440025,
+      "label": "content:MOSES_MIDIAN_BEATS/1/reference",
+      "afterLength": 16,
+      "afterSha256": "3ceb88d507dcd450323e5db80b892e3d2d53c8e67903067e4ae8457f5bdf678a"
+    },
+    {
+      "start": 9440086,
+      "end": 9440086,
+      "label": "content:MOSES_MIDIAN_BEATS/1/narration",
+      "afterLength": 144,
+      "afterSha256": "0b430011ba69539f20c4e93c052c21279bc5acc54fd02a420de1547601083d5d"
+    },
+    {
+      "start": 9440252,
+      "end": 9440341,
+      "label": "content:MOSES_MIDIAN_BEATS/2/fact",
+      "afterLength": 206,
+      "afterSha256": "5466c42e3cfe3932bc100cb03ea4164b441b30e775600a87fbad57908a138ed2"
+    },
+    {
+      "start": 9440443,
+      "end": 9440443,
+      "label": "content:MOSES_MIDIAN_BEATS/2/narration",
+      "afterLength": 123,
+      "afterSha256": "1478e0782d967613a8fcda0d0a0ff70d88856bb1eb5e0651cec0fe803917f476"
+    },
+    {
+      "start": 9440574,
+      "end": 9440654,
+      "label": "content:MOSES_MIDIAN_BEATS/3/fact",
+      "afterLength": 214,
+      "afterSha256": "b28f6707907901b191338ae7f23a9d08d300b1d43cc2c013536c532de6d9b69a"
+    },
+    {
+      "start": 9440710,
+      "end": 9440723,
+      "label": "content:MOSES_MIDIAN_BEATS/3/reference",
+      "afterLength": 16,
+      "afterSha256": "01de0d7931b31d5e43f7a599bb0275523770404032194285864bb5f7f60859aa"
+    },
+    {
+      "start": 9440790,
+      "end": 9440790,
+      "label": "content:MOSES_MIDIAN_BEATS/3/narration",
+      "afterLength": 146,
+      "afterSha256": "9ab187a03c34c9a380c78789fb3a3ac9cb13fd2a29ba31e04cc6733ce6380cfb"
+    },
+    {
+      "start": 9440967,
+      "end": 9441079,
+      "label": "content:MOSES_MIDIAN_BEATS/4/fact",
+      "afterLength": 253,
+      "afterSha256": "8fba6bdb55d18e2935d015dcdb1ecd4ce6370eb3a7a90898117b635e32b6ac09"
+    },
+    {
+      "start": 9441133,
+      "end": 9441149,
+      "label": "content:MOSES_MIDIAN_BEATS/4/reference",
+      "afterLength": 16,
+      "afterSha256": "59b4cb882bb06d815cf309f4cf36a84380f728e9d4f823bd832318545dd413ae"
+    },
+    {
+      "start": 9441207,
+      "end": 9441207,
+      "label": "content:MOSES_MIDIAN_BEATS/4/narration",
+      "afterLength": 150,
+      "afterSha256": "02a63b9921ab5af5d9ad01c4fa1e5f7c2083d5b68079ea1b1d072942521dc594"
+    },
+    {
+      "start": 9441374,
+      "end": 9441467,
+      "label": "content:MOSES_MIDIAN_BEATS/5/fact",
+      "afterLength": 223,
+      "afterSha256": "47c78c2e4dfd7c5a85db2b219bae09fd797e0c1494c7f68ed0bca366cae8acdc"
+    },
+    {
+      "start": 9441521,
+      "end": 9441534,
+      "label": "content:MOSES_MIDIAN_BEATS/5/reference",
+      "afterLength": 16,
+      "afterSha256": "365833dcb129123475c1ebafaac5e3328f3cce70c0c30d83d36200b81c38f1d0"
+    },
+    {
+      "start": 9441608,
+      "end": 9441608,
+      "label": "content:MOSES_MIDIAN_BEATS/5/narration",
+      "afterLength": 107,
+      "afterSha256": "55bbb46fb4f08f202e580011692f0a2b251eb52d4e95ca28d997381a936c0807"
+    },
+    {
+      "start": 9442045,
+      "end": 9442045,
+      "label": "content:MOSES_MIDIAN_BEATS/6/narration",
+      "afterLength": 146,
+      "afterSha256": "faf79500706670c52d84e01a7ba00f592a70f79d1494de001cfb85cfe4455f51"
+    },
+    {
+      "start": 9442386,
+      "end": 9442386,
+      "label": "content:MOSES_MIDIAN_BEATS/7/narration",
+      "afterLength": 113,
+      "afterSha256": "e16315da31d811b171e7c87497e690cf1758f28f705a9285b27e2c600e10b402"
+    },
+    {
+      "start": 9442795,
+      "end": 9442795,
+      "label": "content:MOSES_MIDIAN_BEATS/8/narration",
+      "afterLength": 150,
+      "afterSha256": "149c2bbeded2b3b0d8cc9bd57436f1d6ea15c8253a59c83d52f1026695f33f8b"
+    },
+    {
+      "start": 9442965,
+      "end": 9443059,
+      "label": "content:MOSES_MIDIAN_BEATS/9/fact",
+      "afterLength": 227,
+      "afterSha256": "066783fe5ab751e96d0de5168ce262f9aea62a7fca2582ddc09908312105619d"
+    },
+    {
+      "start": 9443177,
+      "end": 9443177,
+      "label": "content:MOSES_MIDIAN_BEATS/9/narration",
+      "afterLength": 151,
+      "afterSha256": "7c126403104e6f2a1e611b8321d830038503b38a8f386f4c98b5976d5faa6371"
+    },
+    {
+      "start": 9443373,
+      "end": 9443453,
+      "label": "content:MOSES_BUSH_BEATS/0/fact",
+      "afterLength": 165,
+      "afterSha256": "19a79bba43af8aa1de7a3c3aae5aa08c14a10eb5df9c8b37e4f1e09e8211e52e"
+    },
+    {
+      "start": 9443508,
+      "end": 9443520,
+      "label": "content:MOSES_BUSH_BEATS/0/reference",
+      "afterLength": 14,
+      "afterSha256": "c8420003d823820133dab79f3bd6e146b6e0a3e0002286bf4bcb6e1b7fa4b27e"
+    },
+    {
+      "start": 9443573,
+      "end": 9443573,
+      "label": "content:MOSES_BUSH_BEATS/0/narration",
+      "afterLength": 141,
+      "afterSha256": "61f60c32955c4cad2d4e12bcca70696219339337d4175cb98d0d34e819dc06b7"
+    },
+    {
+      "start": 9443956,
+      "end": 9443956,
+      "label": "content:MOSES_BUSH_BEATS/1/narration",
+      "afterLength": 124,
+      "afterSha256": "2263a0a9cd0031e7fa77fd4dd042629986ac299a348cb021c0f9e593e4011225"
+    },
+    {
+      "start": 9444106,
+      "end": 9444208,
+      "label": "content:MOSES_BUSH_BEATS/2/fact",
+      "afterLength": 172,
+      "afterSha256": "37740602cb2c7439ecdfb0cf93b2f651cf59924c1c6ae64a13f42adb83543558"
+    },
+    {
+      "start": 9444262,
+      "end": 9444276,
+      "label": "content:MOSES_BUSH_BEATS/2/reference",
+      "afterLength": 14,
+      "afterSha256": "bb31a6e411a19ca82199ed70cde124f8906e0468d2343a0fdfce3686f39a2302"
+    },
+    {
+      "start": 9444313,
+      "end": 9444313,
+      "label": "content:MOSES_BUSH_BEATS/2/narration",
+      "afterLength": 115,
+      "afterSha256": "d18f4663df032a7cd8c58be0f0f606545816b60f716bff3fac0e90df5aa1957a"
+    },
+    {
+      "start": 9444489,
+      "end": 9444573,
+      "label": "content:MOSES_BUSH_BEATS/3/fact",
+      "afterLength": 215,
+      "afterSha256": "195490120563bfa10f28f665af948bf66d621cd94170f02b3d52e0d78e9951ac"
+    },
+    {
+      "start": 9444627,
+      "end": 9444641,
+      "label": "content:MOSES_BUSH_BEATS/3/reference",
+      "afterLength": 15,
+      "afterSha256": "777514a55a72a3cba98632171521f73058dba76f6b545687fbca82d7ec5db737"
+    },
+    {
+      "start": 9444690,
+      "end": 9444690,
+      "label": "content:MOSES_BUSH_BEATS/3/narration",
+      "afterLength": 145,
+      "afterSha256": "4353bfb94b00796831117c0d84b47422d2b70e4d658746a90416ee48b71cbe1c"
+    },
+    {
+      "start": 9444855,
+      "end": 9444971,
+      "label": "content:MOSES_BUSH_BEATS/4/fact",
+      "afterLength": 211,
+      "afterSha256": "542f8656c20e4201c12896f109a36373f7855ed50e1337e68bae10ed2f994da4"
+    },
+    {
+      "start": 9445091,
+      "end": 9445091,
+      "label": "content:MOSES_BUSH_BEATS/4/narration",
+      "afterLength": 138,
+      "afterSha256": "c2b7321821a2aca4006e8bfdcbdc7fb040ba7deaf55eebc672d2d66c204c2646"
+    },
+    {
+      "start": 9445274,
+      "end": 9445360,
+      "label": "content:MOSES_BUSH_BEATS/5/fact",
+      "afterLength": 233,
+      "afterSha256": "99978dc276e1d0ab774abbd7557e2b656de75e62d3b3a8c5aa6b06b4fc5edb72"
+    },
+    {
+      "start": 9445414,
+      "end": 9445430,
+      "label": "content:MOSES_BUSH_BEATS/5/reference",
+      "afterLength": 16,
+      "afterSha256": "50ce2b1a46731a64995c5c32c6774a773f879976c59e955faf4647eca27ba085"
+    },
+    {
+      "start": 9445498,
+      "end": 9445498,
+      "label": "content:MOSES_BUSH_BEATS/5/narration",
+      "afterLength": 146,
+      "afterSha256": "f6c8dc9146f978c1244d43ca65aa506c08fdbeaa0688095938c552e9dedc72e7"
+    },
+    {
+      "start": 9445645,
+      "end": 9445758,
+      "label": "content:MOSES_BUSH_BEATS/6/fact",
+      "afterLength": 202,
+      "afterSha256": "38734b1abdf03b261df2e4b703af2549ae6af41c58cc20b789ede0a769c78bc3"
+    },
+    {
+      "start": 9445872,
+      "end": 9445872,
+      "label": "content:MOSES_BUSH_BEATS/6/narration",
+      "afterLength": 137,
+      "afterSha256": "d094f6c6d734e74d99b077db52c8cce21c028b5b5fd972dcddb3489bc76c19d1"
+    },
+    {
+      "start": 9446040,
+      "end": 9446163,
+      "label": "content:MOSES_BUSH_BEATS/7/fact",
+      "afterLength": 229,
+      "afterSha256": "1945355c5b68a21bc52824a2a82945e7a126748ed2af050e920eec876ffd1ec0"
+    },
+    {
+      "start": 9446288,
+      "end": 9446288,
+      "label": "content:MOSES_BUSH_BEATS/7/narration",
+      "afterLength": 108,
+      "afterSha256": "48616594d0e86cec8f8b40d39a96c47beb129f85da898a8c0350fcdb0626c7e1"
+    },
+    {
+      "start": 9446435,
+      "end": 9446526,
+      "label": "content:MOSES_BUSH_BEATS/8/fact",
+      "afterLength": 191,
+      "afterSha256": "5184713eb8ffabaefe570f3615e8d3d1f54cbe3094be931e3bc23354ad5aff08"
+    },
+    {
+      "start": 9446651,
+      "end": 9446651,
+      "label": "content:MOSES_BUSH_BEATS/8/narration",
+      "afterLength": 124,
+      "afterSha256": "cfd234ae1cf021c2a1c52f6fa0c6932523270820bc8b734842c8a3be2e82aa14"
+    },
+    {
+      "start": 9446832,
+      "end": 9446968,
+      "label": "content:MOSES_BUSH_BEATS/9/fact",
+      "afterLength": 264,
+      "afterSha256": "72a2ccbcdbbe6b8f5183f9917a68fcb62e43d6305dd8482c85fd7c4dad2f8a30"
+    },
+    {
+      "start": 9447093,
+      "end": 9447093,
+      "label": "content:MOSES_BUSH_BEATS/9/narration",
+      "afterLength": 150,
+      "afterSha256": "fd078686f8620b1738ad27c74393b50f3ad24e40e9b50690826038e258feae36"
+    },
+    {
+      "start": 10826933,
+      "end": 10829831,
+      "label": "content:keyed-hints",
+      "afterLength": 6399,
+      "afterSha256": "fb6ba199182779120c94d357c54116799fa8a582e46148e876809cf0bdac5aec"
+    },
+    {
+      "start": 10829833,
+      "end": 10830191,
+      "label": "engine:keyed-context-hints",
+      "afterLength": 355,
+      "afterSha256": "0c610ab81b8d4393d0703d062b1b5a4939b37a7e8415195b14f0ae27482d860b"
+    },
+    {
+      "start": 10848303,
+      "end": 10848550,
+      "label": "engine:hideAll",
+      "afterLength": 439,
+      "afterSha256": "35b110ee8a7c368dc3e3e20e82adff952b55cc1a14440267594865be0bf3ed87"
+    },
+    {
+      "start": 10858110,
+      "end": 10858182,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/0/progressiveHints/2/text",
+      "afterLength": 93,
+      "afterSha256": "29a0bce98cde86b79b78aa93ad5fab09e2f74e11f6d8b198b8c90d0bab32bd61"
+    },
+    {
+      "start": 10859508,
+      "end": 10859583,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/1/progressiveHints/2/text",
+      "afterLength": 119,
+      "afterSha256": "b58efb19dcd3221af35b2178d63dbd48c1be63b3d2fc318fef8c1ad412d08713"
+    },
+    {
+      "start": 10860919,
+      "end": 10860999,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/2/progressiveHints/2/text",
+      "afterLength": 132,
+      "afterSha256": "e5bab1357e576c15c2f08e0d9b8a5c7a4bc78247ccd05377f84b69445a1dfe1b"
+    },
+    {
+      "start": 10862150,
+      "end": 10862206,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/3/progressiveHints/2/text",
+      "afterLength": 137,
+      "afterSha256": "727545a37b4ecd73cf9aa03e38a8f3dda57c7af37478eea9b7c0cc640c38791c"
+    },
+    {
+      "start": 10863364,
+      "end": 10863431,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/4/progressiveHints/2/text",
+      "afterLength": 102,
+      "afterSha256": "56bc83fa4f32861d3c722882c9f63f84ae8d87e35ac91224dcbfe45d6c49c138"
+    },
+    {
+      "start": 10863676,
+      "end": 10863782,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/5/narration",
+      "afterLength": 161,
+      "afterSha256": "63bb15c7724e79febdec89e4543e8dc7c3637cfe878b0edeca8b2dc7ebf33806"
+    },
+    {
+      "start": 10864577,
+      "end": 10864637,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/5/progressiveHints/2/text",
+      "afterLength": 113,
+      "afterSha256": "1ab009ccae643d8f336a63667516eb563ef489d873c9e3ed3b382bf62d98f36b"
+    },
+    {
+      "start": 10865937,
+      "end": 10866017,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/6/progressiveHints/2/text",
+      "afterLength": 111,
+      "afterSha256": "dad68e8648d8c1c3c4a6d836a1ac9fdfa81e5e48e3cebd624dcc2c5e1ce67450"
+    },
+    {
+      "start": 10866374,
+      "end": 10866388,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/7/scripture/0/reference",
+      "afterLength": 15,
+      "afterSha256": "9b4706c21e0dec7519d267458a0c1e7fbf8478f39859f5b7a7722cafea24834a"
+    },
+    {
+      "start": 10867173,
+      "end": 10867224,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/7/progressiveHints/2/text",
+      "afterLength": 87,
+      "afterSha256": "bedc94f8703c7e842f2499c31a4260d729d9e1d12249609d53a47ba8ad10a2f0"
+    },
+    {
+      "start": 10867241,
+      "end": 10867359,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/7/explanation",
+      "afterLength": 228,
+      "afterSha256": "47c61a2b9a719773efd3bd7f0d05606f8a0e760b5f644ff90884cd8b31b44a0b"
+    },
+    {
+      "start": 10868520,
+      "end": 10868596,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/8/progressiveHints/2/text",
+      "afterLength": 129,
+      "afterSha256": "4354da4920f885ad6a7e6118f594599b04793b1824a668044b48e50c7ac21e3b"
+    },
+    {
+      "start": 10869979,
+      "end": 10870049,
+      "label": "content:BU3857_DATA/exodus-10/discoveries/9/progressiveHints/2/text",
+      "afterLength": 136,
+      "afterSha256": "e4d4e907f6da79932b5b38777080a26163011dd6e2474343c068ef67ff330fa6"
+    },
+    {
+      "start": 10870243,
+      "end": 10870243,
+      "label": "content:BU3857_DATA/exodus-10/completionMessage",
+      "afterLength": 110,
+      "afterSha256": "2ddadb1fa305150d505b55ea91a53e8c8c887393eee510abefcb2187339aed7b"
+    },
+    {
+      "start": 10871943,
+      "end": 10872010,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/0/progressiveHints/2/text",
+      "afterLength": 97,
+      "afterSha256": "27fa0cca82a68c76c8837c49ebb52b60d489a8c4f18832719fe9fb232345ea76"
+    },
+    {
+      "start": 10873265,
+      "end": 10873334,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/1/progressiveHints/2/text",
+      "afterLength": 134,
+      "afterSha256": "c6199d81b72551955e647ab80f4a2ec9dc4f4296e2a986341421523431e162bb"
+    },
+    {
+      "start": 10873351,
+      "end": 10873473,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/1/explanation",
+      "afterLength": 136,
+      "afterSha256": "ad1804b8967eb544d5a55568db7d5c5d8730efceb647ca9e89f8450c67065099"
+    },
+    {
+      "start": 10874723,
+      "end": 10874778,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/2/progressiveHints/2/text",
+      "afterLength": 120,
+      "afterSha256": "f393a9c0fa5628dc7570712e4ae3b82f26215cba1965bb6a5cff7b47d0039b0d"
+    },
+    {
+      "start": 10875989,
+      "end": 10876049,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/3/progressiveHints/2/text",
+      "afterLength": 127,
+      "afterSha256": "c84aa9c4b40132f24fc9f04a651e8972b6c14b4137d0fe252bdfd58c2c26624c"
+    },
+    {
+      "start": 10876586,
+      "end": 10876640,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/4/interaction/prompt",
+      "afterLength": 54,
+      "afterSha256": "1c830aef66298bb0e73eb2a89f989d1f61c80f7781c80cf549ee3b87cfbd3fe5"
+    },
+    {
+      "start": 10877139,
+      "end": 10877199,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/4/progressiveHints/0/text",
+      "afterLength": 93,
+      "afterSha256": "8eaeb7e89bd4526166952076c40e2ace427f0720faea4123e936a070459d55d5"
+    },
+    {
+      "start": 10877219,
+      "end": 10877282,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/4/progressiveHints/1/text",
+      "afterLength": 71,
+      "afterSha256": "c48297d86db4d5beb315ae9f43f0ec31cf67fd033769fd1f80008fa7f8fbb518"
+    },
+    {
+      "start": 10877302,
+      "end": 10877364,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/4/progressiveHints/2/text",
+      "afterLength": 105,
+      "afterSha256": "7c1c9cd8394672471f2ed1cbe08159b3a73ca8a4fb536bc20397aa537e63a9e1"
+    },
+    {
+      "start": 10877889,
+      "end": 10877968,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/5/interaction/prompt",
+      "afterLength": 69,
+      "afterSha256": "43a80cb57c0471a2692c55c1c5834a5d5a5528bbcbe9a9433ce2ec6b4a627e2e"
+    },
+    {
+      "start": 10878576,
+      "end": 10878634,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/5/progressiveHints/2/text",
+      "afterLength": 130,
+      "afterSha256": "3d77db9f46ab1d3151e343d8ae97f54cc0f1368539499618e5bc463f167c2bfe"
+    },
+    {
+      "start": 10879963,
+      "end": 10880037,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/6/progressiveHints/2/text",
+      "afterLength": 107,
+      "afterSha256": "806254460eeea9b02f83819b9843f274379cc884d7d9db56b750cea4e305b6a1"
+    },
+    {
+      "start": 10881320,
+      "end": 10881401,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/7/progressiveHints/1/text",
+      "afterLength": 104,
+      "afterSha256": "d7e2ad08dec5f37bfdaebdd415405aa14ee8ca573591f9f9728680dc573c4437"
+    },
+    {
+      "start": 10881421,
+      "end": 10881489,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/7/progressiveHints/2/text",
+      "afterLength": 98,
+      "afterSha256": "ab9e78c17d2ca1092609e5c4dff2f7bd4bce730169d08b09d9fbb5e76989cb53"
+    },
+    {
+      "start": 10882836,
+      "end": 10882892,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/8/progressiveHints/2/text",
+      "afterLength": 134,
+      "afterSha256": "3e11745169127f8041e2bf88a834d439b1b8f78a25079823eec133f04528d3a2"
+    },
+    {
+      "start": 10884415,
+      "end": 10884480,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/9/progressiveHints/2/text",
+      "afterLength": 103,
+      "afterSha256": "13af9d6fe2f57accc00e2edbcbf7264feb0b8d0394b84176efcebd5d96aa716b"
+    },
+    {
+      "start": 10884497,
+      "end": 10884659,
+      "label": "content:BU3857_DATA/exodus-11/discoveries/9/explanation",
+      "afterLength": 180,
+      "afterSha256": "ede8e2521c514273391f59c76f0b403cb37533de4f57574e88a863d6275710ad"
+    },
+    {
+      "start": 10884717,
+      "end": 10884717,
+      "label": "content:BU3857_DATA/exodus-11/completionMessage",
+      "afterLength": 94,
+      "afterSha256": "974f0f87f0d77d28444e8ddb6ec180dd977452ec903b11f2f074234b1dbecf7d"
+    },
+    {
+      "start": 10886238,
+      "end": 10886291,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/0/progressiveHints/2/text",
+      "afterLength": 142,
+      "afterSha256": "98362c030094f2ef9c17f2423dcfe005e8e66bcd7942738dd0f996204704bccf"
+    },
+    {
+      "start": 10887654,
+      "end": 10887709,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/1/progressiveHints/2/text",
+      "afterLength": 94,
+      "afterSha256": "939e02617238965fc1050db64edacfc35cf6a5cb4d999675ba6911baa361bf37"
+    },
+    {
+      "start": 10887726,
+      "end": 10887864,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/1/explanation",
+      "afterLength": 194,
+      "afterSha256": "e6e60d01528a0e6515486763be635501c966d050180cb2d8b3f847c6efe4bf49"
+    },
+    {
+      "start": 10889072,
+      "end": 10889118,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/2/progressiveHints/2/text",
+      "afterLength": 135,
+      "afterSha256": "48b5b4b19d7698b5f22ec56173d528ce37b3365765c3ab5b64e9758b1a64ed9c"
+    },
+    {
+      "start": 10890148,
+      "end": 10890200,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/3/progressiveHints/0/text",
+      "afterLength": 98,
+      "afterSha256": "83636c73b4a9e14c578a828e07c6a120afd2d05cfbc1b4ee903d1f6ae5b7d79c"
+    },
+    {
+      "start": 10890220,
+      "end": 10890263,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/3/progressiveHints/1/text",
+      "afterLength": 88,
+      "afterSha256": "f5e680769c616f66e71587be9477615c941eb8d18f769db7bc88701f4c41fc8f"
+    },
+    {
+      "start": 10890283,
+      "end": 10890309,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/3/progressiveHints/2/text",
+      "afterLength": 92,
+      "afterSha256": "f8e17ab4027c61d1bb1bfe5ee82bc775ae1d7c1cc9135cd1d54ae524fda9f819"
+    },
+    {
+      "start": 10891696,
+      "end": 10891742,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/4/progressiveHints/2/text",
+      "afterLength": 128,
+      "afterSha256": "b0d0bc83191e1fc3cad9f03b5e7ce816c150cacfcd5dca7df99f1fc32e344406"
+    },
+    {
+      "start": 10891759,
+      "end": 10891902,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/4/explanation",
+      "afterLength": 172,
+      "afterSha256": "2d59d4a47a7eae79ace6f438eee1bfdac850df9faaebad389a2eb9c26db61f6d"
+    },
+    {
+      "start": 10892959,
+      "end": 10893013,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/5/progressiveHints/2/text",
+      "afterLength": 103,
+      "afterSha256": "16663713cdd17b16579dfe3293d9fdb53c76bdcce0da85e3b9c8b790c4102815"
+    },
+    {
+      "start": 10894183,
+      "end": 10894247,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/6/progressiveHints/2/text",
+      "afterLength": 114,
+      "afterSha256": "4646a5857e669a51dd9391aba1d797de3c8b9289e75531ffbf9f601320b0e24c"
+    },
+    {
+      "start": 10895818,
+      "end": 10895879,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/7/progressiveHints/2/text",
+      "afterLength": 118,
+      "afterSha256": "52131a3eb2b5fef2ecd441ec3832decd1c50412232684e09d1ac941f1146b432"
+    },
+    {
+      "start": 10896509,
+      "end": 10896591,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/8/interaction/prompt",
+      "afterLength": 72,
+      "afterSha256": "f49ee239282f73cc0982d1c033a9331227dc9ef8d394ed3491d3b6500ec92d5e"
+    },
+    {
+      "start": 10897520,
+      "end": 10897557,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/8/progressiveHints/2/text",
+      "afterLength": 112,
+      "afterSha256": "bad1ae6d1525b3419fbad3268799028184e0e9875bf98a08f6d3870272d4e26d"
+    },
+    {
+      "start": 10897574,
+      "end": 10897741,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/8/explanation",
+      "afterLength": 168,
+      "afterSha256": "53b7cb2c2479c029d25dcb2dad0a274c46027e8adabdaad75d3d43f76ff12bb3"
+    },
+    {
+      "start": 10898936,
+      "end": 10899009,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/9/progressiveHints/2/text",
+      "afterLength": 133,
+      "afterSha256": "a74ec2873c1ff2a100b3baf904a85779a85ed926e5b79ee2b3df58ae98d17e06"
+    },
+    {
+      "start": 10899026,
+      "end": 10899162,
+      "label": "content:BU3857_DATA/exodus-12/discoveries/9/explanation",
+      "afterLength": 162,
+      "afterSha256": "18846c0e31ff1b5df6a804cd92bb425c4f7a55c1a9920cef44dc22f777f3ef9c"
+    },
+    {
+      "start": 10899220,
+      "end": 10899220,
+      "label": "content:BU3857_DATA/exodus-12/completionMessage",
+      "afterLength": 130,
+      "afterSha256": "7a9aa222c98a22a0a221f4c4f301f4817304203a01ddb63984828d2a76aa3039"
+    },
+    {
+      "start": 10900915,
+      "end": 10901083,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/0/explanation",
+      "afterLength": 185,
+      "afterSha256": "6d8bd4057813c69f70c6cc8f74e206b9d5463002ddab098d119c2c10ecfeb0d3"
+    },
+    {
+      "start": 10901209,
+      "end": 10901325,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/1/narration",
+      "afterLength": 128,
+      "afterSha256": "9a09c092b4de3876aac1dc7a7a29a56095effd13ce7b25da499e42bb6852037c"
+    },
+    {
+      "start": 10902212,
+      "end": 10902306,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/1/explanation",
+      "afterLength": 190,
+      "afterSha256": "6455f294b2534c029cef453e4319b2715c72acf3c8b698d726d7df3f2234f56e"
+    },
+    {
+      "start": 10903591,
+      "end": 10903760,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/2/explanation",
+      "afterLength": 209,
+      "afterSha256": "49446822377b8d174a12f179c02c32ee533bed1847ba437da039fffdaae1b705"
+    },
+    {
+      "start": 10903887,
+      "end": 10904065,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/3/narration",
+      "afterLength": 172,
+      "afterSha256": "f04ca87ee0ec315f371962ef9ba2f2f1d3dff55b2679165c924391a1cd93e4c1"
+    },
+    {
+      "start": 10905073,
+      "end": 10905218,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/3/explanation",
+      "afterLength": 226,
+      "afterSha256": "87c04108d31c81305c8a0fdf0ccf21f1deec34686d71e7c0093ebdd89d0edb91"
+    },
+    {
+      "start": 10905345,
+      "end": 10905484,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/4/narration",
+      "afterLength": 153,
+      "afterSha256": "501d7a79e25bddfdd7fb1a1e389ab9c5533df08cf95805e2d6cc10c13f0b52db"
+    },
+    {
+      "start": 10906456,
+      "end": 10906557,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/4/explanation",
+      "afterLength": 186,
+      "afterSha256": "474f94a01d6d0c175b1ccd07290de1dfabf2dff9690511b8c6fc00e447ca5ecb"
+    },
+    {
+      "start": 10907687,
+      "end": 10907810,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/5/explanation",
+      "afterLength": 201,
+      "afterSha256": "5e708697f75f035e975f0d2acfa6285debe1d44ced95f7deeee48c1923e76533"
+    },
+    {
+      "start": 10907942,
+      "end": 10908062,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/6/narration",
+      "afterLength": 145,
+      "afterSha256": "90fa907daaf86726a47a1083e178504726bd92b4b73a71ec514030897bb9b858"
+    },
+    {
+      "start": 10909125,
+      "end": 10909264,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/6/explanation",
+      "afterLength": 219,
+      "afterSha256": "1a2a07ecffe8a22d27e2e4cb85376e9212f9ce5f1ccb884c00c80d1f63f8e8fd"
+    },
+    {
+      "start": 10909398,
+      "end": 10909540,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/7/narration",
+      "afterLength": 131,
+      "afterSha256": "5e137ae5b298c2ba38d52a2fc115aa41a4d6b49d6d8178e4adbdcd9c32e14660"
+    },
+    {
+      "start": 10910707,
+      "end": 10910826,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/7/explanation",
+      "afterLength": 221,
+      "afterSha256": "4bdea54f08603eb638c980d10c3846a8f15faa3a95ad4607f76160f559498249"
+    },
+    {
+      "start": 10912030,
+      "end": 10912172,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/8/explanation",
+      "afterLength": 169,
+      "afterSha256": "57cc8b90b5b4a5edcde5c126cf7efe39858d670569be9f501cef17b52f090e28"
+    },
+    {
+      "start": 10912300,
+      "end": 10912532,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/9/narration",
+      "afterLength": 192,
+      "afterSha256": "9b5958a7081749ff1d9fd71d5bd900fb30d7e66bb56549f794349e0b11952129"
+    },
+    {
+      "start": 10913547,
+      "end": 10913708,
+      "label": "content:BU3857_DATA/genesis_ep07/discoveries/9/explanation",
+      "afterLength": 189,
+      "afterSha256": "95047e399eca50495e0ed7d7affdf2e24c1fcd8d98387fb2a95346985717ea58"
+    },
+    {
+      "start": 10913766,
+      "end": 10913766,
+      "label": "content:BU3857_DATA/genesis_ep07/completionMessage",
+      "afterLength": 133,
+      "afterSha256": "fcc41ba04259b5b75f17817e6fad2df1535236129889865b1edf69558f10d400"
+    },
+    {
+      "start": 10914200,
+      "end": 10914359,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/0/narration",
+      "afterLength": 174,
+      "afterSha256": "f48fc38fa6e7ebe8530fa2f72a174b162b609e7b77716fb1f39727b41d067836"
+    },
+    {
+      "start": 10915366,
+      "end": 10915598,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/0/explanation",
+      "afterLength": 207,
+      "afterSha256": "3cf36f2eb263d203b79611c75be7d69629c4fa0514aaa0d50ed5dca00e154087"
+    },
+    {
+      "start": 10915725,
+      "end": 10915849,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/1/narration",
+      "afterLength": 153,
+      "afterSha256": "683404083fbfb32ce82a6a896d0158823f153c2e007bd4ce32922f27b592f5e5"
+    },
+    {
+      "start": 10916798,
+      "end": 10916890,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/1/explanation",
+      "afterLength": 193,
+      "afterSha256": "b1caab2530afcaec3e58b1b1dd56f3476a369e31cdd8ff6acf099451f0567fca"
+    },
+    {
+      "start": 10917023,
+      "end": 10917165,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/2/narration",
+      "afterLength": 192,
+      "afterSha256": "32fdb52dfb521f50330e93ca76e5da25cccd6d34e90f2b1deccb3bef04b06a7e"
+    },
+    {
+      "start": 10918082,
+      "end": 10918238,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/2/explanation",
+      "afterLength": 173,
+      "afterSha256": "35cd8d74b5445e05e6550cfbfdd2a93b2c1c8c3dc48204c0b2ee7cbb76518b3d"
+    },
+    {
+      "start": 10919472,
+      "end": 10919608,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/3/explanation",
+      "afterLength": 163,
+      "afterSha256": "7832351754e879589dc21a56b4a9288e034a3ab6363edea585142807d688e87c"
+    },
+    {
+      "start": 10919737,
+      "end": 10919903,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/4/narration",
+      "afterLength": 154,
+      "afterSha256": "b21a8855a8f18426f1d41e8f7b32b8dff212fe053b3b9dc80bf2124d65c580ce"
+    },
+    {
+      "start": 10920798,
+      "end": 10920949,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/4/explanation",
+      "afterLength": 188,
+      "afterSha256": "041a54004762cd4ac51952ed0878069f2dd5773eacd0ce3ac8fc9e3dc79492a2"
+    },
+    {
+      "start": 10922182,
+      "end": 10922280,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/5/explanation",
+      "afterLength": 216,
+      "afterSha256": "ec9b99e4d2a14749c4a375f1ce7b679e35c8953221d197fc9b06b44ee7a66826"
+    },
+    {
+      "start": 10923543,
+      "end": 10923736,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/6/explanation",
+      "afterLength": 196,
+      "afterSha256": "3954f696ef614905e66ab156c9737e4b7935e9587f346490ab2a48f3213bbcb9"
+    },
+    {
+      "start": 10923868,
+      "end": 10924060,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/7/narration",
+      "afterLength": 208,
+      "afterSha256": "9a8699060620db7b249f2e7beb569eb910217600d841b3176d9024b36c546ef6"
+    },
+    {
+      "start": 10924975,
+      "end": 10925106,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/7/explanation",
+      "afterLength": 229,
+      "afterSha256": "5a3da77d9152d1f757493a4512bbba3a4b75b437bbf11377219e0da7c7d44f34"
+    },
+    {
+      "start": 10926242,
+      "end": 10926342,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/8/explanation",
+      "afterLength": 207,
+      "afterSha256": "583d6f45065cb1e1fca755be8057df3085ed28ba60b36a1c717bf683813a94d4"
+    },
+    {
+      "start": 10926475,
+      "end": 10926622,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/9/narration",
+      "afterLength": 142,
+      "afterSha256": "afee50d8d6b5ad1d4989f556d504c9892a7746e3ebf7c66dd135e8950482c241"
+    },
+    {
+      "start": 10927742,
+      "end": 10927867,
+      "label": "content:BU3857_DATA/genesis_ep08/discoveries/9/explanation",
+      "afterLength": 221,
+      "afterSha256": "4c4f84f3af26f7b63aabf398d8ab4ff629fcea57d73d711fc406532fc0de78c5"
+    },
+    {
+      "start": 10927925,
+      "end": 10927925,
+      "label": "content:BU3857_DATA/genesis_ep08/completionMessage",
+      "afterLength": 124,
+      "afterSha256": "1480cedcfb3455989243143f8e4395b04afc860d6ed9d38c3d257281235804fb"
+    },
+    {
+      "start": 10928311,
+      "end": 10928507,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/0/narration",
+      "afterLength": 159,
+      "afterSha256": "ef436c351ca86ddd13df3a3b0b265ccd0331fd14fe4dfe4cd59783bcaf5a047f"
+    },
+    {
+      "start": 10928534,
+      "end": 10928559,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/0/scripture/0/reference",
+      "afterLength": 26,
+      "afterSha256": "af9d94e7c923e4a5799d0608bc7af71ab95a93c345da6b52e81f09d2334e1cb3"
+    },
+    {
+      "start": 10929428,
+      "end": 10929539,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/0/explanation",
+      "afterLength": 232,
+      "afterSha256": "27ee6a5f796fdd2fb6679630cb0f03232f9811e8935237e0f8d2417e6a4a192c"
+    },
+    {
+      "start": 10929817,
+      "end": 10929834,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/1/scripture/0/reference",
+      "afterLength": 17,
+      "afterSha256": "4e1e749aaf851c6a7c05da843932091d310c7ca8002860973a79dff225c9a5f8"
+    },
+    {
+      "start": 10930937,
+      "end": 10931108,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/1/explanation",
+      "afterLength": 161,
+      "afterSha256": "8717b27e15c9446c570654880e40a819de3a15e439be76c82b379d6321cf2cb9"
+    },
+    {
+      "start": 10931238,
+      "end": 10931389,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/2/narration",
+      "afterLength": 182,
+      "afterSha256": "cc96f7a384759391252f75219cb8649ff75b00d6b286ae8ce9d96459c956d80d"
+    },
+    {
+      "start": 10931416,
+      "end": 10931434,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/2/scripture/0/reference",
+      "afterLength": 18,
+      "afterSha256": "830595de385756023b241bf3b35d5a2d8c9ef628dca18d4f6e0b3dbadd2f78d3"
+    },
+    {
+      "start": 10932366,
+      "end": 10932502,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/2/explanation",
+      "afterLength": 202,
+      "afterSha256": "f8a20e611bf599ddc86f236b8b09fd9619cc0daa719f421a9571dbbffcb74d14"
+    },
+    {
+      "start": 10932632,
+      "end": 10932777,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/3/narration",
+      "afterLength": 195,
+      "afterSha256": "4e88162e6a713f6de70857defbb472201e7c4bde8341c6ad4b7253fff1977352"
+    },
+    {
+      "start": 10933698,
+      "end": 10933821,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/3/explanation",
+      "afterLength": 196,
+      "afterSha256": "bdda731ba52ea8a142d01fbf165985f7f2d44d9d1e2b7a0f8183fdada3430064"
+    },
+    {
+      "start": 10933950,
+      "end": 10934110,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/4/narration",
+      "afterLength": 148,
+      "afterSha256": "d53c7eaa545168b4d29e1b6fe53eae5ddc4fd512852eabb0e9b942ce1a4055c9"
+    },
+    {
+      "start": 10934137,
+      "end": 10934155,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/4/scripture/0/reference",
+      "afterLength": 25,
+      "afterSha256": "a7ae241c61b29e446b1b79d187f0e59b5e48d1bbd7d327651452656391928706"
+    },
+    {
+      "start": 10935078,
+      "end": 10935189,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/4/explanation",
+      "afterLength": 201,
+      "afterSha256": "271617f0674a814be767eaedc1dd14d03e5d956a47379bbc8eb955c6b7b995dd"
+    },
+    {
+      "start": 10935325,
+      "end": 10935520,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/5/narration",
+      "afterLength": 186,
+      "afterSha256": "3db6711e25bcb0b2d07f28eafbbe0c1bbb8911a9e249b9ee879869845e2e310c"
+    },
+    {
+      "start": 10936438,
+      "end": 10936564,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/5/explanation",
+      "afterLength": 189,
+      "afterSha256": "bd0e9d4a243c88d80e97af79be766a61b005094a501c2eba405798de71941c75"
+    },
+    {
+      "start": 10936690,
+      "end": 10936838,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/6/narration",
+      "afterLength": 194,
+      "afterSha256": "4280c5f3a844c742c651155ceeee69ff2feff89e8cda4628d9fd011680b59157"
+    },
+    {
+      "start": 10936865,
+      "end": 10936883,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/6/scripture/0/reference",
+      "afterLength": 18,
+      "afterSha256": "057f7e412e9936491b6914596d89491399af54342f11751c4d939436372d4163"
+    },
+    {
+      "start": 10938082,
+      "end": 10938202,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/6/explanation",
+      "afterLength": 207,
+      "afterSha256": "ef05a6bd434b32612ecc96de7b4c5a756ecb7849e902d93b12253e0227478c55"
+    },
+    {
+      "start": 10938327,
+      "end": 10938480,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/7/narration",
+      "afterLength": 142,
+      "afterSha256": "b30252e66fa6b2a106f59e3449fe0424174cf3e8ba02395fbb1a277eb4650e9c"
+    },
+    {
+      "start": 10939364,
+      "end": 10939458,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/7/explanation",
+      "afterLength": 203,
+      "afterSha256": "3c85587a56444b8050db44e02bbfee2a6f8208d3f9eb3ff3244a3c7cae2c6e5a"
+    },
+    {
+      "start": 10940716,
+      "end": 10940913,
+      "label": "content:BU3857_DATA/genesis_ep09/discoveries/8/explanation",
+      "afterLength": 164,
+      "afterSha256": "bea15a571fca25147be6f2560331dc888355c3cca066cdc2d4046d75688302f7"
+    },
+    {
+      "start": 10942363,
+      "end": 10942363,
+      "label": "content:BU3857_DATA/genesis_ep09/completionMessage",
+      "afterLength": 90,
+      "afterSha256": "4c4aa9a9aba551b43235659f72ed987c23a1b7629940661332b4d04da209d761"
+    },
+    {
+      "start": 10943025,
+      "end": 10943042,
+      "label": "content:BU3857_DATA/genesis_ep10/discoveries/0/scripture/0/reference",
+      "afterLength": 27,
+      "afterSha256": "091e3123ad23e09a9cd1c9f20f79f1af7663d45777d11669d32bebde196433b6"
+    },
+    {
+      "start": 10943729,
+      "end": 10943849,
+      "label": "content:BU3857_DATA/genesis_ep10/discoveries/0/explanation",
+      "afterLength": 209,
+      "afterSha256": "3577e0a460ae7b7a02f929d5c28332f3422bc0a86b4d6ed6923d6eadb0e981cc"
+    },
+    {
+      "start": 10943979,
+      "end": 10944158,
+      "label": "content:BU3857_DATA/genesis_ep10/discoveries/1/narration",
+      "afterLength": 231,
+      "afterSha256": "985507cc6e84f4db628a918c6cb3af3aacdeb76ab76561fea1796b24ae0f5263"
+    },
+    {
+      "start": 10946417,
+      "end": 10946497,
+      "label": "content:BU3857_DATA/genesis_ep10/discoveries/2/explanation",
+      "afterLength": 177,
+      "afterSha256": "9a7564aef2cd6693190416992a9a0f252601de03d2ea37ac726097b14f00b2f9"
+    },
+    {
+      "start": 10947654,
+      "end": 10947789,
+      "label": "content:BU3857_DATA/genesis_ep10/discoveries/3/explanation",
+      "afterLength": 183,
+      "afterSha256": "1bbfd53ac86ffb4a532242e61dd76945280cda798c89ab1e7400ea067129a327"
+    },
+    {
+      "start": 10948216,
+      "end": 10948216,
+      "label": "content:BU3857_DATA/genesis_ep10/discoveries/4/scripture/1",
+      "afterLength": 99,
+      "afterSha256": "3f9e2eaf5e70187dc855e6f54a77f0a4dfb3efc37ac3cf464e9ba0d99a24797a"
+    },
+    {
+      "start": 10948948,
+      "end": 10949097,
+      "label": "content:BU3857_DATA/genesis_ep10/discoveries/4/explanation",
+      "afterLength": 190,
+      "afterSha256": "68501ff0c8ae5a7af5bbb693061b139667c250f114dc95b4810ea492c214669f"
+    },
+    {
+      "start": 10951673,
+      "end": 10951792,
+      "label": "content:BU3857_DATA/genesis_ep10/discoveries/6/explanation",
+      "afterLength": 202,
+      "afterSha256": "e77002a4f71dc5dcaad3f851a7ac5bb52b897141e8358794ef5385276dc4a408"
+    },
+    {
+      "start": 10952157,
+      "end": 10952174,
+      "label": "content:BU3857_DATA/genesis_ep10/discoveries/7/scripture/0/reference",
+      "afterLength": 17,
+      "afterSha256": "ae72035cb53cf788b170fc0057882337205409ecb838a238ab27928dd77db400"
+    },
+    {
+      "start": 10953056,
+      "end": 10953174,
+      "label": "content:BU3857_DATA/genesis_ep10/discoveries/7/explanation",
+      "afterLength": 236,
+      "afterSha256": "53c1c4e80ee3c97d651917cda9f7ecb41fc00c7f7ccd07d494203978993d71e0"
+    },
+    {
+      "start": 10954475,
+      "end": 10954607,
+      "label": "content:BU3857_DATA/genesis_ep10/discoveries/8/explanation",
+      "afterLength": 201,
+      "afterSha256": "8e607368e6eff0b8f39ac5d8ac0eee1b5cbd35d22dbce74d87cda212c0a44c6e"
+    },
+    {
+      "start": 10955796,
+      "end": 10955925,
+      "label": "content:BU3857_DATA/genesis_ep10/discoveries/9/explanation",
+      "afterLength": 187,
+      "afterSha256": "531e4c478bc10970f361ad46de2b4c967bd791bf68424f50bf95cab856bd0b9e"
+    },
+    {
+      "start": 10955983,
+      "end": 10955983,
+      "label": "content:BU3857_DATA/genesis_ep10/completionMessage",
+      "afterLength": 128,
+      "afterSha256": "52efd97674003138f538695739ee229bcae1f1b8fd7e7da45c7dd0467dc63584"
+    },
+    {
+      "start": 10957091,
+      "end": 10957302,
+      "label": "content:BU3857_DATA/genesis_ep11/discoveries/0/explanation",
+      "afterLength": 208,
+      "afterSha256": "8c99cabad3df165f28f6dc682cb75b530a16f277663d62d66e507ec8e7f7f7ae"
+    },
+    {
+      "start": 10959159,
+      "end": 10959310,
+      "label": "content:BU3857_DATA/genesis_ep11/discoveries/2/explanation",
+      "afterLength": 167,
+      "afterSha256": "62adbbbe3b7a89a2b9a2aaeab8334eb6d4da57084ae6b57ea97a5d9125d71830"
+    },
+    {
+      "start": 10959682,
+      "end": 10959700,
+      "label": "content:BU3857_DATA/genesis_ep11/discoveries/3/scripture/0/reference",
+      "afterLength": 25,
+      "afterSha256": "d7c90672fcfb584f136a384861b02c232b2a95b43b6179036f8a920ffe1eda2c"
+    },
+    {
+      "start": 10960112,
+      "end": 10960267,
+      "label": "content:BU3857_DATA/genesis_ep11/discoveries/3/explanation",
+      "afterLength": 210,
+      "afterSha256": "ac9a030bd5cb1c21622346895fef0f56816b6dadfce6784205371b1a53825e50"
+    },
+    {
+      "start": 10960396,
+      "end": 10960619,
+      "label": "content:BU3857_DATA/genesis_ep11/discoveries/4/narration",
+      "afterLength": 200,
+      "afterSha256": "184656082628ccb2e2c8d080ff5cd1864df27aca7be797cec00e2f2a3bd7a9ae"
+    },
+    {
+      "start": 10962005,
+      "end": 10962154,
+      "label": "content:BU3857_DATA/genesis_ep11/discoveries/5/explanation",
+      "afterLength": 199,
+      "afterSha256": "7d95ae5416b5eca863875d3c0758c988fd80d1021736765a75cfc99b332e8a36"
+    },
+    {
+      "start": 10962284,
+      "end": 10962476,
+      "label": "content:BU3857_DATA/genesis_ep11/discoveries/6/narration",
+      "afterLength": 167,
+      "afterSha256": "91561741b6705539055deb5d7c21ce5ce15d8f67cfa93d51f0c88c3caced857f"
+    },
+    {
+      "start": 10962588,
+      "end": 10962588,
+      "label": "content:BU3857_DATA/genesis_ep11/discoveries/6/scripture/1",
+      "afterLength": 99,
+      "afterSha256": "5a30f9ecc1963be9e80f949bdcbf67ac56493378b04be7977e20b21747e7567f"
+    },
+    {
+      "start": 10963612,
+      "end": 10963681,
+      "label": "content:BU3857_DATA/genesis_ep11/discoveries/7/interaction/prompt",
+      "afterLength": 88,
+      "afterSha256": "9b842853507bfa514e6d5ad5486592187f9143e2ea195a5ffe6720532668251f"
+    },
+    {
+      "start": 10963971,
+      "end": 10964153,
+      "label": "content:BU3857_DATA/genesis_ep11/discoveries/7/explanation",
+      "afterLength": 226,
+      "afterSha256": "e01f41a47187100b36ab9da4bdb33975a20b197487bfa1f19e552f0d128da066"
+    },
+    {
+      "start": 10965059,
+      "end": 10965230,
+      "label": "content:BU3857_DATA/genesis_ep11/discoveries/8/explanation",
+      "afterLength": 192,
+      "afterSha256": "8b3e71bcd03ce80e43b52751afdc67b133acf2da22092eba4373c141ad3bad50"
+    },
+    {
+      "start": 10966134,
+      "end": 10966285,
+      "label": "content:BU3857_DATA/genesis_ep11/discoveries/9/explanation",
+      "afterLength": 211,
+      "afterSha256": "030d97ce0887d5a53d0a29fd82f744f391ba2bd9f5ef823527134a187c1e1de1"
+    },
+    {
+      "start": 10966421,
+      "end": 10966421,
+      "label": "content:BU3857_DATA/genesis_ep11/completionMessage",
+      "afterLength": 116,
+      "afterSha256": "21b7da471c5f1c2ddecc7ca9eef63e000d826f5137872adb5f4a41261159a046"
+    },
+    {
+      "start": 10966603,
+      "end": 10966622,
+      "label": "engine:verified-checkpoint-initializer",
+      "afterLength": 316,
+      "afterSha256": "8774f7425008922a079dd0a8bcbd25eb4fc1afbed72621276b272b89aada2479"
+    },
+    {
+      "start": 10966623,
+      "end": 10966760,
+      "label": "engine:remove-unsafe-primary-only-load",
+      "afterLength": 84,
+      "afterSha256": "c84a00101365cac775dc7700fdd86daec8a168f253962365e648c5ae5868366c"
+    },
+    {
+      "start": 10966965,
+      "end": 10967320,
+      "label": "engine:genesis-recovery-load",
+      "afterLength": 331,
+      "afterSha256": "97969ad7fece8d9c6cfc97eb03e407850d48fc3fd663778a01f0567a722a4ec1"
+    },
+    {
+      "start": 10967601,
+      "end": 10968287,
+      "label": "engine:bu3857Save",
+      "afterLength": 1093,
+      "afterSha256": "8efb0902a66a35150acb3e899bb266a2d37ca3706b73752a9900a4c2e09de433"
+    },
+    {
+      "start": 10968288,
+      "end": 10969057,
+      "label": "engine:bu3857Open",
+      "afterLength": 1753,
+      "afterSha256": "d4f7d5661529a6c841a51ac8c58a7900b6944464798665b1184d29c722afb727"
+    },
+    {
+      "start": 10980102,
+      "end": 10980222,
+      "label": "content:BU_HQ_WORDS/g07-d02/explanation",
+      "afterLength": 190,
+      "afterSha256": "6455f294b2534c029cef453e4319b2715c72acf3c8b698d726d7df3f2234f56e"
+    },
+    {
+      "start": 10980414,
+      "end": 10980498,
+      "label": "content:BU_HQ_WORDS/g07-d03/clue",
+      "afterLength": 102,
+      "afterSha256": "381419914ad3f04e84bce06366a4ac128e39e1e44650fa6f66121c3d3064c5d9"
+    },
+    {
+      "start": 10980534,
+      "end": 10980689,
+      "label": "content:BU_HQ_WORDS/g07-d03/explanation",
+      "afterLength": 209,
+      "afterSha256": "49446822377b8d174a12f179c02c32ee533bed1847ba437da039fffdaae1b705"
+    },
+    {
+      "start": 10981014,
+      "end": 10981161,
+      "label": "content:BU_HQ_WORDS/g07-d04/explanation",
+      "afterLength": 226,
+      "afterSha256": "87c04108d31c81305c8a0fdf0ccf21f1deec34686d71e7c0093ebdd89d0edb91"
+    },
+    {
+      "start": 10981469,
+      "end": 10981578,
+      "label": "content:BU_HQ_WORDS/g07-d05/explanation",
+      "afterLength": 186,
+      "afterSha256": "474f94a01d6d0c175b1ccd07290de1dfabf2dff9690511b8c6fc00e447ca5ecb"
+    },
+    {
+      "start": 10981646,
+      "end": 10981698,
+      "label": "content:BU_HQ_WORDS/g07-d05/hint2",
+      "afterLength": 81,
+      "afterSha256": "928e5a565b17ae875e654aa00879c731813344407db225b02b3a56f8381012e5"
+    },
+    {
+      "start": 10981735,
+      "end": 10981800,
+      "label": "content:BU_HQ_WORDS/g07-d06/clue",
+      "afterLength": 58,
+      "afterSha256": "d1b541de38d5216e7a44b2daf5a514433aecf6d7811cd9ee3fbb7ab6666fadab"
+    },
+    {
+      "start": 10981834,
+      "end": 10981945,
+      "label": "content:BU_HQ_WORDS/g07-d06/explanation",
+      "afterLength": 201,
+      "afterSha256": "5e708697f75f035e975f0d2acfa6285debe1d44ced95f7deeee48c1923e76533"
+    },
+    {
+      "start": 10982053,
+      "end": 10982102,
+      "label": "content:BU_HQ_WORDS/g07-d06/hint2",
+      "afterLength": 85,
+      "afterSha256": "ea16b78a3b0553c74e6d62a8dd2ba23aacdc294b08829512fd2e660024a4a568"
+    },
+    {
+      "start": 10982236,
+      "end": 10982359,
+      "label": "content:BU_HQ_WORDS/g07-d07/explanation",
+      "afterLength": 219,
+      "afterSha256": "1a2a07ecffe8a22d27e2e4cb85376e9212f9ce5f1ccb884c00c80d1f63f8e8fd"
+    },
+    {
+      "start": 10982368,
+      "end": 10982437,
+      "label": "content:BU_HQ_WORDS/g07-d07/hint1",
+      "afterLength": 68,
+      "afterSha256": "403dbabbd8c6d508ffdbfe216ad2fba620285e265d85dd01a82f9739da6c5485"
+    },
+    {
+      "start": 10982446,
+      "end": 10982492,
+      "label": "content:BU_HQ_WORDS/g07-d07/hint2",
+      "afterLength": 91,
+      "afterSha256": "5fa34c1ce19ff11a22509dc13bc1ec3287b8ca634ef8446e1ac0fcbb5c8eead5"
+    },
+    {
+      "start": 10982640,
+      "end": 10982765,
+      "label": "content:BU_HQ_WORDS/g07-d08/explanation",
+      "afterLength": 221,
+      "afterSha256": "4bdea54f08603eb638c980d10c3846a8f15faa3a95ad4607f76160f559498249"
+    },
+    {
+      "start": 10983364,
+      "end": 10983432,
+      "label": "content:BU_HQ_WORDS/g07-d10/clue",
+      "afterLength": 94,
+      "afterSha256": "d9aeec0935e072ed811e99de8495d367d595fd65a55ba54dc2879f621a0be89a"
+    },
+    {
+      "start": 10983466,
+      "end": 10983601,
+      "label": "content:BU_HQ_WORDS/g07-d10/explanation",
+      "afterLength": 189,
+      "afterSha256": "95047e399eca50495e0ed7d7affdf2e24c1fcd8d98387fb2a95346985717ea58"
+    },
+    {
+      "start": 10983802,
+      "end": 10983866,
+      "label": "content:BU_HQ_WORDS/g08-d01/clue",
+      "afterLength": 88,
+      "afterSha256": "06efe887f32bdb9217e28079f3fee065dbce0eb3164295ac2defaa80e3908833"
+    },
+    {
+      "start": 10983902,
+      "end": 10984008,
+      "label": "content:BU_HQ_WORDS/g08-d01/explanation",
+      "afterLength": 207,
+      "afterSha256": "3cf36f2eb263d203b79611c75be7d69629c4fa0514aaa0d50ed5dca00e154087"
+    },
+    {
+      "start": 10984191,
+      "end": 10984272,
+      "label": "content:BU_HQ_WORDS/g08-d02/clue",
+      "afterLength": 72,
+      "afterSha256": "81de65e8989a5d7c05327c3543c83696ba85f3a6abf6cc3cc472be3e5c27c721"
+    },
+    {
+      "start": 10984306,
+      "end": 10984429,
+      "label": "content:BU_HQ_WORDS/g08-d02/explanation",
+      "afterLength": 193,
+      "afterSha256": "b1caab2530afcaec3e58b1b1dd56f3476a369e31cdd8ff6acf099451f0567fca"
+    },
+    {
+      "start": 10984438,
+      "end": 10984522,
+      "label": "content:BU_HQ_WORDS/g08-d02/hint1",
+      "afterLength": 59,
+      "afterSha256": "05d77979feeb10158ceb288ec414f45226fae80b123e0eb24ce5392819cbb309"
+    },
+    {
+      "start": 10984531,
+      "end": 10984611,
+      "label": "content:BU_HQ_WORDS/g08-d02/hint2",
+      "afterLength": 69,
+      "afterSha256": "916d8fc61800bed5f1486d761597a3839f36e1c82d45df1b76432407583cc781"
+    },
+    {
+      "start": 10985231,
+      "end": 10985418,
+      "label": "content:BU_HQ_WORDS/g08-d04/explanation",
+      "afterLength": 183,
+      "afterSha256": "b4d80793c5110ceece745e7deed119af8a5495630ee726591649666c68d537e6"
+    },
+    {
+      "start": 10985754,
+      "end": 10985872,
+      "label": "content:BU_HQ_WORDS/g08-d05/explanation",
+      "afterLength": 188,
+      "afterSha256": "041a54004762cd4ac51952ed0878069f2dd5773eacd0ce3ac8fc9e3dc79492a2"
+    },
+    {
+      "start": 10986157,
+      "end": 10986250,
+      "label": "content:BU_HQ_WORDS/g08-d06/explanation",
+      "afterLength": 216,
+      "afterSha256": "ec9b99e4d2a14749c4a375f1ce7b679e35c8953221d197fc9b06b44ee7a66826"
+    },
+    {
+      "start": 10986549,
+      "end": 10986702,
+      "label": "content:BU_HQ_WORDS/g08-d07/explanation",
+      "afterLength": 196,
+      "afterSha256": "3954f696ef614905e66ab156c9737e4b7935e9587f346490ab2a48f3213bbcb9"
+    },
+    {
+      "start": 10987004,
+      "end": 10987107,
+      "label": "content:BU_HQ_WORDS/g08-d08/explanation",
+      "afterLength": 229,
+      "afterSha256": "5a3da77d9152d1f757493a4512bbba3a4b75b437bbf11377219e0da7c7d44f34"
+    },
+    {
+      "start": 10987411,
+      "end": 10987500,
+      "label": "content:BU_HQ_WORDS/g08-d09/explanation",
+      "afterLength": 207,
+      "afterSha256": "583d6f45065cb1e1fca755be8057df3085ed28ba60b36a1c717bf683813a94d4"
+    },
+    {
+      "start": 10987509,
+      "end": 10987560,
+      "label": "content:BU_HQ_WORDS/g08-d09/hint1",
+      "afterLength": 84,
+      "afterSha256": "e8a600d33fdf15b6fa13868990d71b07bef9cd5c3571e0661c2cba7c853610a5"
+    },
+    {
+      "start": 10987569,
+      "end": 10987621,
+      "label": "content:BU_HQ_WORDS/g08-d09/hint2",
+      "afterLength": 72,
+      "afterSha256": "c6b19740c12640c66652390fded7aaab45724458fe6dadbf66641c612a1a06c1"
+    },
+    {
+      "start": 10987769,
+      "end": 10987865,
+      "label": "content:BU_HQ_WORDS/g08-d10/explanation",
+      "afterLength": 221,
+      "afterSha256": "4c4f84f3af26f7b63aabf398d8ab4ff629fcea57d73d711fc406532fc0de78c5"
+    },
+    {
+      "start": 10988048,
+      "end": 10988154,
+      "label": "content:BU_HQ_WORDS/g09-d01/clue",
+      "afterLength": 104,
+      "afterSha256": "1a1c9c9f5440eafbe4d0b29f4588f83003507fc5ab6ccc35b243f9b8cd9fe26b"
+    },
+    {
+      "start": 10988189,
+      "end": 10988322,
+      "label": "content:BU_HQ_WORDS/g09-d01/explanation",
+      "afterLength": 232,
+      "afterSha256": "27ee6a5f796fdd2fb6679630cb0f03232f9811e8935237e0f8d2417e6a4a192c"
+    },
+    {
+      "start": 10989057,
+      "end": 10989215,
+      "label": "content:BU_HQ_WORDS/g09-d03/explanation",
+      "afterLength": 202,
+      "afterSha256": "f8a20e611bf599ddc86f236b8b09fd9619cc0daa719f421a9571dbbffcb74d14"
+    },
+    {
+      "start": 10989224,
+      "end": 10989291,
+      "label": "content:BU_HQ_WORDS/g09-d03/hint1",
+      "afterLength": 63,
+      "afterSha256": "f285a8cf9ad761c04fdd28ee70df3b4ee8f77a259fd101cc10eb2b9cfcf85297"
+    },
+    {
+      "start": 10989300,
+      "end": 10989379,
+      "label": "content:BU_HQ_WORDS/g09-d03/hint2",
+      "afterLength": 86,
+      "afterSha256": "9bc7afb12d1acf0f10c9af0f5b9e9dd16e072109056360135aa88737f2a4fcc8"
+    },
+    {
+      "start": 10989548,
+      "end": 10989697,
+      "label": "content:BU_HQ_WORDS/g09-d04/explanation",
+      "afterLength": 196,
+      "afterSha256": "bdda731ba52ea8a142d01fbf165985f7f2d44d9d1e2b7a0f8183fdada3430064"
+    },
+    {
+      "start": 10990005,
+      "end": 10990112,
+      "label": "content:BU_HQ_WORDS/g09-d05/explanation",
+      "afterLength": 201,
+      "afterSha256": "271617f0674a814be767eaedc1dd14d03e5d956a47379bbc8eb955c6b7b995dd"
+    },
+    {
+      "start": 10990418,
+      "end": 10990516,
+      "label": "content:BU_HQ_WORDS/g09-d06/explanation",
+      "afterLength": 189,
+      "afterSha256": "bd0e9d4a243c88d80e97af79be766a61b005094a501c2eba405798de71941c75"
+    },
+    {
+      "start": 10990802,
+      "end": 10990923,
+      "label": "content:BU_HQ_WORDS/g09-d07/explanation",
+      "afterLength": 207,
+      "afterSha256": "ef05a6bd434b32612ecc96de7b4c5a756ecb7849e902d93b12253e0227478c55"
+    },
+    {
+      "start": 10991107,
+      "end": 10991187,
+      "label": "content:BU_HQ_WORDS/g09-d08/clue",
+      "afterLength": 91,
+      "afterSha256": "fcd27eb827247966d79fa261692323541e5a3739cec94c834a116b4d8ce23421"
+    },
+    {
+      "start": 10991221,
+      "end": 10991349,
+      "label": "content:BU_HQ_WORDS/g09-d08/explanation",
+      "afterLength": 203,
+      "afterSha256": "3c85587a56444b8050db44e02bbfee2a6f8208d3f9eb3ff3244a3c7cae2c6e5a"
+    },
+    {
+      "start": 10992583,
+      "end": 10992733,
+      "label": "content:BU_HQ_WORDS/g10-d01/explanation",
+      "afterLength": 209,
+      "afterSha256": "3577e0a460ae7b7a02f929d5c28332f3422bc0a86b4d6ed6923d6eadb0e981cc"
+    },
+    {
+      "start": 10993776,
+      "end": 10993925,
+      "label": "content:BU_HQ_WORDS/g10-d03/explanation",
+      "afterLength": 177,
+      "afterSha256": "9a7564aef2cd6693190416992a9a0f252601de03d2ea37ac726097b14f00b2f9"
+    },
+    {
+      "start": 10994331,
+      "end": 10994505,
+      "label": "content:BU_HQ_WORDS/g10-d04/explanation",
+      "afterLength": 183,
+      "afterSha256": "1bbfd53ac86ffb4a532242e61dd76945280cda798c89ab1e7400ea067129a327"
+    },
+    {
+      "start": 10994828,
+      "end": 10994912,
+      "label": "content:BU_HQ_WORDS/g10-d05/clue",
+      "afterLength": 67,
+      "afterSha256": "1ef883ae2e0e4c7a0f57ce948e48724c435f1b02cdf12d84b596742f0c2b0486"
+    },
+    {
+      "start": 10994944,
+      "end": 10995089,
+      "label": "content:BU_HQ_WORDS/g10-d05/explanation",
+      "afterLength": 190,
+      "afterSha256": "68501ff0c8ae5a7af5bbb693061b139667c250f114dc95b4810ea492c214669f"
+    },
+    {
+      "start": 10995098,
+      "end": 10995182,
+      "label": "content:BU_HQ_WORDS/g10-d05/hint1",
+      "afterLength": 55,
+      "afterSha256": "88a508d9166bdb0443dd49fc3197e9476c09081e0a6916fc6857ab7021789ad3"
+    },
+    {
+      "start": 10995191,
+      "end": 10995277,
+      "label": "content:BU_HQ_WORDS/g10-d05/hint2",
+      "afterLength": 33,
+      "afterSha256": "2b4c048e3b943feb447bec62e79f61fa986da4cf6cec6cfedb81a63c4c992d85"
+    },
+    {
+      "start": 10995286,
+      "end": 10995367,
+      "label": "content:BU_HQ_WORDS/g10-d05/hint3",
+      "afterLength": 39,
+      "afterSha256": "319722b49e07fcc0c23e6af61ea489e60d7592b96f132e4c048d5e3a45458da0"
+    },
+    {
+      "start": 10996193,
+      "end": 10996301,
+      "label": "content:BU_HQ_WORDS/g10-d07/explanation",
+      "afterLength": 202,
+      "afterSha256": "e77002a4f71dc5dcaad3f851a7ac5bb52b897141e8358794ef5385276dc4a408"
+    },
+    {
+      "start": 10996446,
+      "end": 10996492,
+      "label": "content:BU_HQ_WORDS/g10-d07/hint3",
+      "afterLength": 56,
+      "afterSha256": "9afd41e7d1953a3fbb320fe5547ddd64bcff1ace191a38837ac4ff61751e4012"
+    },
+    {
+      "start": 10996529,
+      "end": 10996636,
+      "label": "content:BU_HQ_WORDS/g10-d08/clue",
+      "afterLength": 127,
+      "afterSha256": "dc6bb11d34e1fb018a2de90d9d6d54059c8eeb2091074e690a0348338d0eac1c"
+    },
+    {
+      "start": 10996672,
+      "end": 10996798,
+      "label": "content:BU_HQ_WORDS/g10-d08/explanation",
+      "afterLength": 236,
+      "afterSha256": "53c1c4e80ee3c97d651917cda9f7ecb41fc00c7f7ccd07d494203978993d71e0"
+    },
+    {
+      "start": 10996953,
+      "end": 10997019,
+      "label": "content:BU_HQ_WORDS/g10-d08/hint3",
+      "afterLength": 84,
+      "afterSha256": "7ebd67629b08a4435b93025fdcb18eafeab2cdae36890aef9bee10d448c46415"
+    },
+    {
+      "start": 10997198,
+      "end": 10997322,
+      "label": "content:BU_HQ_WORDS/g10-d09/explanation",
+      "afterLength": 201,
+      "afterSha256": "8e607368e6eff0b8f39ac5d8ac0eee1b5cbd35d22dbce74d87cda212c0a44c6e"
+    },
+    {
+      "start": 10997728,
+      "end": 10997907,
+      "label": "content:BU_HQ_WORDS/g10-d10/explanation",
+      "afterLength": 187,
+      "afterSha256": "531e4c478bc10970f361ad46de2b4c967bd791bf68424f50bf95cab856bd0b9e"
+    },
+    {
+      "start": 10998064,
+      "end": 10998137,
+      "label": "content:BU_HQ_WORDS/g10-d10/hint3",
+      "afterLength": 76,
+      "afterSha256": "b1a11ca0a9dd459e71b63ff5f3d49ee2f607353c97bd133ce52718cd398f6be3"
+    },
+    {
+      "start": 10998364,
+      "end": 10998575,
+      "label": "content:BU_HQ_WORDS/g11-d01/explanation",
+      "afterLength": 208,
+      "afterSha256": "8c99cabad3df165f28f6dc682cb75b530a16f277663d62d66e507ec8e7f7f7ae"
+    },
+    {
+      "start": 10999363,
+      "end": 10999514,
+      "label": "content:BU_HQ_WORDS/g11-d03/explanation",
+      "afterLength": 167,
+      "afterSha256": "62adbbbe3b7a89a2b9a2aaeab8334eb6d4da57084ae6b57ea97a5d9125d71830"
+    },
+    {
+      "start": 10999817,
+      "end": 10999972,
+      "label": "content:BU_HQ_WORDS/g11-d04/explanation",
+      "afterLength": 210,
+      "afterSha256": "ac9a030bd5cb1c21622346895fef0f56816b6dadfce6784205371b1a53825e50"
+    },
+    {
+      "start": 10999981,
+      "end": 11000013,
+      "label": "content:BU_HQ_WORDS/g11-d04/hint1",
+      "afterLength": 47,
+      "afterSha256": "37be81d7b91d2c752ebafbd5b0c5eb4d9078d22277418fcf6d88f41960ab28b1"
+    },
+    {
+      "start": 11000022,
+      "end": 11000084,
+      "label": "content:BU_HQ_WORDS/g11-d04/hint2",
+      "afterLength": 67,
+      "afterSha256": "45c64d1e45883b69ad311e5db593df51924824a7f52540b8a18707ab38e52faf"
+    },
+    {
+      "start": 11000093,
+      "end": 11000133,
+      "label": "content:BU_HQ_WORDS/g11-d04/hint3",
+      "afterLength": 65,
+      "afterSha256": "ad2d308f719532be0e04b60c5c0966b95f272e6b7a19cf1eecf207f29f92948c"
+    },
+    {
+      "start": 11000674,
+      "end": 11000823,
+      "label": "content:BU_HQ_WORDS/g11-d06/explanation",
+      "afterLength": 199,
+      "afterSha256": "7d95ae5416b5eca863875d3c0758c988fd80d1021736765a75cfc99b332e8a36"
+    },
+    {
+      "start": 11001280,
+      "end": 11001320,
+      "label": "content:BU_HQ_WORDS/g11-d07/hint1",
+      "afterLength": 76,
+      "afterSha256": "4aac8ed0f4e68dbb9036fe3312fcf090547cfe1fc4faeb5a22602ba20e3d6bb8"
+    },
+    {
+      "start": 11001329,
+      "end": 11001407,
+      "label": "content:BU_HQ_WORDS/g11-d07/hint2",
+      "afterLength": 64,
+      "afterSha256": "77c8e890c9b911baaea420ddc547bcee1a3aeb5e9ef288709ff0b7dd763a95b6"
+    },
+    {
+      "start": 11001416,
+      "end": 11001455,
+      "label": "content:BU_HQ_WORDS/g11-d07/hint3",
+      "afterLength": 57,
+      "afterSha256": "48ae621219469d0d53732ea986f50890ec9d591491193aaa2493c20bb6229877"
+    },
+    {
+      "start": 11001495,
+      "end": 11001564,
+      "label": "content:BU_HQ_WORDS/g11-d08/clue",
+      "afterLength": 88,
+      "afterSha256": "9b842853507bfa514e6d5ad5486592187f9143e2ea195a5ffe6720532668251f"
+    },
+    {
+      "start": 11001599,
+      "end": 11001781,
+      "label": "content:BU_HQ_WORDS/g11-d08/explanation",
+      "afterLength": 226,
+      "afterSha256": "e01f41a47187100b36ab9da4bdb33975a20b197487bfa1f19e552f0d128da066"
+    },
+    {
+      "start": 11001857,
+      "end": 11001918,
+      "label": "content:BU_HQ_WORDS/g11-d08/hint2",
+      "afterLength": 72,
+      "afterSha256": "327296145fb4cbadfac8f26dbe15b371c50bef52f66244a6aa5689552ad9ff86"
+    },
+    {
+      "start": 11002134,
+      "end": 11002305,
+      "label": "content:BU_HQ_WORDS/g11-d09/explanation",
+      "afterLength": 192,
+      "afterSha256": "8b3e71bcd03ce80e43b52751afdc67b133acf2da22092eba4373c141ad3bad50"
+    },
+    {
+      "start": 11002637,
+      "end": 11002788,
+      "label": "content:BU_HQ_WORDS/g11-d10/explanation",
+      "afterLength": 211,
+      "afterSha256": "030d97ce0887d5a53d0a29fd82f744f391ba2bd9f5ef823527134a187c1e1de1"
+    },
+    {
+      "start": 11004851,
+      "end": 11005732,
+      "label": "engine:buHQUpdate",
+      "afterLength": 1251,
+      "afterSha256": "8582938973fd22e670095ed3f9bf418c9ecedf7620e915bb6238efcc1ef66360"
+    },
+    {
+      "start": 11006360,
+      "end": 11007247,
+      "label": "engine:buHQPick",
+      "afterLength": 922,
+      "afterSha256": "27d37a949e1e634df2f99751da5e3da342f9af3bbf3bac66c83d2f85dbf1e050"
+    },
+    {
+      "start": 11007248,
+      "end": 11009086,
+      "label": "engine:buHQBind",
+      "afterLength": 2179,
+      "afterSha256": "37f7c63f6999ca1d5eb9190572f54e80653af8095a96d79e3c1317b09d6831ac"
+    },
+    {
+      "start": 11012932,
+      "end": 11016343,
+      "label": "engine:bu3857Puzzle",
+      "afterLength": 3497,
+      "afterSha256": "c27786724cfb2f3b16eccfe00c0dbfe52769f8d9d37da1bbcf607a73b3924a3a"
+    },
+    {
+      "start": 11017119,
+      "end": 11017718,
+      "label": "engine:bu3857Solve",
+      "afterLength": 2015,
+      "afterSha256": "4185a29096ab62c20ac61434687bc33fff2fc3d30440c553269f1e0da08f98e6"
+    },
+    {
+      "start": 11020944,
+      "end": 11021306,
+      "label": "engine:bu3857Next",
+      "afterLength": 561,
+      "afterSha256": "7571f5648e99dc8b2643f81eaed12079346ef553dd9f5af526e319fbba0ca817"
+    },
+    {
+      "start": 20158887,
+      "end": 20160478,
+      "label": "engine:bu3863Modal",
+      "afterLength": 1715,
+      "afterSha256": "da9e54e711b5e1cf7f95d2c2f0044ae45a7984cf8d0b5d3113bf07a93fec2797"
+    },
+    {
+      "start": 20166292,
+      "end": 20173264,
+      "label": "engine:bu3857Render",
+      "afterLength": 7120,
+      "afterSha256": "aa480a7353e095d8ed826a133fb1b52e26e5f305838001ebb8924871bf13f5a5"
+    },
+    {
+      "start": 20173378,
+      "end": 20173739,
+      "label": "engine:openMenu",
+      "afterLength": 1071,
+      "afterSha256": "d941f2c51b20f283bb5c59782dad492b2160d85f30f53f0801c4318e6c331538"
+    },
+    {
+      "start": 20204255,
+      "end": 20204939,
+      "label": "engine:bu3894SceneContext",
+      "afterLength": 700,
+      "afterSha256": "f501b7864c12c807f670cb650d6d5c89f3b69f274a65d2b268577db3815ad76a"
+    },
+    {
+      "start": 20204940,
+      "end": 20205818,
+      "label": "engine:bu3893RevealEarly",
+      "afterLength": 828,
+      "afterSha256": "1afe7210220a6ceab72e5bcaa63ebad3fae8dc0a221713629a4f744c74e3d891"
+    },
+    {
+      "start": 20205819,
+      "end": 20218510,
+      "label": "engine:render",
+      "afterLength": 12719,
+      "afterSha256": "311b7ca323264c60ee86f1d065e2a0117f865edd36903d7bb7fe2d52fe2f2fcb"
+    },
+    {
+      "start": 20218511,
+      "end": 20219227,
+      "label": "engine:addLetter",
+      "afterLength": 962,
+      "afterSha256": "23bbd561285b17f9837e0edb914afe181e5d2e36f2eeab2a5d5c2dbd9dbe54db"
+    },
+    {
+      "start": 20219228,
+      "end": 20219701,
+      "label": "engine:updateTrace",
+      "afterLength": 930,
+      "afterSha256": "02881ff8d1f279a3f08a16c622c16b01d5c99f0a19f7dccb1546de20a1cabd93"
+    },
+    {
+      "start": 20219817,
+      "end": 20220190,
+      "label": "engine:endSwipe",
+      "afterLength": 420,
+      "afterSha256": "b5365f2a0c72663436cd3e573cb9739b72d6166b9bd4d994a67a674b760cddb2"
+    },
+    {
+      "start": 20220191,
+      "end": 20220599,
+      "label": "engine:next",
+      "afterLength": 611,
+      "afterSha256": "1cddac8778621a4f20ee3c6a70cdd8bfb04a5bf9d3a0b558803c8414de3ad399"
+    },
+    {
+      "start": 20225019,
+      "end": 20225484,
+      "label": "engine:resume-menu-without-restarting",
+      "afterLength": 482,
+      "afterSha256": "8701659a8cd3a24af124cb391889078e17a91b086af3ab9c3edf0d0567f96cf7"
+    },
+    {
+      "start": 20271890,
+      "end": 20273832,
+      "label": "engine:bu3898ScriptureDialog",
+      "afterLength": 2822,
+      "afterSha256": "ce9bd0e7a4d8a19eda137fec5a48c8a846b2b953b38d304543f8c573df659adc"
+    },
+    {
+      "start": 20360923,
+      "end": 20361275,
+      "label": "engine:free-story-hint-not-intercepted-by-tip",
+      "afterLength": 340,
+      "afterSha256": "f2a5c376d125c1eddf3954de15d281714f9b0f70e1b2358d4c973df9944851fa"
+    }
+  ],
+  "files": {
+    "bible_unfolded_core_part1.js": "070613ee0326dfb68a7c62ccfb6507158c57f2d76017c0efc25435c8c1e60d0f",
+    "bible_unfolded_core_part2.js": "997a761d40a846a0fc6a3a5540e49da618d25bdf79cdd27674a7657eb465db55",
+    "bible_unfolded_core_part3.js": "e002fd22b1ec0b8ad32e88680871d511c539d460805dc9a041a40d288c72adb2",
+    "bible_unfolded_core_part4.js": "7aab3b624cfeb1fe5d1da1bda615992c1e6ca7b6406d6a517fe46e30f7f1046a",
+    "bible_unfolded_core_part5.js": "5ea15b409ad52fd8bee3e4e8e224bb1e1f9528acdaee158e3164f6deb5ad89f4",
+    "index.html": "365ca76d20117d0fc35df3d5c3078260272423d55a18663a01f4823b6a99683e",
+    "journey-progress-caption.js": "4c641a8ad2d5b9cf4ad5a12e9b15e611286ef9fdf109d7cc3f4c1ee7c59c2b71",
+    "story-chapter-complete-v2-test.js": "6b422220be902bed305fe2b7da8369776c5db9153413ffb640c62ac294dd407f",
+    "story-adventure-release-compat.js": "f5e263e522d0e311090352d89fdf8d51aba31cda4d8be97190494f42b4646e6a",
+    "story-adventure-assistance.css": "09078044bc8265c9d543ae26a1ee73e32fc08cfd01ee9d047abb5e9f742df140"
+  }
+}
