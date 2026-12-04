@@ -1,0 +1,20 @@
+{
+  "runtimeCommit": "37c3b8e838c4157139d22a6951f11e46e4dc6efd",
+  "runtimeFiles": [
+    "bible_unfolded_core_part1.js",
+    "bible_unfolded_core_part2.js",
+    "bible_unfolded_core_part3.js",
+    "bible_unfolded_core_part4.js",
+    "bible_unfolded_core_part5.js",
+    "index.html",
+    "journey-progress-caption.js",
+    "story-chapter-complete-v2-test.js",
+    "story-adventure-release-compat.js",
+    "story-adventure-assistance.css"
+  ],
+  "allRuntimeBytesUnchangedSinceCommit": true,
+  "untouchedProductionFiles": 524,
+  "corePatches": 407,
+  "physicalDevicesTested": false,
+  "liveDeployed": false
+}

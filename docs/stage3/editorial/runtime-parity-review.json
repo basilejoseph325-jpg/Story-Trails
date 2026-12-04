@@ -1,5 +1,5 @@
 {
-  "dateUtc": "2026-12-04T07:18:08.577287+00:00",
+  "dateUtc": "2026-12-04T07:44:38.747015+00:00",
   "approvedArtifactSha256": "aa900933d3210a673d0cd6f1be4268114a754dc18c04c4ff30c0bccc6dfdf505",
   "candidateUrl": "http://127.0.0.1:8140/index.html",
   "baselineUrl": "http://127.0.0.1:8141/index.html",
@@ -4401,16 +4401,18 @@
     }
   },
   "snapshots": {
-    "candidate": "636fc9396eff7de207e706184777a09e9497c3142196428d080e5242ab01bb79",
-    "baseline": "eaeac4392ea70f1bb3f74b92237e7ce8cfac873cecd9acaeb9a3732992dbde10"
+    "candidate": "d54d92dfb1453676e31260379086389ff0b07c502ef5cc3f7beb1dbd4f67f2db",
+    "baseline": "72e373c942bc0b3431ffb531ad667aa8c28c39789aa7e21151762271fcf25ddf"
   },
   "decision": "APPROVE effective runtime content parity",
+  "runtimeHead": "37c3b8e838c4157139d22a6951f11e46e4dc6efd",
   "localCoreHashesAtReport": {
     "bible_unfolded_core_part2.js": "997a761d40a846a0fc6a3a5540e49da618d25bdf79cdd27674a7657eb465db55",
-    "bible_unfolded_core_part3.js": "8cf71285fc547785b3284b44f606f04de5b2b9ff1eaa60a2b50f7d2cb3ec49f1",
+    "bible_unfolded_core_part3.js": "8272e9ae50c08bba040a18135819380cae65d45c5b8af4f8257b5ce6d4856f95",
     "bible_unfolded_core_part4.js": "7aab3b624cfeb1fe5d1da1bda615992c1e6ca7b6406d6a517fe46e30f7f1046a",
     "bible_unfolded_core_part1.js": "070613ee0326dfb68a7c62ccfb6507158c57f2d76017c0efc25435c8c1e60d0f",
-    "bible_unfolded_core_part5.js": "4e300886a33a96f487c4d989310430a72d27e6598feae528b8179e8acdc0624c"
+    "bible_unfolded_core_part5.js": "5ea15b409ad52fd8bee3e4e8e224bb1e1f9528acdaee158e3164f6deb5ad89f4"
   },
-  "scopeLimit": "Actual effective content bank parity in one Chromium session, not browser interaction, source factual re-review, wallet/persistence QA, physical-phone approval, or merge/deploy authorization."
+  "scopeLimit": "Repeat actual post-loader content parity check only, not a second source review or interaction/reward/persistence certification.",
+  "repeatOf": "runtime-first-parity/runtime-parity-review.json"
 }
