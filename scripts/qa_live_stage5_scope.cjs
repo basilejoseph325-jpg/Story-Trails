@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('fs'),cp=require('child_process'),assert=require('assert/strict'),crypto=require('crypto');
 const BASE='ef13281d536d7e96fe380035100a80a08701c13f',git=(...a)=>cp.execFileSync('git',a,{encoding:'utf8',maxBuffer:40000000}),hash=s=>crypto.createHash('sha256').update(s).digest('hex');
-const modified=new Set(['index.html','journey-progress-caption.js','word-trails-live-bootstrap-v1.js','word-trails-native-shell-v1.js','experiments/word-trails-next-v1.html','experiments/word-trails-next-v1.css','scripts/build_live_return.cjs','scripts/qa_live_return_scope.cjs']);
+const modified=new Set(['index.html','journey-progress-caption.js','word-trails-live-bootstrap-v1.js','word-trails-native-shell-v1.js','experiments/word-trails-next-v1.html','experiments/word-trails-next-v1.css','scripts/build_live_return.cjs','scripts/qa_live_return_scope.cjs','scripts/qa_live_word_trails50_source_v1.cjs','.github/workflows/qa-live-trivia-3-screens.yml']);
 const added=new Set(['live-stage5-presentation-v1.js','scripts/build_live_stage5.cjs','scripts/qa_live_stage5_scope.cjs','scripts/qa_live_stage5_browser.cjs','.github/workflows/qa-live-stage5.yml']);
 for(const p of [...git('diff','--name-only',BASE).trim().split('\n'),...git('ls-files','--others','--exclude-standard').trim().split('\n')].filter(Boolean))assert(modified.has(p)||added.has(p)||p.startsWith('docs/stage5/')||p.startsWith('work/'),'Outside Stage5 scope '+p);
 let unchanged=0;for(const p of git('ls-tree','-r','--name-only',BASE).trim().split('\n'))if(!modified.has(p)){assert.equal(git('hash-object',p).trim(),git('rev-parse',BASE+':'+p).trim(),'Protected production file '+p);unchanged++;}
