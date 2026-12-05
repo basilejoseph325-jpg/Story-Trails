@@ -13,3 +13,14 @@ Failures found during implementation, not relabeled as passes:
 The native suite uses genuine exported files, actual file import, trusted touch controls and disposable profiles. The financial UTC tests offset Date.now in those isolated profiles, without changing the host/device clock or the existing native daily-reward calendar. This is automated financial-time verification, not physical phone acceptance.
 
 Independent integrated review rejected64731a0: after a wrong Mastery answer, normal correction/advancement worked, but later questions in that same ended quiz were misclassified as a detached stale session and blocked. The correction distinguishes attachment from activity: the current ended quiz may continue ordinary practice/new-question handling without any Mastery payout; a replaced run/session stays financially stale. Added pure negative/positive cases and a real native wrong→correct→next→finish transition in both engines/widths. The earlier passing suites did not cover that transition; their green results are not independent approval.
+
+### Historical chapter compatibility fixture
+The first integrated CI exposed a genuine fixture failure: its modern candidate
+index was served with the pre-shared-wallet 67a9020 asset tree. Return history
+validation correctly refused to operate without its required contract. For the
+integrated release, the disposable fixture now archives the actual candidate
+(including released chapters and its matching contracts), while retaining the
+historical baseline and every existing gameplay/audio/save assertion. The old
+unreleased-chapter fixture remains available for branches without Return. No
+runtime restore guard or assertion was relaxed. The separate Word Trails WebKit
+missed-letter failure is still under investigation; it is not marked passed.

@@ -15,14 +15,23 @@ def archive(ref,dest):
     p.stdout.close()
     if p.wait():raise RuntimeError('Archive failed')
 def source(ref,name):return subprocess.check_output(['git','show',ref+':'+name])
-archive(BASE,target);archive(BASE,baseline)
-files=subprocess.check_output(['git','diff','--name-only',OLD,CHAPTERS],text=True).splitlines()
-for name in files:
-    if name in ['index.html','journey-progress-caption.js'] or name.startswith(('.github/','docs/')):continue
-    p=target/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(source(CHAPTERS,name))
-old=source(OLD,'journey-progress-caption.js');chapters=source(CHAPTERS,'journey-progress-caption.js')
-assert chapters.startswith(old)
-(target/'journey-progress-caption.js').write_bytes(source(BASE,'journey-progress-caption.js')+chapters[len(old):])
-for name in ['index.html','bu-platform-saves-v2.js']:shutil.copyfile(name,target/name)
+archive(BASE,baseline)
+if Path('return-challenge-eligibility-core-v1.js').exists():
+    # The chapters are now released. Test the real integrated candidate instead
+    # of combining its modern index with an obsolete pre-wallet asset tree.
+    # Keep the historical baseline comparison and every gameplay assertion.
+    archive('HEAD',target)
+    for name in ['index.html','bu-platform-saves-v2.js']:
+        shutil.copyfile(name,target/name)
+else:
+    archive(BASE,target)
+    files=subprocess.check_output(['git','diff','--name-only',OLD,CHAPTERS],text=True).splitlines()
+    for name in files:
+        if name in ['index.html','journey-progress-caption.js'] or name.startswith(('.github/','docs/')):continue
+        p=target/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(source(CHAPTERS,name))
+    old=source(OLD,'journey-progress-caption.js');chapters=source(CHAPTERS,'journey-progress-caption.js')
+    assert chapters.startswith(old)
+    (target/'journey-progress-caption.js').write_bytes(source(BASE,'journey-progress-caption.js')+chapters[len(old):])
+    for name in ['index.html','bu-platform-saves-v2.js']:shutil.copyfile(name,target/name)
 (target/'work').mkdir(exist_ok=True)
-print('Prepared disposable current-main + PR12 chapters + restore fixture:',target)
+print('Prepared disposable release candidate + restore fixture:',target)
