@@ -97,7 +97,7 @@
 })();
 
 /* LIVE — mount Word Trails under the real main-game UI. */
-(()=>{if(window.BUWTNativeShell||document.getElementById('bu-wt-native-host-loader'))return;const s=document.createElement('script');s.id='bu-wt-native-host-loader';s.src='word-trails-native-shell-v1.js?v=live-recovery-resume-20261202-v1';s.defer=true;document.head.appendChild(s)})();
+(()=>{if(window.BUWTNativeShell||document.getElementById('bu-wt-native-host-loader'))return;const s=document.createElement('script');s.id='bu-wt-native-host-loader';s.src='word-trails-native-shell-v1.js?v=live-stage5-20261205-v1';s.defer=true;document.head.appendChild(s)})();
 
 
 /* LIVE — extend the actual native Settings backup controls so one

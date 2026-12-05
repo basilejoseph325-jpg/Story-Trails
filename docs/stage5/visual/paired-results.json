@@ -1,0 +1,578 @@
+[
+  {
+    "tag": "baseline",
+    "engine": "chromium",
+    "width": 320,
+    "diameter": 185.328125,
+    "tiles": [
+      {
+        "letter": "C",
+        "x": 145.796875,
+        "y": 387.359375,
+        "width": 28.375,
+        "height": 28.375,
+        "clipped": false
+      },
+      {
+        "letter": "W",
+        "x": 191.171875,
+        "y": 406.15625,
+        "width": 28.375,
+        "height": 28.375,
+        "clipped": false
+      },
+      {
+        "letter": "D",
+        "x": 209.96875,
+        "y": 451.53125,
+        "width": 28.375,
+        "height": 28.375,
+        "clipped": false
+      },
+      {
+        "letter": "N",
+        "x": 191.171875,
+        "y": 496.90625,
+        "width": 28.375,
+        "height": 28.375,
+        "clipped": false
+      },
+      {
+        "letter": "O",
+        "x": 145.796875,
+        "y": 515.703125,
+        "width": 28.375,
+        "height": 28.375,
+        "clipped": false
+      },
+      {
+        "letter": "G",
+        "x": 100.421875,
+        "y": 496.90625,
+        "width": 28.375,
+        "height": 28.375,
+        "clipped": false
+      },
+      {
+        "letter": "I",
+        "x": 81.625,
+        "y": 451.53125,
+        "width": 28.375,
+        "height": 28.375,
+        "clipped": false
+      },
+      {
+        "letter": "R",
+        "x": 100.421875,
+        "y": 406.15625,
+        "width": 28.375,
+        "height": 28.375,
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "tag": "candidate",
+    "engine": "chromium",
+    "width": 320,
+    "diameter": 185,
+    "tiles": [
+      {
+        "letter": "C",
+        "x": 143,
+        "y": 384.671875,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "W",
+        "x": 188.28125,
+        "y": 403.4375,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "D",
+        "x": 207.046875,
+        "y": 448.734375,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "N",
+        "x": 188.28125,
+        "y": 494.015625,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "O",
+        "x": 143,
+        "y": 512.78125,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "G",
+        "x": 97.703125,
+        "y": 494.015625,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "I",
+        "x": 78.9375,
+        "y": 448.734375,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "R",
+        "x": 97.703125,
+        "y": 403.4375,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "tag": "baseline",
+    "engine": "chromium",
+    "width": 430,
+    "diameter": 402,
+    "tiles": [
+      {
+        "letter": "C",
+        "x": 194.796875,
+        "y": 523.515625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "W",
+        "x": 293.78125,
+        "y": 564.515625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "D",
+        "x": 334.796875,
+        "y": 663.515625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "N",
+        "x": 293.78125,
+        "y": 762.5,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "O",
+        "x": 194.796875,
+        "y": 803.515625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "G",
+        "x": 95.796875,
+        "y": 762.5,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "I",
+        "x": 54.796875,
+        "y": 663.515625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "R",
+        "x": 95.796875,
+        "y": 564.515625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "tag": "candidate",
+    "engine": "chromium",
+    "width": 430,
+    "diameter": 402,
+    "tiles": [
+      {
+        "letter": "C",
+        "x": 194.796875,
+        "y": 523.515625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "W",
+        "x": 293.78125,
+        "y": 564.515625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "D",
+        "x": 334.796875,
+        "y": 663.515625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "N",
+        "x": 293.78125,
+        "y": 762.5,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "O",
+        "x": 194.796875,
+        "y": 803.515625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "G",
+        "x": 95.796875,
+        "y": 762.5,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "I",
+        "x": 54.796875,
+        "y": 663.515625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "R",
+        "x": 95.796875,
+        "y": 564.515625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "tag": "baseline",
+    "engine": "webkit",
+    "width": 320,
+    "diameter": 260,
+    "tiles": [
+      {
+        "letter": "C",
+        "x": 143,
+        "y": 355.421875,
+        "width": 34,
+        "height": 34,
+        "clipped": true
+      },
+      {
+        "letter": "W",
+        "x": 206.84375,
+        "y": 381.875,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "D",
+        "x": 233.296875,
+        "y": 445.734375,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "N",
+        "x": 206.84375,
+        "y": 509.578125,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "O",
+        "x": 143,
+        "y": 536.03125,
+        "width": 34,
+        "height": 34,
+        "clipped": true
+      },
+      {
+        "letter": "G",
+        "x": 79.140625,
+        "y": 509.578125,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "I",
+        "x": 52.6875,
+        "y": 445.734375,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "R",
+        "x": 79.140625,
+        "y": 381.875,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "tag": "candidate",
+    "engine": "webkit",
+    "width": 320,
+    "diameter": 191,
+    "tiles": [
+      {
+        "letter": "C",
+        "x": 143,
+        "y": 379.5625,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "W",
+        "x": 189.765625,
+        "y": 398.9375,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "D",
+        "x": 209.140625,
+        "y": 445.71875,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "N",
+        "x": 189.765625,
+        "y": 492.484375,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "O",
+        "x": 143,
+        "y": 511.859375,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "G",
+        "x": 96.21875,
+        "y": 492.484375,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "I",
+        "x": 76.84375,
+        "y": 445.71875,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      },
+      {
+        "letter": "R",
+        "x": 96.21875,
+        "y": 398.9375,
+        "width": 34,
+        "height": 34,
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "tag": "baseline",
+    "engine": "webkit",
+    "width": 430,
+    "diameter": 260,
+    "tiles": [
+      {
+        "letter": "C",
+        "x": 195,
+        "y": 584.5,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "W",
+        "x": 258.84375,
+        "y": 610.953125,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "D",
+        "x": 285.296875,
+        "y": 674.8125,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "N",
+        "x": 258.84375,
+        "y": 738.65625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "O",
+        "x": 195,
+        "y": 765.109375,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "G",
+        "x": 131.140625,
+        "y": 738.65625,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "I",
+        "x": 104.6875,
+        "y": 674.8125,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "R",
+        "x": 131.140625,
+        "y": 610.953125,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      }
+    ]
+  },
+  {
+    "tag": "candidate",
+    "engine": "webkit",
+    "width": 430,
+    "diameter": 402,
+    "tiles": [
+      {
+        "letter": "C",
+        "x": 195,
+        "y": 534.8125,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "W",
+        "x": 293.984375,
+        "y": 575.8125,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "D",
+        "x": 335,
+        "y": 674.8125,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "N",
+        "x": 293.984375,
+        "y": 773.796875,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "O",
+        "x": 195,
+        "y": 814.8125,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "G",
+        "x": 96,
+        "y": 773.796875,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "I",
+        "x": 55,
+        "y": 674.8125,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      },
+      {
+        "letter": "R",
+        "x": 96,
+        "y": 575.8125,
+        "width": 40.40625,
+        "height": 40.40625,
+        "clipped": false
+      }
+    ]
+  }
+]

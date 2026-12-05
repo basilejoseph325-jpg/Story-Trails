@@ -1,4 +1,5 @@
 'use strict';
+if(require('fs').existsSync('scripts/qa_live_stage5_scope.cjs')){require('./qa_live_stage5_scope.cjs');return;}
 const cp=require('child_process'),fs=require('fs'),assert=require('assert/strict'),crypto=require('crypto');
 const BASE='d7dd8b51e79c2b04dc1884b821ac0d84e417f00b',git=(...a)=>cp.execFileSync('git',a,{encoding:'utf8',maxBuffer:40000000}),hash=x=>crypto.createHash('sha256').update(x).digest('hex');
 const modified=new Set(['index.html','bu-platform-saves-v2.js','trivia-lives-live-v1.js','live-power-up-shop-v1.js','scripts/build_live_stage4.cjs','scripts/qa_live_stage4_scope.cjs','scripts/qa_live_shared_wallet_model.cjs','scripts/qa_issue13_prepare_combined.py','scripts/qa_story_stage3_faults.cjs']);
