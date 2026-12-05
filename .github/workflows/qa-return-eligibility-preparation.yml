@@ -1,0 +1,17 @@
+name: Return eligibility preparation (not an integrated game)
+on:
+  pull_request:
+    branches: [main]
+    paths: ['return-challenge-eligibility-core-v1.js', 'scripts/qa_return_*', 'docs/return-challenge/**', '.github/workflows/qa-return-eligibility-preparation.yml']
+permissions: {contents: read}
+jobs:
+  pure-model-and-boundary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: '24'}
+      - run: node --check return-challenge-eligibility-core-v1.js
+      - run: node scripts/qa_return_preparation_scope.cjs
+      - run: node scripts/qa_return_eligibility_model.cjs
