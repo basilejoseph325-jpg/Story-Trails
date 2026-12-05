@@ -1,4 +1,5 @@
 'use strict';
+if(require('fs').existsSync('scripts/qa_live_return_scope.cjs')){require('./build_live_return.cjs');return;}
 const fs=require('fs'),cp=require('child_process'),assert=require('assert/strict'),crypto=require('crypto');
 const BASE='6be93a02e6baf4e60ad10dfaf4378b68f562288b',TAG='live-economy-stage4-20261204-v1';
 const old=p=>cp.execFileSync('git',['show',BASE+':'+p],{encoding:'utf8',maxBuffer:40000000}),hash=s=>crypto.createHash('sha256').update(s).digest('hex');

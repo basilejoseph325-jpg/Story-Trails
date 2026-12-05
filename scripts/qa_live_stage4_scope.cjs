@@ -1,4 +1,5 @@
 'use strict';
+if(require('fs').existsSync('scripts/qa_live_return_scope.cjs')){require('./qa_live_return_scope.cjs');return;}
 const fs=require('fs'),cp=require('child_process'),assert=require('assert/strict'),crypto=require('crypto');
 const BASE='6be93a02e6baf4e60ad10dfaf4378b68f562288b',git=(...a)=>cp.execFileSync('git',a,{encoding:'utf8',maxBuffer:40000000}),hash=s=>crypto.createHash('sha256').update(s).digest('hex');
 const changed=new Set(['index.html','bu-platform-saves-v2.js','scripts/qa_live_family_scope.cjs','scripts/qa_live_shared_wallet_model.cjs','scripts/qa_live_reading_backup_browser.cjs','scripts/qa_live_family_continuity.cjs','scripts/qa_issue13_browser.cjs','.github/workflows/qa-live-story-stage3.yml']);

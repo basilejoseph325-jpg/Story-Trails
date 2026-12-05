@@ -28,10 +28,11 @@ const read=k=>localStorage.getItem(k);
 const rawSet=window.Storage?window.Storage.prototype.setItem:localStorage.setItem,rawRemove=window.Storage?window.Storage.prototype.removeItem:localStorage.removeItem;
 const storageSet=(key,value)=>rawSet.call(localStorage,key,value),storageRemove=key=>rawRemove.call(localStorage,key);
 const getJson=s=>{try{const v=parse(s);return own(v)?v:null}catch(_){return null}};
-function saveFailure(){
+function saveFailure(scope='native'){
  const show=()=>{
   let el=document.getElementById('bu-save-health');
   if(!el){el=document.createElement('div');el.id='bu-save-health';el.setAttribute('role','alert');el.style.cssText='position:fixed;top:0;left:0;right:0;z-index:2147483646;padding:12px;background:#712d22;color:white;font:14px/1.4 system-ui';document.body.append(el);}
+  el.dataset.failureScope=el.dataset.failureScope==='native'||scope==='native'?'native':'wallet';
   el.textContent='Progress could not be saved on this device. Free some device storage before continuing. Keep this game tab open; recent progress may not survive a reload.';
  };
  if(document.body)show();else document.addEventListener('DOMContentLoaded',show,{once:true});
@@ -168,16 +169,28 @@ function validateReading(section){
 }
 function readingSnapshot(){return {format:'BibleUnfoldedReadingLIVE',version:1,entries:Object.fromEntries(READING_KEYS.map(k=>[k,read(k)]))};}
 function validateEconomyExtensions(wallet){
- if(wallet.buNativeBoostState===undefined)return;
- if(!window.BULiveEconomyContract)throw Error('Reload before saving Power-Up inventory.');
- window.BULiveEconomyContract.validateWallet(wallet);
+ if(wallet.buNativeBoostState!==undefined){
+  if(!window.BULiveEconomyContract)throw Error('Reload before saving Power-Up inventory.');
+  window.BULiveEconomyContract.validateWallet(wallet);
+ }
+ if(wallet.buJamesReturnState!==undefined){
+  if(!window.BULiveReturnEligibility)throw Error('Reload before saving Return Challenge progress.');
+  window.BULiveReturnEligibility.validateWallet(wallet);
+ }
 }
 function economyHistory(state){return state&&((state.stars||0)>0||Object.values(state.inventory||{}).some(n=>n>0)||(state.lenses||[]).length>0||state.quizId!==null&&state.quizId!==undefined||Object.keys(state.effects||{}).length>0);}
 function protectEconomyRestore(incoming,previous){
  const before=getJson(previous[WALLETS[0]]||previous[WALLETS[1]]||''),after=getJson(incoming[WALLETS[0]]||incoming[WALLETS[1]]||'');
- if(!after||!before?.buNativeBoostState||after.buNativeBoostState!==undefined)return;
- try{validateEconomyExtensions(before)}catch(_){return;}// Valid backups may repair corrupted current metadata.
- if(economyHistory(before.buNativeBoostState))throw Error('This older backup does not include your current Power-Up purchases or usage. Nothing was changed. Restore a complete newer backup instead.');
+ if(!after)return;// A partial native restore that does not replace the wallet keeps it intact.
+ if(before?.buNativeBoostState&&after.buNativeBoostState===undefined){
+  let valid=false;try{window.BULiveEconomyContract.validateWallet(before);valid=true;}catch(_){}
+  if(valid&&economyHistory(before.buNativeBoostState))throw Error('This older backup does not include your current Power-Up purchases or usage. Nothing was changed. Restore a complete newer backup instead.');
+ }
+ const returnHistory=before?.buJamesReturnState!==undefined||after.buJamesReturnState!==undefined||(Array.isArray(before?.earned)&&before.earned.some(x=>typeof x==='string'&&/^trivia-answer-v383-[a-z0-9]{1,16}$/.test(x)));
+ if(returnHistory){
+  if(!window.BULiveReturnEligibility)throw Error('Reload before restoring Return Challenge history.');
+  window.BULiveReturnEligibility.protectRestore(after,before);
+ }
 }
 function nativeData(data){
  if(!own(data)||data.format!=='BibleUnfoldedSave'||data.version!==BACKUP_VERSION||
@@ -201,7 +214,7 @@ function nativeData(data){
   const w=getJson(data.keys[k]);
   if(!w||!Number.isSafeInteger(w.points)||!safeNum(w.coins))throw Error('Shared wallet in backup is invalid.');
   validateEconomyExtensions(w);
-  if(w.buNativeBoostState!==undefined&&(!Object.hasOwn(data.keys,WALLETS[0])||!Object.hasOwn(data.keys,WALLETS[1])||data.keys[WALLETS[0]]!==data.keys[WALLETS[1]]))throw Error('Power-Up backups require matching complete wallet copies.');
+  if((w.buNativeBoostState!==undefined||w.buJamesReturnState!==undefined)&&(!Object.hasOwn(data.keys,WALLETS[0])||!Object.hasOwn(data.keys,WALLETS[1])||data.keys[WALLETS[0]]!==data.keys[WALLETS[1]]))throw Error('Power-Up and Return backups require matching complete wallet copies.');
   if(w.liveSharedWallet){window.BULiveWordTrailsEconomy.validate(w.liveSharedWallet);if(!Object.prototype.hasOwnProperty.call(data.keys,WALLETS[0])||!Object.prototype.hasOwnProperty.call(data.keys,WALLETS[1])||data.keys[WALLETS[0]]!==data.keys[WALLETS[1]]||t.state===null)throw Error('Shared-wallet backups require matching wallet copies and Word Trails progress.');}
  }
  return {nativeKeys:pairs.length,test};
@@ -217,7 +230,7 @@ function currentSnapshot(){
 function makeBackup(){
  const state=currentSnapshot();
  const primaryWallet=getJson(state.keys[WALLETS[0]]||'');
- if(primaryWallet?.liveSharedWallet||primaryWallet?.buNativeBoostState!==undefined)state.keys[WALLETS[1]]=state.keys[WALLETS[0]];
+ if(primaryWallet?.liveSharedWallet||primaryWallet?.buNativeBoostState!==undefined||primaryWallet?.buJamesReturnState!==undefined)state.keys[WALLETS[1]]=state.keys[WALLETS[0]];
  if(!Object.keys(state.keys).length)throw Error('No native progress found to back up.');
  if(Object.keys(state.keys).length>MAX_KEYS||Object.entries(state.keys).some(([k,v])=>!allowed(k)||v.length>MAX_NATIVE_VALUE))
    throw Error('Saved native data exceeds safe backup limits.');
@@ -346,8 +359,10 @@ function commitNativeWallet(after,expected){
  if(!entries.length)return true;
  const t={version:3,id:crypto.randomUUID(),phase:'applying',createdAt:new Date().toISOString(),entries};t.checksum=journalChecksum(t);transaction(JSON.stringify(t));
  try{exact(TRANSACTION,JSON.stringify(t));for(const e of entries){if(read(e.key)!==e.before)throw Error('Wallet changed during save.');exact(e.key,e.after);}
-  const done={...t,phase:'committed'};done.checksum=journalChecksum(done);exact(TRANSACTION,JSON.stringify(done));try{exact(TRANSACTION,null)}catch(_){}return true;
- }catch(error){recoverTransaction();saveFailure();throw error;}
+  const done={...t,phase:'committed'};done.checksum=journalChecksum(done);exact(TRANSACTION,JSON.stringify(done));try{exact(TRANSACTION,null)}catch(_){}
+  try{const notice=document.getElementById('bu-save-health');if(read(TRANSACTION)===null&&read(WALLETS[0])===after&&read(WALLETS[1])===after&&notice?.dataset?.failureScope==='wallet')notice.remove();}catch(_){}
+  return true;
+ }catch(error){recoverTransaction();saveFailure('wallet');throw error;}
 }
 // After a successful import, old in-memory pagehide/audio/iframe checkpoints
 // must not write over the restored data on the way out. Only this old document

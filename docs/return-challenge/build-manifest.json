@@ -1,0 +1,131 @@
+{
+  "baseline": "d7dd8b51e79c2b04dc1884b821ac0d84e417f00b",
+  "patches": [
+    {
+      "path": "index.html",
+      "label": "load Return contract before native recovery",
+      "before": "<head><script src=\"live-economy-extension-contract-v1.js?v=live-economy-stage4-20261204-v1\"></script>",
+      "after": "<head><script src=\"live-economy-extension-contract-v1.js?v=live-economy-stage4-20261204-v1\"></script><script src=\"return-challenge-eligibility-core-v1.js?v=live-return-stage4b-20261205-v1\"></script>"
+    },
+    {
+      "path": "index.html",
+      "label": "coordinator cache",
+      "before": "bu-platform-saves-v2.js?v=live-economy-stage4-20261204-v1",
+      "after": "bu-platform-saves-v2.js?v=live-return-stage4b-20261205-v1"
+    },
+    {
+      "path": "index.html",
+      "label": "native lives adapter cache",
+      "before": "trivia-lives-live-v1.js?v=nov11-live-1",
+      "after": "trivia-lives-live-v1.js?v=live-return-stage4b-20261205-v1"
+    },
+    {
+      "path": "index.html",
+      "label": "native Return presentation",
+      "before": "</head><body>",
+      "after": "<link rel=\"stylesheet\" href=\"live-return-challenge-v1.css?v=live-return-stage4b-20261205-v1\"><script defer src=\"live-return-challenge-v1.js?v=live-return-stage4b-20261205-v1\"></script>\n</head><body>"
+    },
+    {
+      "path": "bu-platform-saves-v2.js",
+      "label": "strict independent financial extension validation",
+      "before": "function validateEconomyExtensions(wallet){\n if(wallet.buNativeBoostState===undefined)return;\n if(!window.BULiveEconomyContract)throw Error('Reload before saving Power-Up inventory.');\n window.BULiveEconomyContract.validateWallet(wallet);\n}\n",
+      "after": "function validateEconomyExtensions(wallet){\n if(wallet.buNativeBoostState!==undefined){\n  if(!window.BULiveEconomyContract)throw Error('Reload before saving Power-Up inventory.');\n  window.BULiveEconomyContract.validateWallet(wallet);\n }\n if(wallet.buJamesReturnState!==undefined){\n  if(!window.BULiveReturnEligibility)throw Error('Reload before saving Return Challenge progress.');\n  window.BULiveReturnEligibility.validateWallet(wallet);\n }\n}\n"
+    },
+    {
+      "path": "bu-platform-saves-v2.js",
+      "label": "preserve reward/claim/ownership/clock history in preflight and under lock",
+      "before": "function protectEconomyRestore(incoming,previous){\n const before=getJson(previous[WALLETS[0]]||previous[WALLETS[1]]||''),after=getJson(incoming[WALLETS[0]]||incoming[WALLETS[1]]||'');\n if(!after||!before?.buNativeBoostState||after.buNativeBoostState!==undefined)return;\n try{validateEconomyExtensions(before)}catch(_){return;}// Valid backups may repair corrupted current metadata.\n if(economyHistory(before.buNativeBoostState))throw Error('This older backup does not include your current Power-Up purchases or usage. Nothing was changed. Restore a complete newer backup instead.');\n}\n",
+      "after": "function protectEconomyRestore(incoming,previous){\n const before=getJson(previous[WALLETS[0]]||previous[WALLETS[1]]||''),after=getJson(incoming[WALLETS[0]]||incoming[WALLETS[1]]||'');\n if(!after)return;// A partial native restore that does not replace the wallet keeps it intact.\n if(before?.buNativeBoostState&&after.buNativeBoostState===undefined){\n  let valid=false;try{window.BULiveEconomyContract.validateWallet(before);valid=true;}catch(_){}\n  if(valid&&economyHistory(before.buNativeBoostState))throw Error('This older backup does not include your current Power-Up purchases or usage. Nothing was changed. Restore a complete newer backup instead.');\n }\n const returnHistory=before?.buJamesReturnState!==undefined||after.buJamesReturnState!==undefined||(Array.isArray(before?.earned)&&before.earned.some(x=>typeof x==='string'&&/^trivia-answer-v383-[a-z0-9]{1,16}$/.test(x)));\n if(returnHistory){\n  if(!window.BULiveReturnEligibility)throw Error('Reload before restoring Return Challenge history.');\n  window.BULiveReturnEligibility.protectRestore(after,before);\n }\n}\n"
+    },
+    {
+      "path": "bu-platform-saves-v2.js",
+      "label": "require paired complete Return backups",
+      "before": "if(w.buNativeBoostState!==undefined&&(!Object.hasOwn",
+      "after": "if((w.buNativeBoostState!==undefined||w.buJamesReturnState!==undefined)&&(!Object.hasOwn"
+    },
+    {
+      "path": "bu-platform-saves-v2.js",
+      "label": "clear incomplete-backup explanation",
+      "before": "Power-Up backups require matching complete wallet copies.",
+      "after": "Power-Up and Return backups require matching complete wallet copies."
+    },
+    {
+      "path": "bu-platform-saves-v2.js",
+      "label": "export matching canonical Return recovery copy",
+      "before": "primaryWallet?.buNativeBoostState!==undefined)",
+      "after": "primaryWallet?.buNativeBoostState!==undefined||primaryWallet?.buJamesReturnState!==undefined)"
+    },
+    {
+      "path": "trivia-lives-live-v1.js",
+      "label": "canonical writer required for lives and Return",
+      "before": "const available=()=>typeof economy!=='undefined'&&typeof bu3824RefreshWallet==='function'&&typeof saveEconomy==='function';",
+      "after": "const available=()=>typeof economy!=='undefined'&&typeof bu3824RefreshWallet==='function'&&typeof saveEconomy==='function'&&window.BULiveWalletSession?.writable()&&window.BULiveInsightBridge?.prepare().ok;"
+    },
+    {
+      "path": "trivia-lives-live-v1.js",
+      "label": "plan against one refreshed wallet and lives snapshot",
+      "before": "const action=change({...prior});",
+      "after": "const action=change({...prior},economy);"
+    },
+    {
+      "path": "trivia-lives-live-v1.js",
+      "label": "commit lives/pot/prize/receipts together; retain authoritative failure recovery",
+      "before": "  if(cost)economy.coins-=cost;\n  economy[FIELD]=action.next;\n  if(!saveEconomy()){restoreBefore(before);return {ok:false,reason:'Could not save. No tokens charged'};}",
+      "after": "  const nextWallet=JSON.parse(JSON.stringify(action.wallet||economy));\n  if(cost)nextWallet.coins-=cost;\n  nextWallet[FIELD]=action.next;\n  if(JSON.stringify(nextWallet)===before)return {ok:true,state:action.next,cost};\n  economy=nextWallet;\n  if(!saveEconomy()){bu3824RefreshWallet();if(typeof updateWallet==='function')updateWallet();return {ok:false,reason:'Could not save. No tokens charged'};}"
+    },
+    {
+      "path": "index.html",
+      "label": "Power-Up capture guard cache",
+      "before": "live-power-up-shop-v1.js?v=live-economy-stage4-20261204-v1",
+      "after": "live-power-up-shop-v1.js?v=live-return-stage4b-20261205-v1"
+    },
+    {
+      "path": "live-power-up-shop-v1.js",
+      "label": "ignore touch compatibility clicks before Shield consumption",
+      "before": "function onCapture(e){const b=",
+      "after": "function onCapture(e){if(window.__buStoryWheelGuard?.ignoreClick&&e.detail>0)return;const b="
+    },
+    {
+      "path": "trivia-lives-live-v1.js",
+      "label": "consume suppressed compatibility clicks before any life or Return side effect",
+      "before": "function answerCapture(e){",
+      "after": "function answerCapture(e){\n if(window.__buStoryWheelGuard?.ignoreClick&&e.detail>0){window.__buStoryWheelGuard.ignoreClick=false;e.preventDefault();e.stopImmediatePropagation();e.stopPropagation();return;}"
+    },
+    {
+      "path": "bu-platform-saves-v2.js",
+      "label": "identify wallet-only versus unrelated save errors",
+      "before": "function saveFailure(){",
+      "after": "function saveFailure(scope='native'){"
+    },
+    {
+      "path": "bu-platform-saves-v2.js",
+      "label": "retain error provenance in the existing safety banner",
+      "before": "  el.textContent='Progress could not be saved on this device.",
+      "after": "  el.dataset.failureScope=el.dataset.failureScope==='native'||scope==='native'?'native':'wallet';\n  el.textContent='Progress could not be saved on this device."
+    },
+    {
+      "path": "bu-platform-saves-v2.js",
+      "label": "clear only a wallet-owned warning after verified paired recovery",
+      "before": "try{exact(TRANSACTION,null)}catch(_){}return true;",
+      "after": "try{exact(TRANSACTION,null)}catch(_){}\n  try{const notice=document.getElementById('bu-save-health');if(read(TRANSACTION)===null&&read(WALLETS[0])===after&&read(WALLETS[1])===after&&notice?.dataset?.failureScope==='wallet')notice.remove();}catch(_){}\n  return true;"
+    },
+    {
+      "path": "bu-platform-saves-v2.js",
+      "label": "wallet failure status remains visible until actual recovery",
+      "before": "}catch(error){recoverTransaction();saveFailure();throw error;}",
+      "after": "}catch(error){recoverTransaction();saveFailure('wallet');throw error;}"
+    },
+    {
+      "path": "trivia-lives-live-v1.js",
+      "label": "Return first-attempt adapter after Shield and before native answer completion",
+      "before": " lastKey=key;\n // No deduction for correct answers; keep original native scoring/feedback.",
+      "after": " const provider=window.BULiveReturnChallenge;\n if(provider?.beforeNativeAnswer){\n  const result=provider.beforeNativeAnswer({quiz,item,pick:i,commit:transact});\n  if(!result?.ok){e.preventDefault();e.stopImmediatePropagation();e.stopPropagation();return;}\n  lastKey=key;lastShown='';setTimeout(render,90);return;\n }\n lastKey=key;\n // No deduction for correct answers; keep original native scoring/feedback."
+    }
+  ],
+  "files": {
+    "index.html": "ca79a0da59af4b1cc769b70f7697f17c3a0ec3532ca997c01d6a23dd34a527a0",
+    "bu-platform-saves-v2.js": "04ab0edfd6e4d28a1d8137c0159a44b954325efe62d58a8adc60e01b2f735f10",
+    "trivia-lives-live-v1.js": "62414bb069b2c3d9392e387f97984ecf717f9d48cd4e2ad67b7d43d5bbcbe60e",
+    "live-power-up-shop-v1.js": "d9d27a5362b16fb088da38a8f523ca43154a352a5a55b70a4422717fcbf75a0a"
+  }
+}

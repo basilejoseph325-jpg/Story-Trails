@@ -1,4 +1,5 @@
 'use strict';
+if(require('fs').existsSync('scripts/qa_live_return_scope.cjs')){require('./qa_live_return_scope.cjs');return;}
 const cp=require('child_process'),fs=require('fs'),assert=require('assert/strict');
 const BASE='d7dd8b51e79c2b04dc1884b821ac0d84e417f00b',git=(...a)=>cp.execFileSync('git',a,{encoding:'utf8',maxBuffer:30000000});
 const allowed=new Set(['return-challenge-eligibility-core-v1.js','scripts/qa_return_eligibility_model.cjs','scripts/qa_return_preparation_scope.cjs','.github/workflows/qa-return-eligibility-preparation.yml','docs/return-challenge/ELIGIBILITY_AND_REVIEW.md']);
