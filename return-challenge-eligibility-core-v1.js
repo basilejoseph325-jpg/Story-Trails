@@ -37,9 +37,9 @@
  function answer(w,{question,correct,firstAttempt,nativeLives,sessionId,masteryId=null,now=Date.now()}){
   check(typeof correct==='boolean'&&typeof firstAttempt==='boolean'&&number(nativeLives,5)&&id(sessionId)&&(masteryId===null||id(masteryId)),'Invalid native answer context');
   const {key,eligible}=eligibility(w,question),s=state(w),m=s.mastery,d=day(now);
-  const bound=m.active&&m.id===masteryId&&m.session===sessionId;
+  const attached=m.id===masteryId&&m.session===sessionId,bound=m.active&&attached;
   if(s.run.id===sessionId&&s.run.attempted.includes(key))return {wallet:w,practice:true,reason:'attempt already handled',lifeCost:null};
-  if(masteryId!==null&&!bound)return {wallet:w,practice:true,stale:true,reason:'Mastery session changed',lifeCost:null};
+  if(masteryId!==null&&!attached)return {wallet:w,practice:true,stale:true,reason:'Mastery session changed',lifeCost:null};
   if(!firstAttempt||(!bound&&(!eligible||nativeLives===0)))return {wallet:w,practice:true,reason:!eligible?'already rewarded':!firstAttempt?'retry':'free practice',lifeCost:null};
   if(s.run.id!==sessionId)s.run={id:sessionId,attempted:[]};
   if(s.run.attempted.includes(key))return {wallet:w,practice:true,reason:'attempt already handled',lifeCost:null};
