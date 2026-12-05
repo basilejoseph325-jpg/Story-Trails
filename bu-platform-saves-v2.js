@@ -167,6 +167,18 @@ function validateReading(section){
  return section;
 }
 function readingSnapshot(){return {format:'BibleUnfoldedReadingLIVE',version:1,entries:Object.fromEntries(READING_KEYS.map(k=>[k,read(k)]))};}
+function validateEconomyExtensions(wallet){
+ if(wallet.buNativeBoostState===undefined)return;
+ if(!window.BULiveEconomyContract)throw Error('Reload before saving Power-Up inventory.');
+ window.BULiveEconomyContract.validateWallet(wallet);
+}
+function economyHistory(state){return state&&((state.stars||0)>0||Object.values(state.inventory||{}).some(n=>n>0)||(state.lenses||[]).length>0||state.quizId!==null&&state.quizId!==undefined||Object.keys(state.effects||{}).length>0);}
+function protectEconomyRestore(incoming,previous){
+ const before=getJson(previous[WALLETS[0]]||previous[WALLETS[1]]||''),after=getJson(incoming[WALLETS[0]]||incoming[WALLETS[1]]||'');
+ if(!after||!before?.buNativeBoostState||after.buNativeBoostState!==undefined)return;
+ try{validateEconomyExtensions(before)}catch(_){return;}// Valid backups may repair corrupted current metadata.
+ if(economyHistory(before.buNativeBoostState))throw Error('This older backup does not include your current Power-Up purchases or usage. Nothing was changed. Restore a complete newer backup instead.');
+}
 function nativeData(data){
  if(!own(data)||data.format!=='BibleUnfoldedSave'||data.version!==BACKUP_VERSION||
     !own(data.keys))throw Error('This is not a compatible complete LIVE backup.');
@@ -188,6 +200,8 @@ function nativeData(data){
   if(!Object.prototype.hasOwnProperty.call(data.keys,k))continue;
   const w=getJson(data.keys[k]);
   if(!w||!Number.isSafeInteger(w.points)||!safeNum(w.coins))throw Error('Shared wallet in backup is invalid.');
+  validateEconomyExtensions(w);
+  if(w.buNativeBoostState!==undefined&&(!Object.hasOwn(data.keys,WALLETS[0])||!Object.hasOwn(data.keys,WALLETS[1])||data.keys[WALLETS[0]]!==data.keys[WALLETS[1]]))throw Error('Power-Up backups require matching complete wallet copies.');
   if(w.liveSharedWallet){window.BULiveWordTrailsEconomy.validate(w.liveSharedWallet);if(!Object.prototype.hasOwnProperty.call(data.keys,WALLETS[0])||!Object.prototype.hasOwnProperty.call(data.keys,WALLETS[1])||data.keys[WALLETS[0]]!==data.keys[WALLETS[1]]||t.state===null)throw Error('Shared-wallet backups require matching wallet copies and Word Trails progress.');}
  }
  return {nativeKeys:pairs.length,test};
@@ -202,7 +216,8 @@ function currentSnapshot(){
 }
 function makeBackup(){
  const state=currentSnapshot();
- if(getJson(state.keys[WALLETS[0]]||'')?.liveSharedWallet)state.keys[WALLETS[1]]=state.keys[WALLETS[0]];
+ const primaryWallet=getJson(state.keys[WALLETS[0]]||'');
+ if(primaryWallet?.liveSharedWallet||primaryWallet?.buNativeBoostState!==undefined)state.keys[WALLETS[1]]=state.keys[WALLETS[0]];
  if(!Object.keys(state.keys).length)throw Error('No native progress found to back up.');
  if(Object.keys(state.keys).length>MAX_KEYS||Object.entries(state.keys).some(([k,v])=>!allowed(k)||v.length>MAX_NATIVE_VALUE))
    throw Error('Saved native data exceeds safe backup limits.');
@@ -220,6 +235,7 @@ function dryRun(candidate){
  const c=normalize(candidate);
  const v=nativeData(c);
  const existing=currentSnapshot();
+ protectEconomyRestore(c.keys,existing.keys);
  const incoming=walletSummary(c.keys),current=walletSummary(existing.keys);
  let currentTrails;try{currentTrails=validateTrails(existing.trail)}catch(_){currentTrails={damaged:true};}
  const protectedWheels=wheelSet({...existing.keys,...c.keys},existing.keys);
@@ -323,6 +339,7 @@ function commitNativeWallet(after,expected){
  if(!window.BULiveWalletSession?.writable())throw Error('LIVE wallet is read-only.');
  if(restoring||needsReload||read(TRANSACTION)!==null)throw Error('Finish recovery and reload before saving.');
  const wallet=getJson(after);if(!wallet||!safeNum(wallet.coins)||!Number.isSafeInteger(wallet.points))throw Error('Invalid native wallet.');
+ validateEconomyExtensions(wallet);
  if(wallet.liveSharedWallet)window.BULiveWordTrailsEconomy.validate(wallet.liveSharedWallet);
  if(read(WALLETS[0])!==expected)throw Error('Native wallet changed before saving.');
  const entries=WALLETS.map(key=>({key,before:read(key),after})).filter(e=>e.before!==after);
@@ -370,7 +387,8 @@ async function applyBackup(candidate,options={}){
  const run=()=>{
   if(restoring||needsReload)throw Error('Reload the game before starting another restore.');
   if(read(TRANSACTION)!==null)throw Error('An interrupted restore needs recovery. Reload the game first.');
-  const previous=currentSnapshot(),next=protectedNative(c.keys,previous.keys);
+  const previous=currentSnapshot();protectEconomyRestore(c.keys,previous.keys);
+  const next=protectedNative(c.keys,previous.keys);
   const desired={...next};
   // Native-only v1 backups and absent optional sections do not erase Word Trails.
   if(c.extensions.wordTrailsNext.state!==null)desired[TEST]=c.extensions.wordTrailsNext.state;

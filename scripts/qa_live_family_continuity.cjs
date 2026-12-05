@@ -18,7 +18,15 @@ const state=p=>p.evaluate(({W,R,T,S,F,TEST})=>({wallet:localStorage.getItem(W),r
  await old.evaluate(()=>{bu35Setup={...bu35Setup,people:['Aster','Cedar'],minutes:45,style:'friendly',topic:'allbible',quick:'session',order:'classic'};bu35Open('setup');bu35Begin();Object.assign(bu35Game,{phase:2,turn:1,round:0,handOff:true,scores:[75,90],corrects:[1,2],attempts:[2,2],completedTurns:4});bu35Save();});
  const before=await state(old);assert.equal(JSON.parse(before.family).experience,undefined);assert.equal(JSON.parse(before.wallet).coins,777);
  const values=await old.evaluate(()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k.startsWith('bible-unfolded-')||k.startsWith('bu-visual-lab-'))));await beforeContext.close();
- const c=await context(b,width,values),p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));p.on('dialog',d=>d.dismiss());await p.goto(ROOT);await ready(p);assert.deepEqual(await state(p),before,'Existing production records changed on candidate startup');
+ const c=await context(b,width,values),p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));p.on('dialog',d=>d.dismiss());await p.goto(ROOT);await ready(p);
+ // The only allowed additive startup change is the explicitly empty production
+ // Power-Up metadata. All pre-existing bytes/fields and audio/session state are
+ // still compared exactly; no currency, inventory or old reward credit is added.
+ if(await p.evaluate(()=>!!window.BULivePowerUps)){
+  await p.waitForFunction(()=>economy.buNativeBoostState?.schema==='StoryTrailsBoostV1');
+  for(const key of ['wallet','recovery']){const w=JSON.parse(before[key]);assert.equal(w.buNativeBoostState,undefined);w.buNativeBoostState={schema:'StoryTrailsBoostV1',v:1,inventory:{fifty:0,shield:0,letter:0},stars:0,granted:0,cursor:w.earned.length,lenses:[],quizId:null,effects:{}};before[key]=JSON.stringify(w);}
+ }
+ assert.deepEqual(await state(p),before,'Existing production records changed on candidate startup');
  await p.locator('#home-family').tap();assert.equal(await p.locator('#bu35-resume').count(),0);await p.locator('#bu35-new').tap();await p.waitForSelector('#bu-fw-saved-session');assert.match(await p.locator('#bu-fw-saved-session').innerText(),/Guided Family Worship[\s\S]*2 players[\s\S]*45 min/);
  await p.locator('[data-experience="classic"]').tap();await p.locator('[data-time="20"]').tap();await p.locator('[data-experience="surprise"]').tap();await p.locator('#bu35-start').tap();assert.deepEqual(await state(p),before,'Cancelled replacement changed saved game/economy');await p.locator('#bu35-resume').tap();assert.deepEqual(await state(p),before,'Resume changed production data');
  const backup=await p.evaluate(()=>BUPlatformSaves.makeBackup());assert.equal(backup.scope,'Bible Unfolded LIVE');assert.equal(backup.version,2);assert.equal(backup.keys[F],await p.evaluate(k=>localStorage.getItem(k),F));assert.equal(backup.extensions.wordTrailsNext.state,before.trails);assert(!Object.hasOwn(backup.keys,TEST));

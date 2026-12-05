@@ -41,7 +41,8 @@ for(const engine of (process.env.RESTORE_ENGINES||'chromium,webkit').split(','))
  assert.equal(restored.coins,777);assert.equal(restored.points,-20);assert(restored.purchases.includes('seawheel'));assert.equal(restored.story,backup.keys[S]);assert.equal(restored.trail,backup.extensions.wordTrailsNext.state);assert(restored.journal.includes('OLD'));assert.equal(restored.revision,'reliable-restore-v3');
  // Native v1 files restore matching native saves without erasing Trail Coins.
  await page.evaluate(()=>{openDialog('settings');window.confirm=()=>true;});
- const v1={format:'BibleUnfoldedSave',version:1,keys:{[W]:JSON.stringify({...JSON.parse(backup.keys[W]),coins:55,points:-5,purchases:[],equippedWheel:'classic'})}};
+ const legacyWallet={...JSON.parse(backup.keys[W]),coins:55,points:-5,purchases:[],equippedWheel:'classic'};delete legacyWallet.buNativeBoostState; // Genuine pre-Power-Up v1; not a malformed modern one-copy backup.
+ const v1={format:'BibleUnfoldedSave',version:1,keys:{[W]:JSON.stringify(legacyWallet)}};
  const nav=page.waitForNavigation({waitUntil:'load',timeout:120000});await page.locator('#save-file').setInputFiles({name:'old-v1.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(v1))});await nav;
  await page.waitForFunction(()=>window.BUPlatformSaves?.bound?.());assert.equal(await page.evaluate(()=>economy.coins),55);assert.equal(await page.evaluate(T=>localStorage.getItem(T),T),backup.extensions.wordTrailsNext.state);
  // Recovery from a genuinely interrupted new transaction happens before a

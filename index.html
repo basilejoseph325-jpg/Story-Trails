@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><script src="live-word-trails-economy-v1.js?v=live-word-trails55-v1"></script><script src="live-shared-wallet-v1.js?v=live-word-trails55-v1"></script>
+<!doctype html><html lang="en"><head><script src="live-economy-extension-contract-v1.js?v=live-economy-stage4-20261204-v1"></script><script src="live-word-trails-economy-v1.js?v=live-word-trails55-v1"></script><script src="live-shared-wallet-v1.js?v=live-word-trails55-v1"></script>
 <script id="bu-live-restore-safety-gate">
 /* Issue #13: fail closed before native import handlers or cached loaders run. */
 window.BUPlatformSaves=Object.freeze({pendingSafetyLoad:true,restoreDisabled:true,
@@ -24,7 +24,7 @@ window.BUPlatformSaves=Object.freeze({pendingSafetyLoad:true,restoreDisabled:tru
  },{once:true});
 })();
 </script>
-<script src="bu-platform-saves-v2.js?v=live-reading-backup-20261202-v1"></script>
+<script src="bu-platform-saves-v2.js?v=live-economy-stage4-20261204-v1"></script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#092c35"><title>Bible Unfolded v3.9.231 WORKING — Genesis Word Adventure</title><meta name="build-version" content="v3.9.72-noah-editorial-working">
 <script id="bu-daily-live-early-gate-v1">
 /* LIVE: hold rapid Daily Discovery taps until the illustrated reader is ready.
@@ -2232,6 +2232,7 @@ html.reduce-motion #home .bu3924-glint{display:none!important}
 <link id="bu-live-trivia-lives-css-nov11" rel="stylesheet" href="trivia-lives-live-v1.css?v=nov11-live-1">
 <script id="bu-live-trivia-press-script-nov11" defer src="trivia-stone-press-live-v1.js?v=nov11-live-1"></script>
 <script id="bu-live-trivia-lives-script-nov11" defer src="trivia-lives-live-v1.js?v=nov11-live-1"></script>
+<link rel="stylesheet" href="live-power-up-shop-v1.css?v=live-economy-stage4-20261204-v1"><script defer src="live-power-up-shop-v1.js?v=live-economy-stage4-20261204-v1"></script>
 </head><body><main id="app" role="main">
 <section id="home" class="screen cinematic-home-screen"><div class="cinematic-dashboard" id="home-hero">
 <div class="cinematic-vignette" aria-hidden="true"></div>
@@ -4202,7 +4203,7 @@ function install(ctx){
  const trivia=document.getElementById('bu34-trivia');
  const head=trivia.querySelector('.bu34-top');
  const wallet=document.createElement('div');wallet.id='bu383-wallet';wallet.setAttribute('aria-label','Achievement points and Insight Tokens');head.appendChild(wallet);
- function walletUpdate(){wallet.textContent='✦ '+ctx.economy.points.toLocaleString()+' Points   ● '+ctx.economy.coins.toLocaleString()+' Tokens';}
+ function walletUpdate(){wallet.textContent='✦ '+economy.points.toLocaleString()+' Points   ● '+economy.coins.toLocaleString()+' Tokens';}
  const oldWallet=ctx.getWallet();ctx.setWallet(function(...args){const value=oldWallet.apply(this,args);walletUpdate();return value;});walletUpdate();
  let layer=null;
  function modal(title,message,button,onNext){
@@ -4270,10 +4271,14 @@ function install(ctx){
    ctx.wrongTone();
    if(st.wrong===1){toast('Not quite — try one more time');return;}
   }
+  const previousSelection=r.selected;
   r.answered=true;r.selected=i;st.done=true;
   const awardCandidate=correct?(st.wrong?10:20):0;
   const unique=String(q.researchId||q.q||'').split('').reduce((h,c)=>((h*33)^c.charCodeAt(0))>>>0,5381).toString(36);
-  const earned=awardCandidate&&ctx.awardOnce('trivia-answer-v383-'+unique,awardCandidate,0,true)?awardCandidate:0;
+  const rewardKey='trivia-answer-v383-'+unique;
+  const earned=awardCandidate&&ctx.awardOnce(rewardKey,awardCandidate,0,true)?awardCandidate:0;
+  if(awardCandidate)bu3824RefreshWallet();
+  if(awardCandidate&&!economy.earned.includes(rewardKey)){r.answered=false;r.selected=previousSelection;st.done=false;toast('Your reward could not be saved. Please try again.');return;}
   r.bu383Points=(r.bu383Points||0)+earned;
   if(correct){r.score++;ctx.playChime();const phrases=['excellent_thinking','youre_on_a_roll','another_discovery'];try{ctx.playVoice(phrases[Math.floor(Math.random()*phrases.length)]);}catch(e){}}
   const buttons=document.querySelectorAll('#bu34-trivia [data-answer]');buttons.forEach(b=>{b.disabled=true;const idx=+b.dataset.answer;if(idx===q.correct)b.classList.add('correct');else if(idx===i&&!correct)b.classList.add('wrong');});
