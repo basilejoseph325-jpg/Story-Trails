@@ -1,4 +1,5 @@
 'use strict';
+if(require('fs').existsSync('scripts/qa_live_stage5_scope.cjs')){require('./build_live_stage5.cjs');return;}
 const fs=require('fs'),cp=require('child_process'),assert=require('assert/strict'),crypto=require('crypto');
 const BASE='d7dd8b51e79c2b04dc1884b821ac0d84e417f00b',TAG='live-return-stage4b-20261205-v1',out={},patches=[];
 const old=p=>cp.execFileSync('git',['show',BASE+':'+p],{encoding:'utf8',maxBuffer:40000000}),hash=s=>crypto.createHash('sha256').update(s).digest('hex');

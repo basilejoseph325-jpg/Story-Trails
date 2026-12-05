@@ -94,6 +94,8 @@ jobs:
           assert count==1
           assert expected_loader.count('story-adventure-release-compat.js?v=genesis13-14-current-v1')==1
           expected_loader=expected_loader.replace('story-adventure-release-compat.js?v=genesis13-14-current-v1','story-adventure-release-compat.js?v=live-story-stage3-20261204-v1')
+          assert expected_loader.count('word-trails-live-bootstrap-v1.js?v=live-recovery-resume-20261202-v1')==1
+          expected_loader=expected_loader.replace('word-trails-live-bootstrap-v1.js?v=live-recovery-resume-20261202-v1','word-trails-live-bootstrap-v1.js?v=live-stage5-20261205-v1')
           assert loader==expected_loader, "Unauthorized LIVE bootstrap change detected"
           for asset in expected:
             assert Path(asset).exists()

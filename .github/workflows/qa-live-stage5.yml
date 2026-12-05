@@ -1,0 +1,47 @@
+name: Stage 5 native presentation candidate (no deployment)
+on:
+  pull_request:
+    branches: [main]
+    paths: ['index.html', 'live-stage5-presentation-v1.js', 'journey-progress-caption.js', 'word-trails-*.js', 'experiments/word-trails-next-v1.*', 'scripts/*stage5*', 'docs/stage5/**', '.github/workflows/qa-live-stage5.yml']
+permissions: {contents: read}
+jobs:
+  boundary:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: '24'}
+      - run: |
+          node scripts/qa_live_stage5_scope.cjs
+          node scripts/qa_return_eligibility_model.cjs
+          node scripts/qa_return_mastery_model.cjs
+          node scripts/qa_return_backup_model.cjs
+  presentation:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix: {browser: [chromium, webkit]}
+    env:
+      NODE_PATH: '${{ github.workspace }}/work/node_modules'
+      STAGE5_BROWSER: '${{ matrix.browser }}'
+      STAGE5_URL: http://127.0.0.1:8175/index.html
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: '24'}
+      - run: npm install --prefix work --no-audit --no-fund playwright@1.65.1
+      - run: ./work/node_modules/.bin/playwright install --with-deps webkit
+      - run: |
+          echo "CHROME_BIN=$(command -v google-chrome || command -v chromium)" >> "$GITHUB_ENV"
+          python3 -m http.server 8175 --bind 127.0.0.1 > work/stage5-http.log 2>&1 &
+          for n in $(seq 1 20); do curl -fsS http://127.0.0.1:8175/index.html -o /dev/null && exit 0; sleep 1; done
+          exit 1
+      - run: node scripts/qa_live_stage5_browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: 'stage5-presentation-${{ matrix.browser }}'
+          path: work/stage5/

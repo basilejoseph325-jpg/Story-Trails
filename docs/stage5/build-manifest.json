@@ -1,0 +1,94 @@
+{
+  "baseline": "ef13281d536d7e96fe380035100a80a08701c13f",
+  "source_test": "62407b9be1be2fdd501e0a6f0aa80d080472ae96",
+  "tag": "live-stage5-20261205-v1",
+  "new_files": {
+    "live-stage5-presentation-v1.js": "edfb19bae1ae8f808ee1fc5fd1635f9a75b99be0646e326afa578c0a9b56d7fe"
+  },
+  "patches": [
+    {
+      "path": "index.html",
+      "label": "late-mounted native wheel fitter",
+      "before": "</body></html>",
+      "after": "<script defer src=\"live-stage5-presentation-v1.js?v=live-stage5-20261205-v1\"></script></body></html>"
+    },
+    {
+      "path": "index.html",
+      "label": "caption cache chain",
+      "before": "journey-progress-caption.js?v=live-story-stage3-20261204-v1",
+      "after": "journey-progress-caption.js?v=live-stage5-20261205-v1"
+    },
+    {
+      "path": "journey-progress-caption.js",
+      "label": "bootstrap cache chain",
+      "before": "word-trails-live-bootstrap-v1.js?v=live-recovery-resume-20261202-v1",
+      "after": "word-trails-live-bootstrap-v1.js?v=live-stage5-20261205-v1"
+    },
+    {
+      "path": "word-trails-live-bootstrap-v1.js",
+      "label": "shell cache chain",
+      "before": "word-trails-native-shell-v1.js?v=live-recovery-resume-20261202-v1",
+      "after": "word-trails-native-shell-v1.js?v=live-stage5-20261205-v1"
+    },
+    {
+      "path": "word-trails-native-shell-v1.js",
+      "label": "child cache chain",
+      "before": "word-trails-next-v1.html?v=live-recovery-resume-20261202-v1",
+      "after": "word-trails-next-v1.html?v=live-stage5-20261205-v1"
+    },
+    {
+      "path": "experiments/word-trails-next-v1.html",
+      "label": "HUD stylesheet cache",
+      "before": "word-trails-next-v1.css?v=daily-real-touch-no-navigation-20261116-v5",
+      "after": "word-trails-next-v1.css?v=live-stage5-20261205-v1"
+    },
+    {
+      "path": "experiments/word-trails-next-v1.html",
+      "label": "approved visible label, canonical LIVE currency",
+      "before": "<div class=\"points\" aria-label=\"Insight Tokens\" title=\"Insight Tokens shared with Rewards and the other games\"><span>✦</span><strong id=\"points\">60</strong></div>",
+      "after": "<div class=\"points\" aria-label=\"Insight Tokens\" title=\"Insight Tokens shared with Rewards and the other games\"><span aria-hidden=\"true\">◈</span><strong id=\"points\">60</strong><small id=\"coin-label\">TOKENS</small></div>"
+    },
+    {
+      "path": "experiments/word-trails-next-v1.css",
+      "label": "approved TEST token HUD CSS",
+      "before": ".points{display:flex;align-items:center;gap:5px;min-width:56px;height:37px;justify-content:center;padding:0 7px;\n border-radius:25px;background:#112d36bb;border:1px solid #ddc48f8c;font-size:17px;color:#f9d983;\n font-weight:850;box-shadow:0 3px 6px #0003;white-space:nowrap}\n.points strong{font-variant-numeric:tabular-nums;color:#fff0c3;font-size:16px}\n",
+      "after": ".points{display:grid;grid-template-columns:auto auto;grid-template-rows:19px 11px;column-gap:3px;row-gap:0;align-content:center;align-items:center;justify-content:center;min-width:56px;height:43px;padding:2px 5px;\n border-radius:22px;background:#112d36e8;border:1px solid #ddc48fbb;font-size:16px;color:#f9d983;\n font-weight:850;box-shadow:0 3px 6px #0003;white-space:nowrap}\n.points>span{grid-column:1;grid-row:1/3;font-size:16px;line-height:1}\n.points strong{grid-column:2;grid-row:1;font-variant-numeric:tabular-nums;color:#fff0c3;font-size:16px;line-height:1}\n.points small{grid-column:2;grid-row:2;color:#ffe0a0;font-size:8px;font-weight:900;letter-spacing:.045em;line-height:1;text-shadow:none}\n"
+    },
+    {
+      "path": "scripts/qa_live_word_trails50_source_v1.cjs",
+      "label": "update exact view cache expectations, retain financial engine pin and add missing links",
+      "before": "assert(loader.includes('word-trails-native-shell-v1.js?v=live-recovery-resume-20261202-v1')&&root.includes('word-trails-live-bootstrap-v1.js?v=live-recovery-resume-20261202-v1')&&root.includes('bu-platform-rewards-v1.js?v=live-word-trails55-v1')&&shell.includes('word-trails-next-v1.html?v=live-recovery-resume-20261202-v1')&&html.includes('word-trails-next-v1.js?v=live-recovery-resume-20261202-v1'),'Wallet release cache chain must match');",
+      "after": "assert(loader.includes('word-trails-native-shell-v1.js?v=live-stage5-20261205-v1')&&root.includes('word-trails-live-bootstrap-v1.js?v=live-stage5-20261205-v1')&&root.includes('bu-platform-rewards-v1.js?v=live-word-trails55-v1')&&shell.includes('word-trails-next-v1.html?v=live-stage5-20261205-v1')&&html.includes('word-trails-next-v1.js?v=live-recovery-resume-20261202-v1'),'Wallet release cache chain must match');\nassert(read('index.html').includes('journey-progress-caption.js?v=live-stage5-20261205-v1')&&html.includes('word-trails-next-v1.css?v=live-stage5-20261205-v1'),'Presentation root and HUD cache chain must match');"
+    },
+    {
+      "path": ".github/workflows/qa-live-trivia-3-screens.yml",
+      "label": "retain exact approved Trivia bootstrap gate with explicit Stage5 view cache substitution",
+      "before": "          assert loader==expected_loader, \"Unauthorized LIVE bootstrap change detected\"",
+      "after": "          assert expected_loader.count('word-trails-live-bootstrap-v1.js?v=live-recovery-resume-20261202-v1')==1\n          expected_loader=expected_loader.replace('word-trails-live-bootstrap-v1.js?v=live-recovery-resume-20261202-v1','word-trails-live-bootstrap-v1.js?v=live-stage5-20261205-v1')\n          assert loader==expected_loader, \"Unauthorized LIVE bootstrap change detected\""
+    },
+    {
+      "path": "scripts/build_live_return.cjs",
+      "label": "retain prior scripts/build_live_return.cjs assertions via bounded Stage5 gate",
+      "before": "'use strict';\n",
+      "after": "'use strict';\nif(require('fs').existsSync('scripts/qa_live_stage5_scope.cjs')){require('./build_live_stage5.cjs');return;}\n"
+    },
+    {
+      "path": "scripts/qa_live_return_scope.cjs",
+      "label": "retain prior scripts/qa_live_return_scope.cjs assertions via bounded Stage5 gate",
+      "before": "'use strict';\n",
+      "after": "'use strict';\nif(require('fs').existsSync('scripts/qa_live_stage5_scope.cjs')){require('./qa_live_stage5_scope.cjs');return;}\n"
+    }
+  ],
+  "files": {
+    "index.html": "6349f23ad4970cb72925166abe5c2183bc81f4b24b124180ee62738051bee7b2",
+    "journey-progress-caption.js": "b9487001c128288650894f7ecb666c64905adabb26351efb6f61c1167daf4723",
+    "word-trails-live-bootstrap-v1.js": "2d31ff56d702b30242b3f812bd5db9a09ccd68d496b9fbec1fad69dabe015bea",
+    "word-trails-native-shell-v1.js": "51bf997a98b60115e22bfd9577ffbcfcaa1abea86978950ee7a74edfe4a1ff79",
+    "experiments/word-trails-next-v1.html": "54a9e2c3d4bd7ea8c0690441ad5f05283842818ddaf01dc58f97107ea61ed100",
+    "experiments/word-trails-next-v1.css": "1e938d0dc5414d660ece9739043f3d0830bee12f6735f95545a5bcb92e2e3220",
+    "scripts/qa_live_word_trails50_source_v1.cjs": "14843d7926acb1b06ba3e3ce45a2858f7d16e8084d47c08408b68414f7ddfd2e",
+    ".github/workflows/qa-live-trivia-3-screens.yml": "be4f19b7f5b96caed36aef514c6fb25cdc024fd55d3efd3d03b22fbb9de9d859",
+    "scripts/build_live_return.cjs": "8b5a9ab2e013168c5648df42693fa98dcc95ab882e6147630e3ec3821a629c70",
+    "scripts/qa_live_return_scope.cjs": "27e3f488552f51cb7fdabcb6fe3cba65fcac6c217ee2a02d3ee62634a71240ab"
+  }
+}
