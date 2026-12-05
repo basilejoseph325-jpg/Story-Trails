@@ -1,0 +1,50 @@
+name: Return Challenge native integrity (no deployment)
+on:
+  pull_request:
+    branches: [main]
+    paths: ['return-challenge-eligibility-core-v1.js', 'live-return-challenge-v1.*', 'trivia-lives-live-v1.js', 'bu-platform-saves-v2.js', 'index.html', 'scripts/qa_return_*', 'scripts/qa_live_return_scope.cjs', 'scripts/build_live_return.cjs', 'docs/return-challenge/**', '.github/workflows/qa-return-eligibility-preparation.yml']
+permissions: {contents: read}
+jobs:
+  pure-model-and-boundary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: '24'}
+      - run: |
+          node --check return-challenge-eligibility-core-v1.js
+          node --check live-return-challenge-v1.js
+          node scripts/build_live_return.cjs --check
+          node scripts/qa_live_return_scope.cjs
+          node scripts/qa_return_eligibility_model.cjs
+          node scripts/qa_return_mastery_model.cjs
+          node scripts/qa_return_backup_model.cjs
+          node scripts/qa_live_shared_wallet_model.cjs
+          node scripts/qa_live_stage4_backup_model.cjs
+          node scripts/qa_live_reading_backup_model.cjs
+  native:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: '24'}
+      - run: npm install --prefix work --no-audit --no-fund playwright@1.65.1
+      - run: ./work/node_modules/.bin/playwright install --with-deps webkit
+      - run: |
+          echo "CHROME_BIN=$(command -v google-chrome || command -v chromium)" >> "$GITHUB_ENV"
+          python3 -m http.server 8160 --bind 127.0.0.1 > work/return-http.log 2>&1 &
+          for n in $(seq 1 20); do curl -fsS http://127.0.0.1:8160/ -o /dev/null && exit 0; sleep 1; done
+          exit 1
+      - run: NODE_PATH=work/node_modules RETURN_ENGINES=${{ matrix.browser }} RETURN_EVIDENCE=work/return/native-${{ matrix.browser }}.json node scripts/qa_return_native_browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: return-native-${{ matrix.browser }}
+          path: work/return/

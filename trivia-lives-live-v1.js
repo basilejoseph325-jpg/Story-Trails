@@ -13,7 +13,7 @@ let active=false,lastQuiz=null,lastKey='',lastShown='',toastTimer=0;
 const $=selector=>document.querySelector(selector);
 const pad=n=>String(n).padStart(2,'0');
 const snapshot=()=>{try{return JSON.stringify(economy)}catch(_){return null}};
-const available=()=>typeof economy!=='undefined'&&typeof bu3824RefreshWallet==='function'&&typeof saveEconomy==='function';
+const available=()=>typeof economy!=='undefined'&&typeof bu3824RefreshWallet==='function'&&typeof saveEconomy==='function'&&window.BULiveWalletSession?.writable()&&window.BULiveInsightBridge?.prepare().ok;
 function base(){return {v:1,lives:5,nextRefillAt:0,wrongCount:0}}
 function freshState(raw,now=Date.now()){
  const state=raw&&raw.v===1&&Number.isInteger(raw.lives)&&raw.lives>=0&&raw.lives<=LIMIT
@@ -43,14 +43,17 @@ function transact(change){
   bu3824RefreshWallet();
   const before=snapshot(),prior=freshState(economy[FIELD]);
   if(!before)return {ok:false,reason:'Wallet unavailable'};
-  const action=change({...prior});
+  const action=change({...prior},economy);
   if(!action||!action.next)return {ok:false,reason:action?.reason||'No change'};
   const cost=Math.max(0,Math.floor(action.cost||0));
   if(cost&&(!Number.isFinite(economy.coins)||economy.coins<cost))
    return {ok:false,reason:'Need '+(cost-Math.max(0,economy.coins||0))+' more Insight Tokens'};
-  if(cost)economy.coins-=cost;
-  economy[FIELD]=action.next;
-  if(!saveEconomy()){restoreBefore(before);return {ok:false,reason:'Could not save. No tokens charged'};}
+  const nextWallet=JSON.parse(JSON.stringify(action.wallet||economy));
+  if(cost)nextWallet.coins-=cost;
+  nextWallet[FIELD]=action.next;
+  if(JSON.stringify(nextWallet)===before)return {ok:true,state:action.next,cost};
+  economy=nextWallet;
+  if(!saveEconomy()){bu3824RefreshWallet();if(typeof updateWallet==='function')updateWallet();return {ok:false,reason:'Could not save. No tokens charged'};}
   if(typeof updateWallet==='function')updateWallet();
   if(cost&&typeof playCoinFx==='function')try{playCoinFx('spend')}catch(_){}
   return {ok:true,state:action.next,cost};
@@ -110,6 +113,7 @@ function refill(){
  lastShown='';render();
 }
 function answerCapture(e){
+ if(window.__buStoryWheelGuard?.ignoreClick&&e.detail>0){window.__buStoryWheelGuard.ignoreClick=false;e.preventDefault();e.stopImmediatePropagation();e.stopPropagation();return;}
  if(e.target?.closest?.('[data-bu-life-refill]')){
   e.preventDefault();e.stopImmediatePropagation();
   refill();return;
@@ -124,6 +128,12 @@ function answerCapture(e){
  if(lastKey===key)return;
  const i=Number(button.dataset.answer);
  if(!Number.isInteger(i)||i<0||i>3)return;
+ const provider=window.BULiveReturnChallenge;
+ if(provider?.beforeNativeAnswer){
+  const result=provider.beforeNativeAnswer({quiz,item,pick:i,commit:transact});
+  if(!result?.ok){e.preventDefault();e.stopImmediatePropagation();e.stopPropagation();return;}
+  lastKey=key;lastShown='';setTimeout(render,90);return;
+ }
  lastKey=key;
  // No deduction for correct answers; keep original native scoring/feedback.
  if(i===Number(item.correct))return;
