@@ -24,3 +24,17 @@ historical baseline and every existing gameplay/audio/save assertion. The old
 unreleased-chapter fixture remains available for branches without Return. No
 runtime restore guard or assertion was relaxed. The separate Word Trails WebKit
 missed-letter failure is still under investigation; it is not marked passed.
+
+### Story roundtrip / native gift reconciliation timing
+Final56b76a CI failed the original full-wallet roundtrip equality in WebKit:
+Power-Up stars0→2 and receipt cursor4→7, with identical coins/Points/earned,
+inventory and Story checkpoint. Running the existing production contract's
+`gifts(expectedWallet)` on the actual CI snapshots reproduces the entire actual
+wallet exactly. Its existing1400ms timer processed3 new Story receipts,2 eligible,
+between independently scheduled snapshot/restore operations. No Return runtime
+code is involved. The test now waits for the durable canonical Power-Up cursor
+to equal earned.length, captures backup and expected wallet/checkpoint together,
+and additionally requires exact backup-wallet bytes before the existing complete
+raw roundtrip equality. No field excluded, no reward suppressed, no equality or
+fault assertion relaxed. Both201-discovery primary browser runs already passed;
+the corrected fault/roundtrip checks and complete cumulative CI must rerun.
